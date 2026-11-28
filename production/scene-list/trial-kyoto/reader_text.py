@@ -17,6 +17,8 @@ HEADS = {"Na": "Nanoha's side", "Nt": "Natsuki's side", "T": "Takatsuki's side",
 AUTHOR_NOTES = [
     (" She has known who she was since summer, and doesn't say so; he doesn't ask.", ""),
     ("The last page of the night, and the last time we are in her head until the girls' talk (Ch37): she types", "The last page of the night: she types"),
+    # a note to the author, in both lists (added by the reader-test thread, Nov 28)
+    (" Your idea, after the rain lead-in to the church scene in Cowboy Bebop; you'll come back to it.", ""),
 ]
 STOP_AFTER = {"Ch 24": 1, "Ch 27": 2, "Interlude": 3, "Ch 35": 4}  # part 5 runs to the end
 
