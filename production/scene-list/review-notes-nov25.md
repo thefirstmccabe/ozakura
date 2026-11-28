@@ -346,3 +346,13 @@ The author reviewed the second-revision page ("Ōzakura scene list, Pass 1 (seco
 
 ### Applied (Nov 28)
 `story/scene-list.md` is the third revision: 299 scenes, six added with letters, four gaps, no flags left, two "Your call"s. Canon is edited in place (canon-revisions, Nov 28). The page is "Ōzakura scene list, Pass 1 (third revision)" (slug `1273734c-0531-40f2-afe7-f4fbd02ae1ab`, https://claude.ai/artifact/3H9ZEvojnVkWW1d4qmKCDQ), built with `--key pass1r3`, private, with a clean notes store.
+
+### His pass over the "needs you" filter (Nov 28, afternoon)
+He asked for a view of only what needed him ("anything where you feel like you need my input or you invented something"). The page got a "needs you" filter over 24 scenes, each with a "Your call" line. He went through them and said: "any I ignored, you should treat it as me agreeing with you. Unless I noted differently, they're all agrees." He also said not to rebuild the page, since this stage is done.
+- **Agreed, with a mark or a word:** 3.4 (the snow stays in color), 6.5, 7.4 (gag manga and a CG), 12.3 (gag manga, no CG), 12.5 (Rika tells the stage story), 15.3 (the legend as manga), 19.8 ("Yes to this"), 20.2 (Kazuo and Emi), 21.2 (the bridge), 21.3 (the lunch table).
+- **Agreed by leaving them alone:** 28.4, R.6, 41.4, 43.5, 44.1, 44.2, 44.2a, 44.8.
+- **Changed:** 24.6 "Fold it" (the sword goes into 24.5; 24.6 is a gap). 25.1 "Cut the girls room bit." 7.5 "The status bar includes a damage meter."
+- **Answered:** R.7 "Yes" (the vow's form). 29.2 "Leave for now" (Ch29 stays four scenes).
+- **Still open by his choice:** 44.6, what he writes on the form.
+Applied to `story/scene-list.md` and canon the same afternoon. The answered "Your call" lines are gone from the list; the page itself still shows them, because it wasn't rebuilt.
+
