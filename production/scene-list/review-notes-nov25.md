@@ -407,3 +407,33 @@ Built at his go ("Please proceed. Yes.") as `production/scene-list/trial-kyoto/s
 - **37.1:** marked change: "We're retelling this too much but it's good enough for the test." Left for the clean-up pass.
 - **44.6:** still open.
 
+## After the readers: the pick, and the complaints (Nov 28, late afternoon; in progress, NOTHING applied)
+The reader test ran in its own thread (`trial-kyoto/results.md`). **He picked the Kyoto version: "we will go with Kyoto."** It is not applied to `story/scene-list.md` or canon yet: he and the scene-list thread go through what both reader groups stumbled on first, so the list and canon change once. He stopped for the day partway through ("Maybe we better let it cook for a day. It's been a lot of decisions today.").
+
+### The complaints, in the order Story proposed to take them
+1. He never visibly chooses (all sixteen called both choices "partly" earned; nine: he never refuses a Natsuki who is asking).
+2. The adults are shut out after a year of his learning to take Kazuo's help (fourteen).
+3. The girls decide what he knows (six of the Kyoto eight on Nanoha's two months of silence; four on "the girls running his life"; everyone on the ending's last silence).
+4. Natsuki is still lost twice in the Kyoto version (November and December; after the boulder).
+5. Ch37 is dead weight in the Kyoto version; the deleted drafts it replaced were the old version's most praised thing.
+6. Summer drags (Ch10–15 on every cut list; fifteen on Yuzu).
+7. The December road was a letdown for nine.
+8. Fourteen couldn't parse the "two lives" line.
+Smaller: the clue-balancing shows early (seven); his mother's turnaround is quick (twelve); Takatsuki's leg passes lightly (nine); Nanoha's price felt light (seven); Nanoha accepts "I was his wife" too easily (four, Kyoto only); the boulder and Kyoto arrive with no setup.
+
+### Where 1 and 3 got to (he took them together)
+- **His view of 3: the silence is not the problem.** "Natsuki asked Nanoha not to tell. Was she really supposed to?" "I just don't see the silence as a big issue." The readers were asked whose silence bothered them, so someone had to be named. **The ending's last silence stays between the girls,** as he decided in the morning.
+- **His diagnosis:** "the bigger problem is really that he is the POV character, but doesn't have as much information as the others. And so, as the reader, it kind of stings … I see the asymmetric knowledge issue … and his lack of agency [as] the bigger issues." Not fatal by itself, on the Muv-Luv model (the reader is ahead of Takeru about Sumika from the end of *Unlimited* on).
+- **Story withdrew** its idea of "everyone has a silence" (his point: his dreams are just dreams, in a way her vision and Nanoha's ability aren't) and **corrected its own callback:** the trial's 35.3 has Nanoha answer with his September line and calls it "not good enough then either," which convicts her unfairly. The kiss was his to tell; this was Natsuki's. Her answer should be that difference: "That was yours to tell. This was hers." The story's rule is: you tell what is yours to tell.
+- **Proposed, not answered:** one beat in Nanoha's head admitting that keeping quiet also suits her (the Christmas window scene); a limit in the second pact ("I won't tell him, and I won't lie to him. If he asks me, I'll send him to you").
+
+### Open, for when he comes back to it (Story's proposals, none decided)
+- **Does Natsuki ask him, as herself?** In Kyoto she decides not to use the past, which doesn't stop her asking for this life. The second pact becomes two-sided (Natsuki: "I won't use it." Nanoha: "Then don't hide either. Ask him as you. I'm going to."). On her hour the next day she tells him and says to answer after the festival, so the roof is him saying no to someone who asked. It also answers "Natsuki coaching her rival."
+- **He decides at the festival on screen [P]:** after the stage he ends up in the class exhibit of Natsuki's photographs, sees the two lit windows she took in April, and goes to the roof.
+- **December, one of two:** (a) **he asks and agrees to wait.** He asks Nanoha ("It's hers to tell. Ask her."), then Natsuki ("After New Year. I promise."), and chooses to wait; the bloom beats her to it and she keeps the promise at the boulder. (b) **He is told.** He brings her his dream of the woman binding his wrist, and she finishes it: "You're late." He then knows the claim and feels none of it; Christmas is a second choice made knowing; the bloom makes him feel it. The gap between reader and hero drops from about eight chapters to about five, by his own doing. Cost: December and Christmas are heavier, all three know from then on, and her "not because of her" moves earlier. Story thinks (b) is the stronger story; he said there's "not really a good way for him to find out sooner" without hurting the bloom, heard this one, and asked to sleep on it.
+- **After the hill road he goes back up it at night with the sword [P];** nothing comes; Takatsuki won't let him go alone again.
+- **January:** at the boulder she refuses the old claim and nothing else ("Not because of her. If you come, come for April to now"); he tells her first again, as on the roof; the walk home is a fork (the night of the fight he went to her door; now he goes home) [P].
+- **Yuzu:** step back like Ryōsuke and Rika (the coworker who flirts, no scenes of her own, the ally evening as one short gag), or a clean cut. His only answer so far: "Poor Yuzu."
+- **An idea that covers 4 and 5:** the deleted drafts come back as how we stay with Natsuki in November and December, as short unsent messages to Chie.
+- **Not yet discussed:** 2, 4, 5, 6, 7, 8 and the smaller ones.
+
