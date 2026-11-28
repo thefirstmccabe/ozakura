@@ -42,9 +42,9 @@ from pathlib import Path
 
 FIVE = {"K": "Kōhei", "Na": "Nanoha", "Nt": "Natsuki", "T": "Takatsuki", "A": "Akane"}
 SIDE = ["Rika", "Ryōsuke", "Kirishima", "Yuzu", "Chie", "Mio", "Emi", "Kazuo", "Genji", "Mom", "Fairy"]
-SCREEN = ["CG", "insert", "gag", "still", "anim", "imagined"]
+SCREEN = ["CG", "insert", "gag", "anim", "imagined"]
 KNOWN_TAGS = set(SCREEN) | {"Nanoha", "Natsuki", "comic", "dread", "A+T", "family", "kendo", "uncanny", "Built", "D", "Map", "P",
-                            "ink", "song", "Rev", "flag"}  # ink: the old life's brush-and-ink manga; song: a music sequence; Rev: changed in the latest revision; flag: needs CG or manga?
+                            "ink", "song", "Rev", "flag"}  # ink: brush and ink, the old life's look (manga, or a CG); song: a music sequence; Rev: changed in the latest revision; flag: needs CG or manga?
 HEADS = {"K": "Kōhei", "Na": "Nanoha", "Nt": "Natsuki", "T": "Takatsuki", "A": "Akane", "Kz": "Kazuo", "none": "nobody"}
 HEAD_ORDER = ["K", "Na", "Nt", "T", "A", "Kz", "none"]
 T_START, T_END = "<!-- tables:start -->", "<!-- tables:end -->"
@@ -188,7 +188,8 @@ def shown(tags):
     """How a scene is shown, in words, from its screen tags (plain sprites if none)."""
     t = set("CG" if x.startswith("CG×") else x for x in tags)
     bits = []
-    if "ink" in t:
+    ink_cg = "ink" in t and "insert" not in t and "CG" in t  # a dream or flash of the old life, as one picture
+    if "ink" in t and not ink_cg:
         bits.append("brush-and-ink manga")
     elif "gag" in t:
         bits.append("gag manga")
@@ -199,9 +200,7 @@ def shown(tags):
     elif "anim" in t:
         bits.append("animation attempt")
     if "CG" in t:
-        bits.append("CG")
-    if "still" in t and "song" not in t and "CG" not in t:
-        bits.append("living still")
+        bits.append("CG in brush and ink" if ink_cg else "CG")
     if "imagined" in t:
         bits.append("imagined")
     return " + ".join(bits) if bits else "sprites"
@@ -255,7 +254,7 @@ def md_tables(data):
         out.append(f"| {c['label']} | {c['whose']} | {c['closeness']} | {c['uncanny']} |")
     out.append("")
     out.append("### On screen: CGs, inserts and the rest")
-    names = {"CG": "CGs", "insert": "Manga inserts", "gag": "Gag inserts", "still": "Living stills", "anim": "Animation attempts", "imagined": "Imagined scenes"}
+    names = {"CG": "CGs", "insert": "Manga inserts", "gag": "Gag inserts", "anim": "Animation attempts", "imagined": "Imagined scenes"}
     out.append("| Ch | " + " | ".join(names[k] for k in SCREEN) + " |")
     out.append("|---|" + "---|" * len(SCREEN))
     tot = {k: 0 for k in SCREEN}

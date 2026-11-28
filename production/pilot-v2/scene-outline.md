@@ -12,6 +12,7 @@
   - **4.2** is played straight, not for laughs ("No comic style bc it's sad"), with a CG of Nanoha's look and Natsuki seeing it.
   - **4.4:** the memory manga ends on a full page of her hugging Kōhei, and her eyes; the fairy is drawn and talking but her face is held back until the night of the bloom [P, approved]. 4.4 now ends the chapter.
   - **4.5** (Monday practice) leaves Ch4 and opens Ch5 as 5.1.
+- **Third round (Nov 28, author; also not yet written into the scenes below):** the dream (1.8) is brush and ink, as every image of the old life is until the recall, so its CG is redrawn. The split second of snow at the tree (3.4) stays in color [P]. The fever dream, the eyes and the other dreams past Ch4 follow the same rule (canon §2).
   - **Natsuki's mother is a nurse,** to be planted before the wound care (the scene list puts it in 6.4 and 9.1 [P]); nothing in Ch1–4 has to change for it.
   - The chapters were renumbered once on Nov 27 (Ch1–4 unchanged): `production/scene-list/id-map-nov27.md`. Later-chapter numbers in this outline's notes are the old ones.
 

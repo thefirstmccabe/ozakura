@@ -249,7 +249,7 @@ function markButtons(id){
   return wrap;
 }
 
-var TAGTEXT = {'CG':'CG','insert':'manga','gag':'gag manga','still':'living still','anim':'animation attempt','imagined':'imagined scene',
+var TAGTEXT = {'CG':'CG','insert':'manga','gag':'gag manga','anim':'animation attempt','imagined':'imagined scene',
   'ink':'brush and ink','song':'music sequence','Rev':'changed',
   'comic':'comic','dread':'dread','A+T':'Akane and Takatsuki','family':'family','kendo':'kendo','uncanny':'uncanny',
   'Built':'built','D':'decided','Map':'chapter map','P':'new [P]'};
@@ -265,7 +265,7 @@ function chipsFor(s){
   tags.forEach(function(t){
     var cls = 'chip', text = TAGTEXT[t] || t;
     if(t === 'flag') return;
-    if(s.head && (t === 'CG' || /^CG×/.test(t) || t === 'insert' || t === 'gag' || t === 'still' || t === 'anim' || t === 'imagined' || t === 'ink' || t === 'song') && !/^CG×/.test(t) && t !== 'still') return;
+    if(s.head && (t === 'CG' || /^CG×/.test(t) || t === 'insert' || t === 'gag' || t === 'anim' || t === 'imagined' || t === 'ink' || t === 'song') && !/^CG×/.test(t)) return;
     if(t === 'Nanoha' || t === 'Natsuki'){ cls += ' who'; text = 'triangle: ' + t; }
     else if(/^CG×/.test(t)) text = t.replace('CG×', '') + ' CGs';
     else if(/^SB/.test(t)) text = 'scene bank ' + t.slice(2);
@@ -352,7 +352,7 @@ function tableSection(main){
   w2.appendChild(t2); main.appendChild(w2);
   // presentation
   main.appendChild(el('h3', null, 'On screen: CGs, inserts and the rest'));
-  var kinds = [['CG','CGs'],['insert','Manga inserts'],['gag','Gag inserts'],['still','Living stills'],['anim','Animation attempts'],['imagined','Imagined scenes']];
+  var kinds = [['CG','CGs'],['insert','Manga inserts'],['gag','Gag inserts'],['anim','Animation attempts'],['imagined','Imagined scenes']];
   var w3 = el('div', 'tablewrap'), t3 = el('table'), h3 = el('tr'); h3.appendChild(th('Ch'));
   kinds.forEach(function(k){ h3.appendChild(th(k[1], 'num')); }); t3.appendChild(h3);
   var tot = kinds.map(function(){ return 0; });
