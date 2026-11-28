@@ -2,7 +2,9 @@
 
 Written by the reader-test thread (Nov 28) from the brief (`README.md` §3) and Planning's cold-reader prompt (`production/pipeline/review/cold-reader.md`), adapted to a scene-by-scene summary. `reader_files.py` reads this file: everything under a `## Stop N` heading is appended to that part's reading text.
 
-**How it runs.** Eight fresh agents, four per version, each in its own folder that holds only the parts released so far. Reader *k* of version A and reader *k* of version B get the same persona, so the two groups are matched. A reader gets part 1, writes `stop1.md`, and only then is part 2 copied into its folder, and so on. Readers are told to open nothing else. Each stop's answer file is copied out as soon as it is written, so later stops can't revise it.
+**How it runs.** Sixteen fresh agents, eight per version: four on Opus and four on Fable for each (the author's OK, Nov 28: "Do it your way"; the brief asked for eight in all). More readers, because four per version only shows large gaps; two models, because Fable wrote both lists and a second model is a cross-check. Each reader has its own folder, which holds the prompt below as `START.txt` and only the parts released so far. The four personas repeat in every group of four, so the groups are matched. A reader gets part 1, writes `stop1.md`, and only then is part 2 copied into its folder, and so on. Readers are told to open nothing else. Each stop's answer file is copied out as soon as it is written, so later stops can't revise it.
+
+The agent's own first message is only: "You are taking part in a reader test. Your instructions are in `<folder>/START.txt`. Read that file with your Read tool and follow it exactly. Open only the files it names; don't list or search any folder."
 
 **Questions added to the brief's list** (this thread's call, so the report's five questions can be answered from what readers said; all are worded the same for both versions): how much they want to keep reading and what they most want to find out (every stop); how the bloom and the old-life chapter landed (stop 3); whether anyone's silence bothered them (stop 4); how the girls' talk in Ch37 landed, whether they lost track of either girl, and a last "did the wrong girl win" (stop 5). At stop 5 "who will he end up with" and "who is the dream woman" are dropped, since the story has answered both.
 
@@ -32,7 +34,9 @@ Rules:
 When `stop{N}.md` is written, reply with one line saying so. You'll then be told when the next part is in your folder.
 
 ## Follow-up
-`part{N}.txt` is now in your folder (`{DIR}`). Read that one file, answer the questions at its end, and write your answers to `{DIR}/stop{N}.md`. Same rules as before: open nothing else, don't edit earlier stops, answer as the reader you are. Reply with one line when it's written.
+(Sent to every reader after each stop, with the part number filled in.)
+
+Part {N} is in your folder now: part{N}.txt. Read that one file, answer the questions at its end, and write your answers to stop{N}.md in the same folder. Same rules: open nothing else, don't edit earlier stops, answer as the reader you are. Reply with one line when it's written.
 
 ## Stop 1
 ===== STOP 1: questions =====

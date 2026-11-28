@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """Run sheet for the Kyoto trial's outline readers (the reader-test thread, Nov 28).
 
-    reader_files.py setup              build both reading texts, make eight reader folders, release part 1
-    reader_files.py start R            print the first prompt for reader R (A1..A4, B1..B4)
-    reader_files.py collect R N        check and snapshot reader R's stopN.md
-    reader_files.py release R N        copy partN.txt into reader R's folder and print the follow-up message
-    reader_files.py assemble           write readers/<R>.md (raw answers) into this folder
-    reader_files.py tally              print every number the readers gave, as JSON
+    reader_files.py setup          build both reading texts, make the sixteen reader folders, release part 1
+    reader_files.py wait N         wait until every reader has written stopN.md (or say who hasn't)
+    reader_files.py round N        snapshot and check every stopN.md, then release part N+1 to every reader
+    reader_files.py assemble       write readers/<R>.md (raw answers) into this folder
+    reader_files.py tally          print every number the readers gave, as JSON
 
-Reader folders live outside the repo (RT_ROOT, default /home/claude/rt) under random names, and hold only
-the parts released so far. The full texts and the snapshots of the answers live in RT_STAGE.
+A reader's name is version, persona, model: A3f is version A, persona 3, on Fable; B1o is version B,
+persona 1, on Opus. Reader folders live outside the repo (RT_ROOT, default /home/claude/rt) under random
+names and hold only START.txt (the prompt) and the parts released so far. The full texts and the
+snapshots of the answers live in RT_STAGE.
 """
 import json
 import os
@@ -18,13 +19,16 @@ import secrets
 import shutil
 import subprocess
 import sys
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 ROOT = os.environ.get("RT_ROOT", "/home/claude/rt")
 STAGE = os.environ.get("RT_STAGE", "/home/claude/.rt-stage")
 LISTS = {"A": os.path.join(REPO, "story", "scene-list.md"), "B": os.path.join(HERE, "scene-list.md")}
-READERS = [v + str(k) for v in "AB" for k in range(1, 5)]
+MODELS = {"o": "opus", "f": "fable"}
+READERS = [v + str(k) + m for m in MODELS for v in "AB" for k in range(1, 5)]
+QUESTIONS = {1: 7, 2: 8, 3: 8, 4: 10, 5: 12}
 
 
 def sections():
@@ -40,6 +44,13 @@ def sections():
 
 def key():
     return json.load(open(os.path.join(STAGE, "key.json")))
+
+
+def persona(n):
+    for line in sections()["Personas"].split("\n"):
+        if line.startswith(f"{n}. "):
+            return line[3:].strip()
+    raise KeyError(n)
 
 
 def setup():
@@ -59,50 +70,53 @@ def setup():
         d = os.path.join(ROOT, secrets.token_hex(4))
         os.makedirs(d)
         os.makedirs(os.path.join(STAGE, "answers", r), exist_ok=True)
-        k[r] = {"version": r[0], "persona": int(r[1]), "dir": d}
+        k[r] = {"version": r[0], "persona": int(r[1]), "model": MODELS[r[2]], "dir": d}
+        with open(os.path.join(d, "START.txt"), "w", encoding="utf-8") as f:
+            f.write(sec["Prompt"].replace("{PERSONA}", persona(int(r[1]))).replace("{DIR}", d).replace("{N}", "1") + "\n")
+        shutil.copy(os.path.join(STAGE, r[0], "part1.txt"), os.path.join(d, "part1.txt"))
     json.dump(k, open(os.path.join(STAGE, "key.json"), "w"), indent=1)
     for r in READERS:
-        shutil.copy(os.path.join(STAGE, r[0], "part1.txt"), os.path.join(k[r]["dir"], "part1.txt"))
-    print(json.dumps(k, indent=1))
+        print(r, k[r]["model"], k[r]["dir"])
 
 
-def persona(n):
-    for line in sections()["Personas"].split("\n"):
-        if line.startswith(f"{n}. "):
-            return line[3:].strip()
-    raise KeyError(n)
-
-
-def start(r):
-    k = key()[r]
-    print(sections()["Prompt"].replace("{PERSONA}", persona(k["persona"])).replace("{DIR}", k["dir"]).replace("{N}", "1"))
-
-
-def release(r, n):
-    k = key()[r]
-    if not os.path.exists(os.path.join(STAGE, "answers", r, f"stop{n - 1}.md")):
-        sys.exit(f"{r}: stop {n - 1} not collected yet")
-    shutil.copy(os.path.join(STAGE, r[0], f"part{n}.txt"), os.path.join(k["dir"], f"part{n}.txt"))
-    print(sections()["Follow-up"].replace("{DIR}", k["dir"]).replace("{N}", str(n)))
+def wait(n, limit=540):
+    k, t0 = key(), time.time()
+    while True:
+        missing = [r for r in READERS if not os.path.exists(os.path.join(k[r]["dir"], f"stop{n}.md"))]
+        if not missing or time.time() - t0 > limit:
+            break
+        time.sleep(10)
+    time.sleep(5)  # let the last file finish writing
+    print(f"stop {n}: {len(READERS) - len(missing)} of {len(READERS)} written after {int(time.time() - t0)} s; missing: {' '.join(missing) or 'none'}")
 
 
 def collect(r, n):
     k = key()[r]
     src = os.path.join(k["dir"], f"stop{n}.md")
-    if not os.path.exists(src):
-        sys.exit(f"{r}: {src} is missing")
-    text = open(src, encoding="utf-8").read()
-    want = {1: 7, 2: 8, 3: 8, 4: 10, 5: 12}[n]
-    missing = [q for q in range(1, want + 1) if not re.search(rf"^\W*Q{q}\b", text, re.M)]
     dst = os.path.join(STAGE, "answers", r, f"stop{n}.md")
-    if os.path.exists(dst):
-        sys.exit(f"{r}: stop {n} already collected")
-    shutil.copy(src, dst)
+    if not os.path.exists(src):
+        return f"{r} stop {n}: MISSING"
+    if not os.path.exists(dst):
+        shutil.copy(src, dst)
+    text = open(dst, encoding="utf-8").read()
+    missing = [q for q in range(1, QUESTIONS[n] + 1) if not re.search(rf"^\W*Q{q}\b", text, re.M)]
     # earlier stops must not have been edited since they were collected
     changed = [m for m in range(1, n) if open(os.path.join(k["dir"], f"stop{m}.md"), encoding="utf-8").read()
                != open(os.path.join(STAGE, "answers", r, f"stop{m}.md"), encoding="utf-8").read()]
-    extra = sorted(set(os.listdir(k["dir"])) - {f"part{m}.txt" for m in range(1, 6)} - {f"stop{m}.md" for m in range(1, 6)})
-    print(f"{r} stop {n}: {len(text.split())} words; missing labels {missing or 'none'}; earlier stops edited {changed or 'none'}; other files {extra or 'none'}")
+    allowed = {"START.txt"} | {f"part{m}.txt" for m in range(1, 6)} | {f"stop{m}.md" for m in range(1, 6)}
+    extra = sorted(set(os.listdir(k["dir"])) - allowed)
+    flags = "; ".join(x for x in (f"missing labels {missing}" if missing else "", f"EARLIER STOPS EDITED {changed}" if changed else "",
+                                  f"other files {extra}" if extra else "") if x)
+    return f"{r} stop {n}: {len(text.split())} words" + (f"; {flags}" if flags else "")
+
+
+def round_(n):
+    k = key()
+    for r in READERS:
+        line = collect(r, n)
+        if n < 5 and "MISSING" not in line:
+            shutil.copy(os.path.join(STAGE, r[0], f"part{n + 1}.txt"), os.path.join(k[r]["dir"], f"part{n + 1}.txt"))
+        print(line)
 
 
 def assemble():
@@ -111,7 +125,8 @@ def assemble():
     for r in READERS:
         k = key()[r]
         name = {"A": "A, the list of record", "B": "B, the Kyoto trial"}[k["version"]]
-        parts = [f"# Reader {r}\n\nVersion {name}. Persona {k['persona']}: {persona(k['persona'])}\n\nRaw answers, as the reader wrote them at each stop.\n"]
+        parts = [f"# Reader {r}\n\nVersion {name}. Model: {k['model'].capitalize()}. Persona {k['persona']}: {persona(k['persona'])}\n\n"
+                 "Raw answers, as the reader wrote them at each stop.\n"]
         for n in range(1, 6):
             p = os.path.join(STAGE, "answers", r, f"stop{n}.md")
             body = open(p, encoding="utf-8").read().strip() if os.path.exists(p) else "(no answer)"
@@ -136,11 +151,12 @@ def score(body, name=None):
 
 
 def word(body, options):
-    m = re.search(r"\b(" + "|".join(options) + r")\b", body[:160], re.I)
+    head = re.sub(r"yes\s*/\s*(partly\s*/\s*)?no", "", body[:200], flags=re.I)  # a copied "yes / no" label is not an answer
+    m = re.search(r"\b(" + "|".join(options) + r")\b", head, re.I)
     return m.group(1).lower() if m else None
 
 
-def tally():
+def tally_rows():
     rows = {}
     for r in READERS:
         rows[r] = {}
@@ -173,14 +189,16 @@ def tally():
                 d["earned"] = word(answer(t, 8), ["yes", "partly", "no"])
                 d["wrong_girl"] = word(answer(t, 9), ["yes", "no"])
             rows[r][n] = d
-    print(json.dumps(rows, indent=1))
+    return rows
 
 
 if __name__ == "__main__":
     cmd, args = sys.argv[1], sys.argv[2:]
-    if cmd in ("collect", "release"):
-        {"collect": collect, "release": release}[cmd](args[0], int(args[1]))
-    elif cmd == "start":
-        start(args[0])
+    if cmd == "wait":
+        wait(int(args[0]), *(int(x) for x in args[1:]))
+    elif cmd == "round":
+        round_(int(args[0]))
+    elif cmd == "tally":
+        print(json.dumps(tally_rows(), indent=1))
     else:
-        {"setup": setup, "assemble": assemble, "tally": tally}[cmd]()
+        {"setup": setup, "assemble": assemble}[cmd]()
