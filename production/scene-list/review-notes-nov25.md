@@ -453,3 +453,8 @@ He came back the same evening with a direction, not a decision:
 - **The bloom** keeps what nobody has, on the page or off it: the year from his side, his death and the promise. He goes in with a name and no feeling.
 - **Open for him:** whether she says yes when asked; whether he asks in mid-December or on New Year's night at the shrine (the later timing protects more and gains less).
 
+**His replies the same evening (leanings, not decisions; nothing applied):**
+- "I think he works out it's Natsuki even … but late, not too long before the bloom."
+- "I still kinda like Natsuki asking him, and if he decides before Nanoha basically confesses at the speech that kinda works too. I do like both those moments. We can figure out the rest later." So Natsuki asking him as herself in Kyoto is back on the table, alongside him deciding on screen before the speech. They fit together: she asks, he decides before Nanoha speaks, he answers Natsuki on the roof, and he is the one who asks Nanoha.
+- Still open: whether he asks Natsuki about the dream woman before Christmas or after; what she answers; everything in "Not yet discussed" above.
+
