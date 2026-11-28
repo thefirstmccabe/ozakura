@@ -356,3 +356,45 @@ He asked for a view of only what needed him ("anything where you feel like you n
 - **Still open by his choice:** 44.6, what he writes on the form.
 Applied to `story/scene-list.md` and canon the same afternoon. The answered "Your call" lines are gone from the list; the page itself still shows them, because it wasn't rebuilt.
 
+## Natsuki: who knows what, and when (settled in discussion, Nov 28 afternoon; NOT applied)
+This is Q14, the question he was "still pretty torn on." It was talked through in the scene-list thread after the third round. **Nothing below is in `story/scene-list.md` or canon yet;** both still describe the old arrangement (she knows from September, shown from outside until Ch37). Apply only at his go. Scene IDs are the current ones.
+
+### His objection to the old arrangement
+"It forces us outside of Natsuki's head for like 20 chapters." Counted: her head closed after 18.6 and opened at 37.3, which is Ch19–36 plus the interlude; in that stretch Nanoha has 18 scenes in her head and Natsuki none, and it covers her not being chosen, the transfer news, Christmas alone and the grief after the dream.
+
+### Decided by him
+- **Her knowledge moves from September to Kyoto.** "No matter what we do … we move her knowledge up to Kyoto. So that's locked, regardless."
+- **Before Kyoto she suspects a connection at most,** and even that is kept off the page "or it will be too easy to guess the mystery." Her head stays open through September and October.
+- **Rejected: in her head but coy** (Story's "locked drawer," a secret the text labels and won't open). "I don't think that's workable."
+- **Chosen: she knows at Kyoto, and the reader knows too.** "The best version is she knows at Kyoto and the reader knows too." "This version feels right enough to me." He named three viable options and dropped the other two: Kyoto with the reader kept out (still twelve chapters outside her head) and learning at the bloom ("she just got rejected, and then we pile on and make it even worse").
+- **Her memories go past the wedding,** because at the wedding they aren't in love yet: "we have to go a little bit past the wedding … We don't go all the way up to the wolf and death, but I think we have to show a bit more." This replaces Nov 27's "only up to the wedding."
+- **She gets it all at once in Kyoto.** Story's idea of spreading the memories through her interludes while he dates Nanoha is out: "too sad. We'd have to kill Nanoha at the end if we do that."
+- **Nanoha learns the same night in Kyoto** (Story's option 1; "I like option 1 the best too"), and Nanoha can sense much more from there on: "we can go much heavier on Nanoha knowing something is up … before we couldn't because it would have revealed the mystery early."
+- **Christmas is their real first kiss,** and the bride in the hood goes: "We could lose the mysterious scene that we have because there's no longer a reader mystery. I like Christmas for the first kiss before all the scary stuff really picks up." This reverses Nov 27's almost-kiss.
+- **How the reader learns it, his staging:** "we can show both girls going to sleep, and then the old memories are [brush and ink]. So you won't really be able to tell which girl it is, especially if it's from kind of her point of view … But then we get the wedding day reveal in color with the red hair."
+- **Kōhei is told that both girls knew: "Probably."** (Who tells him is Story's, below.)
+
+### Story's proposals inside that, not objected to, all [P]
+- **Where her memory stops:** through the ordinary year of the marriage (the veranda, his late returns, binding the cut on his wrist, "You're late"), and nothing of the last winter: no rumors, no walk, no wolf, no death. She doesn't know how it ended. So December stays clean (she has nothing that could have warned anyone), and the bloom still gives her his death and the promise.
+- **Before Kyoto:** her interludes work as they did before the kiss. Her body does things and she doesn't know why; she gives herself ordinary reasons. No theory appears on the page.
+- **After Kyoto her interludes face forward** (the posting, her photographs, being a friend to the girl who won). She decided in Kyoto, and the text doesn't keep reopening it.
+- **The Kyoto night, in order:** the kimono day (25.5: the passing wedding, the sash); both girls asleep; the memories in ink from her eyes; the color reveal as her reflection while she is being dressed for the wedding (her own eyes can't show her hair); Natsuki awake; Nanoha awake too; Nanoha asks, and Natsuki doesn't lie ("I'm telling you so you know I won't use it"). **A second pact:** Natsuki stays silent, Nanoha stops hiding. It rhymes with the eve of the fight, where Nanoha trusts Natsuki with her secret.
+- **That night moves ahead of the two hours** (26.1, 26.2), which then carry it as written: the photograph Natsuki never shows anyone, and Nanoha on the long steps finally saying the hard thing. Kōhei's wedding dream (26.4) stays: the same night, from outside.
+- **The festival** is then Nanoha walking onto the stage knowing she is up against a past life.
+- **Who tells Kōhei:** Natsuki, at the boulder in Ch34, because it is her secret: "I've known since Kyoto, and I didn't tell you, because I didn't want this to be why." Then that Nanoha knows. In Ch35 he asks Nanoha why she never said, and her answer is his own from September, turned around: "She asked me to let her."
+- **Ch35** loses "this time nothing stops the kiss." It still ends on a kiss, the first he gives her knowing everything; the cost (the dream of her hands never returns) is unchanged.
+- **The recall at the bloom** shows the same wedding from his side. It gets shorter and leans on his side and the ending, since the reader already has her side of the marriage.
+
+### Knock-ons listed, not yet worked through
+- **Ch37 (Since Summer) loses its job:** the reader and Nanoha have known since Kyoto, and the deleted drafts (37.3) aren't needed with her head open. Dissolve it, or give the chapter something else.
+- **Scenes that move into her head:** the posting (28.4), Christmas alone (32.4), her waking (34.1a), and parts of September and October (the tree at dawn, the tournament chapter).
+- **Scenes that lose their mystery job:** the bride at Christmas (32.3) and "Snow" (32.5), out; Nanoha and the branch in the photograph (30.4) and "what she senses" (30.5), to fold into one scene of her watching the two of them spar, knowing.
+- **34.1a and 34.2:** "she is not surprised" and "doesn't say so; he doesn't ask" both change.
+- **Canon's hard rule** ("nothing confirms the dream woman before the bloom") becomes "before Kyoto"; the clue ledger and the reader numbers follow. After Kyoto the number to protect is Nanoha's support, and the tripwire to watch is "the wrong girl won."
+- **Art:** her face and hair are hidden until Kyoto, not the bloom.
+- **The two Nov 27 proposals** under "Natsuki knows before Kōhei" are overtaken: the reader simply knows, and Kōhei is told.
+- **POV rule 3** (outside only from the kiss night to Ch37) goes; her head never closes.
+
+### The reader test
+Story proposed testing before rebuilding (three versions of a Ch18–37 treatment, identical up to Kyoto, four fresh readers each, in a separate thread, with his blind read of a key scene). He first agreed ("I agree we should test it"), then, once this version was worked out: "I'm sort of inclined to skip the test." **Open.** Story's fallback if it is skipped: Pass 2 already runs each Part past outline readers, so Parts 4 and 5 can carry the tripwire questions there.
+
