@@ -2,7 +2,7 @@
 
 **For a fresh thread that runs the readers.** Kickoff line: "Reader-test thread. Start from production/scene-list/trial-kyoto/README.md." Read the repo's `CLAUDE.md` and the status board first. This thread reads and reports. It does not edit `story/`, canon or either scene list; the scene-list thread applies whatever the author picks.
 
-**Run on Nov 28.** The report is `results.md`, with each reader's raw answers and the tally in `readers/`. It ran with sixteen readers instead of the eight below (the author's OK); the prompt, the personas, the question sheets and how it was run are in `reader-prompt.md`, and `reader_files.py` is the run sheet.
+**Run on Nov 28.** The report is `results.md`, with each reader's raw answers and the tally in `readers/`. It ran with sixteen readers instead of the eight below (the author's OK); the prompt, the personas, the question sheets and how it was run are in `reader-prompt.md`, and `reader_files.py` is the run sheet. A head-to-head followed the same evening, with four readers who each read both versions (`head-to-head.md`, `head_to_head.py`); its findings are the last section of `results.md`.
 
 ## 1. What is being decided
 Whether the story changes when Natsuki learns who she was, and when the reader does. The author has all but chosen the new version ("this version feels right enough to me"); the readers are a check on its one known risk before the list is rebuilt. The discussion and every decision in it are in `production/scene-list/review-notes-nov25.md`, section "Natsuki: who knows what, and when." Read that section; it is short.

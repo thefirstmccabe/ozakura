@@ -1,19 +1,20 @@
 # Kyoto trial: what the readers said
 
-The reader-test thread, Nov 28. Sixteen fresh readers, eight on each version, read the story as a scene-by-scene summary in five parts and answered at each stop. **A** is the list of record (`story/scene-list.md`: she knows from September, and the reader isn't told until Ch37). **B** is the Kyoto trial (`scene-list.md` in this folder: she learns in Kyoto, and the reader learns with her). Each reader's raw answers are in `readers/`, and every number is in `readers/tally.md`. This report says what the readers said. It doesn't propose changes; where readers stumbled is named and left for the clean-up pass.
+The reader-test thread, Nov 28. Sixteen fresh readers, eight on each version, read the story as a scene-by-scene summary in five parts and answered at each stop. **A** is the list of record (`story/scene-list.md`: she knows from September, and the reader isn't told until Ch37). **B** is the Kyoto trial (`scene-list.md` in this folder: she learns in Kyoto, and the reader learns with her). Each reader's raw answers are in `readers/`, and every number is in `readers/tally.md`. This report says what the readers said. It doesn't propose changes; where readers stumbled is named and left for the clean-up pass. A head-to-head with four more readers, who each read both versions, was added the same evening; it is the last section.
 
 ## Summary
 
 1. **B passes the check it was run for.** The tripwire didn't fire. All sixteen readers said the wrong girl did not win, at stop 4 and again at the end.
 2. **Nanoha keeps her support in B.** How much readers wanted her ran 1.8 to 4.9 points lower in B than in A at stops 2 to 5. On identical text at stop 1 the two groups already differed by 1 to 5 points depending on the question, so only the gap right after the festival is at the edge of a finding.
 3. **The second choice reads the same in both:** "partly earned," sixteen of sixteen. All sixteen said he decides out of sight on one walk home, and nine said Natsuki had already said no. Neither has anything to do with Kyoto.
-4. **Knowing from Kyoto cost the bloom no more than guessing cost it in A.** The bloom and the old life scored 8.9 of 10 in both. Two B readers took a point off for already knowing; three A readers took one off for having guessed. A's secret wasn't holding: A's readers had Natsuki at 67% by the festival and 87% after the old life.
+4. **Knowing from Kyoto cost the bloom no more than guessing cost it in A.** The bloom and the old life scored 8.9 of 10 in both. Two B readers took a point off for already knowing; three A readers took one off for having guessed. A's secret wasn't holding: A's readers had Natsuki at 67% by the festival and 87% after the old life. Side by side it did cost something: all four head-to-head readers found A's bloom the stronger one.
 5. **What B gained:** the mirror reveal, and no doubt about what Natsuki had known (four of A's eight were still asking at stop 4). The Opus readers also wanted to keep reading more after the festival.
 6. **What B lost: Ch37.** It scored 5.6 against A's 7.8, the one clear gap in the numbers. All eight B readers said it goes over what they already had. A's deleted drafts, which B cuts, were praised by seven of A's eight. The whole story scored 8.2 in B against 8.6 in A, a small gap that points the same way in both models.
 7. **Nanoha's two months of silence** bothered six of B's eight more than Natsuki's silence did. They read it as loyalty with fear or self-interest in it, and nobody called it deceit. Four felt the two girls were running his life.
 8. **B only half fixes being shut out of Natsuki's head.** All eight A readers lost her for a long stretch that began somewhere between the kiss and the festival. B's readers still lost her in November and December (five) and after the boulder (five).
 9. **The bigger problems are in both versions:** readers can see the clues being balanced between the girls, most never see him decide at the festival, he never has to refuse a Natsuki who is asking, the "two lives" line, the December road, the summer chapters, and the ending's last silence.
 10. **Limits:** a line per scene tests the shape of the story and not how the prose will feel; these are simulated readers whose numbers bunch together; and it is one run.
+11. **Head-to-head, added later:** four readers who read both versions split two and two, each preferring the one they read second, so it shows no overall preference. Scene by scene they agreed: B is better for Natsuki, the Kyoto trip and the festival; A for the bloom, Christmas, Kōhei and Ch37.
 
 ## How it was run
 
@@ -149,3 +150,38 @@ These came up in both versions, so they are in the story whichever one wins. Cou
 - **The readers were not perfectly blind.** Each reader's session started with a one-line index entry for the project notes that includes the words "wolf legend" and three cast names. Three readers reported it (A2f, A4f, B1f); assume all sixteen had it. Nobody opened the notes. It is the same for both versions, so it doesn't bear on the comparison, but it may have softened the wolf's arrival for everyone.
 - **Gaps in the scene numbers showed,** and B has more of them (26.3–26.4, 37.2–37.4). Two B readers read the jump from 37.1 to 37.5 as a missing middle of the conversation.
 - **A's readers were never told the bride's name** (section 3).
+
+## Head-to-head (added the same evening)
+
+The author asked which version readers preferred, which the first run couldn't say, since each reader saw only one. Four fresh readers read both: the whole of one version, a short answer sheet, then the other version from Kyoto on. H1 and H4 read the list of record (A) first; H2 and H3 read the Kyoto trial (B) first. Each order had one Opus and one Fable reader. The setup is in `head-to-head.md` and the raw answers are `readers/H1.md` to `H4.md`.
+
+**Overall: no preference this test can see.** All four preferred the version they read second, three "clearly" and one "slightly," and each scored it half a point to a point higher. That is two for B (H1, H4) and two for A (H2, H3), split exactly along reading order. Three of the four said they would have picked the same version in the other order. Four readers can't separate a real preference from the pull of the second reading.
+
+**Scene by scene they agreed, whichever they read first.** Asked which version did each thing better:
+
+| | Kyoto trial (B) | List of record (A) | Same |
+|---|---|---|---|
+| Natsuki | 4 | 0 | 0 |
+| The Kyoto trip | 4 | 0 | 0 |
+| His choice at the festival | 4 | 0 | 0 |
+| The bloom and the old life | 0 | 4 | 0 |
+| The girls' talk in Ch37 | 0 | 4 | 0 |
+| Kōhei | 0 | 3 | 1 |
+| The weeks as a couple, Christmas included | 1 | 3 | 0 |
+| Nanoha | 2 | 2 | 0 |
+| The days after the bloom and the second choice | 2 | 2 | 0 |
+| The ending | 0 | 0 | 4 |
+
+The rows that split two and two split by reading order, as did the overall pick and the two questions about pull and stakes.
+
+- **B wins the front of the stretch.** "The ink turning to color in the mirror is the best single moment in either version" (H4); H3, who picked A, called it "the best single image in either version." On the festival roof, "I knew what she was holding and not saying, so it hurt right then, not in hindsight" (H4). Natsuki was better in B for all four, including the two who picked A: "Seeing her wake in Kyoto and decide not to use it is the moment I fell for her" (H3).
+- **A wins the back of it.** The bloom is "an actual reveal" there (H3); in B "half of that is already spent in Kyoto" (H4). This sharpens the first run, where the two groups scored the bloom the same: side by side, all four found A's bloom stronger, one of them only slightly. Ch37 was better in A for all four, which matches the first run. Three preferred A's Christmas, where the stopped kiss "gave those weeks teeth" (H4). Three preferred A's Kōhei, who has something of his own to hide; in B "he's the last to know for two months while the girls sort it out around him" (H4).
+- **Nanoha split by order,** with a reason on each side. In B she "walks onto that stage knowing exactly what she's up against" (H4). In A she "goes up on that stage on her own nerve," and "this time I actually worried she'd lose" (H2).
+
+**What each would carry over from the version they didn't pick:**
+- H1 (picked B): the deleted drafts, starting from Kyoto instead of August.
+- H4 (picked B): the kiss that doesn't happen on Christmas Eve. "With me knowing whose face that is, and Nanoha able to guess why he flinched, I think it would hurt even more."
+- H2 (picked A): the festival roof from Natsuki's side.
+- H3 (picked A): Natsuki waking in Kyoto and deciding something, without the reader being told what.
+
+**Limits.** Four readers and one run. The second version was read as three early scenes plus the story from Kyoto on, so it was a shorter and fresher read than the first. H2 and H4 noted that their sessions started with the repo's working-rules page and the memory index line; neither carries plot.
