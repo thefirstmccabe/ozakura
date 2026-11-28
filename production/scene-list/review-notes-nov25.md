@@ -398,3 +398,12 @@ This is Q14, the question he was "still pretty torn on." It was talked through i
 ### The reader test
 Story proposed testing before rebuilding (three versions of a Ch18–37 treatment, identical up to Kyoto, four fresh readers each, in a separate thread, with his blind read of a key scene). He first agreed ("I agree we should test it"), then, once this version was worked out: "I'm sort of inclined to skip the test." **Open.** Story's fallback if it is skipped: Pass 2 already runs each Part past outline readers, so Parts 4 and 5 can carry the tripwire questions there.
 
+### The trial version, and his check of it (Nov 28)
+Built at his go ("Please proceed. Yes.") as `production/scene-list/trial-kyoto/scene-list.md`; the list of record and canon are unchanged. He went through its "needs you" scenes on the trial page.
+- **Kept:** 25.6, 25.7, 27.5 (his telling her, from her side), 32.4 (Chie isn't told about the past life), 32.5 (the Christmas window scene stays, as Nanoha's one quiet night), 34.2, R.3 (the shorter recall), and the rest by leaving them alone.
+- **23.2:** "Not sure if enough or not" (how much of September and October is in her head). Left for after the readers.
+- **25.9:** "So this is the next night? I think Natsuki wakes up from the dream overwhelmed with emotion. Not sure but I think we can run tests and decide later." It is the same night; the trial's wording now says so, has her wake overwhelmed, and has Nanoha hear her wake.
+- **35.3:** "I don't remember what he said lol." The September line ("She asked me to let her") was only a proposal in canon and wasn't in the list, so the trial adds it to 19.6. The list of record doesn't have it yet.
+- **37.1:** marked change: "We're retelling this too much but it's good enough for the test." Left for the clean-up pass.
+- **44.6:** still open.
+

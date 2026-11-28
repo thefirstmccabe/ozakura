@@ -14,7 +14,7 @@ Whether the story changes when Natsuki learns who she was, and when the reader d
 | Christmas | An almost-kiss, broken by a vision of the bride | Their first kiss |
 | Kōhei learns she knew | Never, on the page | At the boulder in Ch34, from Natsuki |
 
-The two files are identical through Ch18 and differ little before Ch25 (B adds one short Natsuki interlude, 21.2a, and tells 23.2 from her side). B was built from A by `make_trial.py` in this folder; "What changed in this revision" in the trial file lists every difference. The author's page for the trial, with the guesses marked for him: "Ōzakura scene list, trial version: Kyoto" (slug `44d7d70d-828d-432c-a603-9a7fc2de5dac`, https://claude.ai/artifact/9W4WRW1oJ3sNoMRxnUjUpT).
+The two files are identical through Ch18 and differ little before Ch25 (B adds one short Natsuki interlude, 21.2a, tells 23.2 from her side, and gives 19.6 the line "She asked me to let her," which January calls back to). B was built from A by `make_trial.py` in this folder; "What changed in this revision" in the trial file lists every difference. The author's page for the trial, with the guesses marked for him: "Ōzakura scene list, trial version: Kyoto" (slug `44d7d70d-828d-432c-a603-9a7fc2de5dac`, https://claude.ai/artifact/9W4WRW1oJ3sNoMRxnUjUpT).
 
 ## 2. What the readers get
 One line per scene, about 10,000 words per version. That is enough to judge the shape of the story and not how the prose will feel; say so in the report.
@@ -59,6 +59,9 @@ Write `production/scene-list/trial-kyoto/results.md`, with each reader's raw ans
 4. **Nanoha knowing:** in B, does her keeping it from him for two months read as loyalty or as deceit?
 5. **Anything both groups stumbled on,** since that is a problem in the story whichever version wins.
 Report what the readers said. Don't propose plot changes beyond naming where they stumbled; the clean-up pass belongs to the scene-list thread and the author.
+
+## 4a. The author's check of the trial (Nov 28)
+He went through the trial's marked guesses and kept them, so the trial file is the version he approved for testing. Two things he left open on purpose, to decide after the readers: whether enough of September and October is in Natsuki's head (23.2), and how the girls' talk in Ch37 should work ("we're retelling this too much but it's good enough for the test"). If readers say anything about either, report it.
 
 ## 5. Afterwards
 Add a row to the production log and update the status board's "Waiting on the author" line. The author picks; the scene-list thread then applies the pick to `story/scene-list.md` and canon, and does a clean-up pass over the whole story before Pass 2.
