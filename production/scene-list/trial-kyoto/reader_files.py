@@ -171,7 +171,9 @@ def tally_rows():
                 a = answer(t, 1)
                 d["ends"] = {x: pct(a, x) for x in ("Nanoha", "Natsuki", "neither")}
                 a = answer(t, 4)
-                d["dream"] = "TOLD" if re.search(r"\bTOLD\b", a) else {x: pct(a, x) for x in ("Nanoha", "Natsuki", "someone else")}
+                # "told" only when the reader gave no percentages: two readers wrote "so I won't write TOLD" after theirs
+                d["dream"] = ("TOLD" if re.search(r"\bTOLD\b", a) and pct(a, "Natsuki") is None
+                              else {x: pct(a, x) for x in ("Nanoha", "Natsuki", "someone else")})
                 d["keep"] = score(answer(t, 7))
             else:
                 d["satisfied"] = score(answer(t, 1))
