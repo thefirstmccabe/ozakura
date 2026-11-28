@@ -437,3 +437,19 @@ Smaller: the clue-balancing shows early (seven); his mother's turnaround is quic
 - **An idea that covers 4 and 5:** the deleted drafts come back as how we stay with Natsuki in November and December, as short unsent messages to Chie.
 - **Not yet discussed:** 2, 4, 5, 6, 7, 8 and the smaller ones.
 
+### His seed for complaints 1 and 3 (Nov 28, evening; discussion only, NOTHING applied)
+He came back the same evening with a direction, not a decision:
+- "His agency and intelligence should increase across the story. So he's buffeted by everything that's going wrong in his life at the start. He takes increasing control as it goes on."
+- "Maybe he puts together … something about the dream woman." Then: "I think it's more of a bits and pieces, then asks her if she's the woman in his dreams, but doesn't get the level of detail that she gets."
+- "He takes more initiative in choosing a girl, maybe we don't have both girls effectively ask him. I think he's got to be the one to ask, well, Nanoha I guess, since she's the one that wins." (This sets aside Story's proposal that Natsuki ask him as herself in Kyoto.)
+
+**What the head-to-head adds here** (`trial-kyoto/results.md`, last section): no overall preference (all four picked the version they read second), but scene by scene they agreed. The Kyoto version is better for Natsuki, the Kyoto trip and the festival; the list of record for the bloom, Ch37, Christmas (three of four) and Kōhei (three of four). The reason given for Kōhei is his diagnosis: in the old version he has something of his own to carry and hide (the stopped kiss); in the Kyoto version "he's the last to know for two months while the girls sort it out around him" (H4). H4, who picked the Kyoto version, would bring back the kiss that doesn't happen, because the reader now knows whose face it is.
+
+**Story's reading of the seed, proposed to him (all [P], none decided):**
+- **The ladder.** Spring and summer: things happen to him (already so). September: the bottom, then the first help accepted. Festival: he decides and asks. December: he works it out and asks. January to March: he leads, and the plan is his. The last chapter's form closes it. Most of it is already latent; what is missing are the rungs between the festival and the bloom, which is the stretch the readers complained about.
+- **Festival.** He decides on screen before Nanoha goes up (the exhibit, the two lit windows), so for one chapter he and the reader are ahead of the girls. Her stage moment stays hers but no longer decides him. Natsuki first on the roof, as now; then he asks Nanoha.
+- **December.** His pieces (the wrist being bound and the September bandaging, "You're late," the sash in Kyoto and the hooded bride that night, her at the tree at dawn, what happens when they spar). The hill road proves the eyes are real, so the woman is too. He asks Natsuki. The pact's limit becomes: she won't tell him, and she won't lie if he works it out and asks. So the girls' silence stops being management and becomes a door only he can open. She says yes and gives him nothing more ("I don't want it to be why"). He then tells Nanoha himself, which is where "That was hers to tell" and perhaps "I thought it was you" would move.
+- **Christmas** stays their first kiss, and is now one he chooses knowing. The stopped kiss could come back earlier in December, as the thing that sends him to Natsuki.
+- **The bloom** keeps what nobody has, on the page or off it: the year from his side, his death and the promise. He goes in with a name and no feeling.
+- **Open for him:** whether she says yes when asked; whether he asks in mid-December or on New Year's night at the shrine (the later timing protects more and gains less).
+
