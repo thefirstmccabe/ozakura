@@ -6,7 +6,7 @@
 
 Every decision through Oct 8, 2026 is folded in. When the author decides something, edit this document in place, add a line to the revision record (`story/canon-revisions.md`), and log it in the production log.
 
-Last updated 2026-11-27 (the Nov 1–25 handoffs folded in, then the scene-list thread's Nov 25 decisions, then the author's review of the whole scene list, Nov 25–26, then his second round, Nov 27; revision record in `story/canon-revisions.md`). **Chapter numbers here follow the one renumber of Nov 27** (Ch1–4 unchanged; the old-to-new table is `production/scene-list/id-map-nov27.md`); a line that cites an older numbering says so. **The scene-level plan for the whole story is `story/scene-list.md`** (from Nov 25; a draft until the author approves it).
+Last updated 2026-11-28 (the Nov 1–25 handoffs folded in, then the scene-list thread's Nov 25 decisions, then the author's review of the whole scene list, Nov 25–26, then his second round, Nov 27, then his third, Nov 28; revision record in `story/canon-revisions.md`). **Chapter numbers here follow the one renumber of Nov 27** (Ch1–4 unchanged; the old-to-new table is `production/scene-list/id-map-nov27.md`); a line that cites an older numbering says so. **The scene-level plan for the whole story is `story/scene-list.md`** (from Nov 25; a draft until the author approves it).
 
 **Related docs:**
 - `ozakura/pilot-notes.md`: what the shipped pilot invented (marked [P]), and the agreed fixes waiting on the revision hold.
