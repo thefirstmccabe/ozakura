@@ -284,6 +284,7 @@ function sceneRow(s){
   if(s.tags && s.tags.indexOf('Rev') >= 0) row.className += ' changed';
   if(s.head && s.head !== 'K') row.className += ' nonk';
   if(s.flag) row.className += ' flagged';
+  if(s.call) row.className += ' needsyou';
   row.appendChild(el('div', 'id', s.id));
   var p = el('p', 'txt'); p.appendChild(el('b', null, s.title + '. ')); p.appendChild(document.createTextNode(s.line)); row.appendChild(p);
   if(s.changed){ var g = el('p', 'chg'); g.appendChild(el('b', null, 'What changed: ')); g.appendChild(document.createTextNode(s.changed)); row.appendChild(g); }
@@ -388,10 +389,10 @@ function build(){
   var how = el('div', 'how');
   ['Tap Keep, Change or Cut on any scene. Tap a note field and use the mic on your keyboard to dictate.',
    'Everything saves as you go. When you finish, tell the thread you’re done; Copy notes is the backup if saving fails.',
-   'A pink tag means I invented it. A pink box is a question only you can answer.'].forEach(function(x){ how.appendChild(el('p', null, x)); });
+   'A pink tag means I invented it. A pink box is a question for you, or something I invented in the last round for you to check.'].forEach(function(x){ how.appendChild(el('p', null, x)); });
   if(DATA.changes && DATA.changes.length) how.appendChild(el('p', null, 'A solid “changed” tag marks a scene that changed or is new since your review.'));
   if(DATA.heads) how.appendChild(el('p', null, 'Every scene starts with two tags: whose head we are in (dark when it isn’t Kōhei’s) and how it is shown. An orange tag means something physical happens and nothing shows it yet; Keep takes my suggestion.'));
-  how.appendChild(el('p', null, 'The Show button in the top bar cycles through everything, changed scenes, scenes outside Kōhei’s head, and flagged scenes.'));
+  how.appendChild(el('p', null, 'The Show button in the top bar cycles through everything, the scenes that need you (a question, or something invented in the last round), changed scenes, scenes outside Kōhei’s head, and flagged scenes.'));
   main.appendChild(how);
   if(DATA.changes && DATA.changes.length){
     var wc = el('details', 'whatchanged'); wc.appendChild(el('summary', null, 'What changed in this revision'));
@@ -483,7 +484,7 @@ document.getElementById('copy').addEventListener('click', function(){
 });
 document.getElementById('sheetselect').addEventListener('click', function(){ var t = document.getElementById('sheettext'); t.focus(); t.select(); try{ t.setSelectionRange(0, t.value.length); }catch(e){} });
 document.getElementById('sheetclose').addEventListener('click', function(){ document.getElementById('sheet').classList.remove('open'); });
-var FILTERS = [['Show: everything', null], ['Show: changed', 'changed'], ['Show: not Kōhei’s head', 'nonk'], ['Show: flagged', 'flagged']];
+var FILTERS = [['Show: everything', null], ['Show: needs you', 'needsyou'], ['Show: changed', 'changed'], ['Show: not Kōhei’s head', 'nonk'], ['Show: flagged', 'flagged']];
 var filterAt = 0, filterBtn = document.getElementById('filter');
 function available(i){ return !FILTERS[i][1] || !!document.querySelector('.scene.' + FILTERS[i][1]); }
 function setFilter(i){

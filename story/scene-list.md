@@ -12,7 +12,7 @@
 - **flag** marks a scene whose point is something physically happening (a fight, a crowd, physical comedy, a group all doing something) but which has neither a CG nor manga. The "Flag" line under it says what I'd give it. Built scenes in Ch1–3 weren't audited; they get it when you re-review those chapters in the game. All twenty flags from the second revision were settled on Nov 28, so nothing is flagged now.
 - **Sources:** Built (in the built Ch1–3), D (decided by the author or in canon as Decided), SB and a number (canon's scene bank), Map (the chapter map's proposal), **P (invented by this thread)**. D and P together means he decided the beat and the staging is this thread's.
 - **"Changed"** under a scene says in a few words what changed in this revision.
-- **"Your call"** under a scene is a question only the author can answer. Open items in canon are proposed here, never settled.
+- **"Your call"** under a scene is a question for the author. In this revision it also marks everything this thread invented, or read into one of his notes, in the third round, so he can check those and skip the rest (the Show button's "needs you" filter). A line starting "New to you" hasn't been discussed. A line starting "You said yes in the thread" was agreed in conversation and is shown so he can check it in place. Open items in canon are proposed here, never settled.
 - **What manga is used for** (from the review): fights and matches; the old life; a few long wordless or near-wordless sequences (the kiss night, Nanoha's kitchen table, her answer at the festival); childhood memories; and silent physical comedy sprites can't do (the umbrella).
 - **Brush and ink is the old life's look everywhere** (the author, Nov 28), not only in the recall: the dreams, the eyes, the road, the flashes in his fights and the bride at Christmas are drawn that way from Ch1, and color comes only inside the recall (the wedding and the death). Childhood memories stay in warm color, so the two pasts never blur. The split second of snow at the tree (3.4) stays in color [P]: it is the present-day tree. Dream scenes with no CG tag have no picture yet.
 - **The fairy** is in the story at three levels: drawn and talking, but with her face held back, in Nanoha's childhood memories; a light that lives in Nanoha's room and window scenes from Ch8 until the bloom; whole and talking after it, and visible to all five from January.
@@ -60,6 +60,7 @@ It opens in the winter to come (Chapter 0), then the opening credits, then April
 - **3.2 The window talk.** Across the three-foot gap: Usagi-san's time-out, "You're not the only person who loves her," and Nanoha simply tells him Natsuki is coming on Saturday. *(head:K · Nanoha · CG · Built · D)*
 - **3.3 Saturday practice and the walk up.** She reads him in sparring and he can't read her, and she takes a clean point off him; on the shrine steps she catches him mid-laugh on camera. *(head:K · Natsuki · CG · kendo · Built · D)*
 - **3.4 The Great Cherry.** Under the tree, for a split second, it stands in snow. He definitely sees it. It isn't clear whether the girls do, and nobody says anything. *(head:K · CG · uncanny · Built · D)*
+  - *Your call:* New to you. Mine: every old-life image goes to brush and ink, but this split second of snow stays in color, because it is the present-day tree. OK, or ink here too?
 - **3.5 Tea and the steps.** Over tea Genji tells the new girl the tree's legend: it bloomed once in winter, the year something came down from the hills, and the town says it blooms when it needs protecting. On the steps he stumbles and says "Just stopping for a rest," Nanoha says it with him, and nobody explains. She asks Natsuki to lunch. *(head:K · dread · Built · D)*
 - **3.6 Lunch at the Tachibanas'.** The whole table over Emi's mountain of food; Mio orders Kōhei around and loses to Natsuki at Street Brawlers. *(head:K · CG×2 · comic · family · Built · D)*
 
@@ -94,6 +95,7 @@ It opens in the winter to come (Chapter 0), then the opening credits, then April
 - **6.4 The porridge war.** Nanoha is already cooking in his kitchen when Natsuki arrives with her own and can't find a bowl. Her mother is a nurse, she points out; Nanoha points out whose kitchen it is. Akane referees. *(head:none · gag · comic · SB13b · D · P)*
 - **6.5 Fever dream.** Her hands on his wrist again, cool this time, and he can't tell which hands are real. The real ones are Nanoha's, checking on him; we never show whose they are, only that she is in the room when he surfaces, so the reader makes the guess he makes. Then he loses the fight to get up. *(head:K · CG · ink · uncanny · Map · Rev)*
   - *Changed:* The real hands are Nanoha's, and the reader isn't told. The dream is brush and ink. Losing the fight to get up moves here from 6.6.
+  - *Your call:* You said yes in the thread; check it in place. The real hands are Nanoha's, and we show only that she is in the room when he surfaces.
 - **6.6 He stays down.** The house without him: the two girls wash up side by side; Akane waters Dad's plants on the balcony. *(head:none · CG · family · SB13b · P · Rev)*
   - *Changed:* Nobody's head now: he is upstairs in bed and can't see any of it.
 
@@ -105,8 +107,10 @@ It opens in the winter to come (Chapter 0), then the opening credits, then April
 - **7.3 Usagi-san.** Why that rabbit, as manga: at seven, after her friend was gone, Kōhei saved up and bought it for her. *(head:Na · Nanoha · insert · D)*
 - **7.4 Game night.** All five at Takatsuki's. He plays the fighting game the way he does kendo, flawless and by the book. Kōhei can't beat him and gets ridiculously angry. One CG of the match itself. *(head:K · gag · CG · comic · Map · P · Rev)*
   - *Changed:* Added a CG of the fighting game.
+  - *Your call:* New to you. I kept the gag manga and added your CG of the game. Or did you mean a CG instead of the gag manga?
 - **7.5 Moved.** That night the rabbit is facing the room again. Nanoha blames Kōhei across the windows; he's innocent. The rabbit's move is the same picture twice: how she left him, and how she finds him. A small status bar for his sentence is worth trying here [P]. *(head:K · Nanoha · CG · uncanny · comic · Map · Rev)*
   - *Changed:* A CG for the rabbit's move, as the same picture twice, and a status bar to try [P].
+  - *Your call:* You said yes in the thread; check it in place. The rabbit's moves are the same picture twice, and the status bar gets its first try here.
 
 ## Part 2 — Rain and summer (June–August)
 The rivalry comes into the open and stays friendly: an umbrella each girl cheats for, a pact made over a fever, two lunches on one desk. The first of the bad dreams comes with the first storm. Summer is the cast at its happiest and the triangle at full tilt, with Kōhei feeling the pull toward Natsuki and, at the fireworks, looking. The one thing he wants for himself, the late-summer qualifier, is being eaten by his shifts. Akane's place in the club costs her a bad day at the summer meet, where his anger first shows. The season ends quietly, at Obon, before the night that breaks it.
@@ -170,10 +174,12 @@ The rivalry comes into the open and stays friendly: an umbrella each girl cheats
 - **12.2 No help.** Takatsuki walks him from the practice he's leaving early to the shift that's costing him it, with the qualifier a month off, and hears about the new hire. He asks three clarifying questions and has no advice at all. *(head:K · comic · kendo · D · P)*
 - **12.3 Customers.** Nanoha and Natsuki come in for dinner and watch Yuzu work on him. They have a pact; she didn't sign it. For one evening they're allies. Gag manga: the two of them drawn very exaggerated and angry. *(head:Na · gag · comic · Map · D · Rev)*
   - *Changed:* Now gag manga, with the two girls in an exaggerated angry style.
+  - *Your call:* New to you. I made the whole scene gag manga and dropped its CG. Right, or keep a CG too?
 - **12.4 Point to Tachibana.** Nanoha orders, very politely, in a way that leaves Yuzu flustered. Natsuki awards the point. *(head:Nt · Nanoha · comic · D · P · Rev)*
   - *Changed:* Natsuki's head now.
 - **12.5 Sleepover.** Nanoha's room: Natsuki, Rika and Akane. The rivalry is a joke everyone's in on, and Akane admits there's someone she likes and won't say who. Rika tells the story of the stage at fourteen [P: who tells it]: Nanoha froze in front of the whole school, and Kōhei got her off it without anyone laughing. *(head:Nt · Nanoha · CG · comic · A+T · Map · P · Rev)*
   - *Changed:* Natsuki's head now. The stage story is told here; its own scene (27.3) is cut.
+  - *Your call:* New to you. Mine: Rika is the one who tells the stage story. OK, or someone else (Akane, or Nanoha against herself)?
 - **12.6 The cat.** Nanoha dreams she's the pet cat of a married Kōhei and Natsuki, and wakes up furious at the girl asleep beside her. *(head:Na · Nanoha · gag · comic · SB4)*
 - **12.7 Nine volumes.** He's left out a romcom where the childhood friend loses. She reads all of it and lectures him across the windows. *(head:Na · Nanoha · gag · comic · SB5)*
 - **12.8 The window.** "Do you have any idea how that feels for the childhood friend—" She hears herself and slams the window. Usagi-san goes into time-out. *(head:K · Nanoha · CG · comic · SB5)*
@@ -211,6 +217,7 @@ The rivalry comes into the open and stays friendly: an umbrella each girl cheats
 - **15.2 Seeds.** Watermelon on the veranda; Mio on Kazuo's motorcycle making engine noises; Akane keeps Takatsuki's score at seed-spitting. *(head:K · CG · comic · A+T · family · P)*
 - **15.3 The ghost story.** At dusk Takatsuki tells the legend, correctly and without believing a word: it follows you home; if you fall, it has you; say you're only resting. The legend is drawn as manga while he tells it. *(head:K · insert · dread · D · Rev)*
   - *Changed:* Now shown: the legend as manga while he tells it (my pick of your "CG or manga").
+  - *Your call:* New to you. You said CG or manga. I picked manga: the legend drawn while he tells it. OK?
 - **15.4 The horror movie.** All three on the couch, the others around them. Nanoha picks the film, as a ploy, and is the one who is truly terrified. Natsuki loves these and fakes being scared, badly. He has one on each arm, and only one of them means it. *(head:K · gag · comic · SB11 · Rev)*
   - *Changed:* Nanoha picks the film now, as a ploy, and is the one truly scared; Natsuki fakes it. Gag manga.
 - **15.5 Stay awake.** Past midnight Nanoha makes him keep talking across the windows because she can't sleep. *(head:K · Nanoha · CG · SB11)*
@@ -281,6 +288,7 @@ One night undoes the summer. After he loses the qualifier he has wanted since sp
 - **19.7 Together.** Takatsuki, captain now, says it has to be reported and that he'd rather they went together. "You scared her. You scared me too." *(head:K · kendo · D)*
 - **19.8 The adviser.** A few days' suspension at home, with a guardian called in: Kazuo sits in the parent's chair [P]. A few weeks' suspension from the club, and no outside matches until April. The club itself could have lost regionals over one member, which is what Takatsuki was protecting by reporting at once. Next time it's expulsion from the school; only his family situation and Takatsuki's word are saving him. *(head:K · kendo · D · Rev)*
   - *Changed:* Closer to what a school would do: home suspension, a guardian called in [P], and the club's regionals at risk. From general practice; kendo wasn't checked specifically.
+  - *Your call:* You said yes in the thread; check it in place. A few days' home suspension, Kazuo in the parent's chair, and the club's regionals at risk. Kendo itself wasn't checked.
 - **19.9 At the door.** Suspended from the club, he still gets Takatsuki, who turns up with his gear: they train in Kazuo's yard, at Kazuo's invitation. Akane answers the door, and thanks him for getting Nanoha home. *(head:K · A+T · family · D · P)*
 - **19.10 Crying.** He dreams of her hands again. This time she isn't scolding him. She's crying. *(head:K · uncanny · Map · P)*
 
@@ -293,6 +301,7 @@ One night undoes the summer. After he loses the qualifier he has wanted since sp
   - *Changed:* New: the moms' talk is shown from inside the room, in nobody's head (your call).
 - **20.2 The books.** Within the month Kazuo and Emi have found Mom bookkeeping she can do from the back room, and Kōhei hands back two shifts a week. *(head:K · family · D · P · Rev)*
   - *Changed:* Confirmed, and Emi is in it with him (your note).
+  - *Your call:* New to you. I read your note "He and Emi" as Kazuo and Emi finding the work together. Right?
 - **20.3 The hospital.** A year and a half ago: Dad, thin, tells him to help his mother and look after his sister. In the corridor he asks Kazuo for something too. *(head:K · CG · family · D)*
 - **20.4 Interlude: Nanoha, at the funeral.** One manga sequence through 20.6, in her words. His mother doesn't come. People murmur. A fifteen-year-old stands as chief mourner, and Nanoha watches from the second row. *(head:Na · Nanoha · insert · family · D)*
 - **20.5 The bills.** That night he sits at the kitchen table working out how many shifts it takes. She walks in without knocking, for the first time, and does her homework across from him. *(head:Na · Nanoha · insert · family · D)*
@@ -304,8 +313,10 @@ One night undoes the summer. After he loses the qualifier he has wanted since sp
 - **21.1 At the tree.** Out running at dawn he sees Natsuki standing alone under the great cherry. She leaves before he can call out. *(head:K · Natsuki · CG · uncanny · Map)*
 - **21.2 You really don't see it.** On the bridge, walking home [P]: she tells him plainly that Nanoha is in love with him. He does see it, and admits why he hasn't let himself: he's scared of anything between them changing. *(head:K · Natsuki · D · Rev)*
   - *Changed:* Placed on the bridge [P], where 23.6 ends.
+  - *Your call:* You said yes in the thread; check it in place. It happens on the bridge, walking home.
 - **21.3 The confession.** A third-year calls her out to the gate at lunch. At the table, Kōhei, Nanoha, Takatsuki and Akane, her seat is empty, and Rika comes back with the news: she didn't say no right away. We watch him hear it, and Nanoha watch him [P]. *(head:K · Natsuki · D · Rev)*
   - *Changed:* The confession stays offstage; the scene is the lunch table [P].
+  - *Your call:* You said yes in the thread; check it in place. The confession stays offstage, and the scene is the lunch table with her seat empty.
 - **21.4 More than he expected.** It sits in his chest all day. He has feelings for both of them, and now he knows it. *(head:K · Natsuki · D)*
 - **21.5 She said no.** Natsuki turns the boy down the next morning. Nanoha, who saw, leaves a canned coffee on her desk without a word. *(head:Na · P)*
 - **21.6 The smell.** He and Akane come home together to meat-and-potato stew: Mom at the stove with Emi, making it a little too sweet, the way Dad liked. *(head:K · CG · family · D)*
@@ -348,6 +359,7 @@ The in-between. Banned from matches, Kōhei learns form from Takatsuki, hears fr
 - **24.5 What he said.** The same hospital room, the part he wasn't there for: Dad to Kazuo, already sorry. "He told me he was afraid he'd asked too much of you." *(head:K · CG · family · D)*
 - **24.6 The sword.** Kazuo said what he thought of that night the day after it (19.1). Tonight he could take the sword back, and doesn't. *(head:K · family · D · P · Rev)*
   - *Changed:* The accounting moved to the day after the fight (19.1). This keeps only the sword.
+  - *Your call:* New to you. With the accounting moved to September, this scene is only Kazuo leaving him the sword. Keep it as a scene, or fold it into the one before?
 - **24.7 Homework.** She comes in through his kitchen without knocking and works across the table from him. Neither mentions it. *(head:K · Nanoha · CG · P)*
 - **24.8 Her window.** That night she opens hers first, and the light is on her sill. They talk about nothing until one. *(head:K · Nanoha · CG · D)*
 - **24.9 Packing.** Akane helps him pack for Kyoto and makes him promise not to call home more than once a day. *(head:K · comic · family · P)*
@@ -358,6 +370,7 @@ The in-between. Banned from matches, Kōhei learns form from Takatsuki, hears fr
 **Changes:** Away from shifts and family he gets the whole trip, and Nanoha starts watching Natsuki's hands.
 - **25.1 Rooms.** Ishida lectures the boys' room on temple history. At breakfast the girls report that Rika claimed the middle futon and fell asleep first [P]. *(head:K · comic · D · Rev)*
   - *Changed:* Stays in his head: the girls' room is reported at breakfast [P].
+  - *Your call:* New to you. Mine: to stay in his head, the girls' room is reported at breakfast. OK, or just cut it?
 - **25.2 Sights.** The trip in full, the way manga do it: the famous places shown and talked about, Ishida lecturing, Natsuki's camera on everything. *(head:K · CG×2 · comic · D)*
 - **25.3 The deer.** The Nara day. Takatsuki bows to the deer by the guidebook and they bow back only to him. Kōhei, who is irrationally afraid of deer, gets mugged for his crackers. *(head:K · CG · comic · D)*
 - **25.4 Interlude: Akane.** The house without him. She waters Dad's plants, and her mother comes out onto the balcony and asks which one is which. *(head:A · CG · family · D · P)*
@@ -394,6 +407,7 @@ The in-between. Banned from matches, Kōhei learns form from Takatsuki, hears fr
 - **28.3 Boundaries.** Yuzu, kept on for weekends after the summer, tries one "Senpai~" too many, and he tells her, kindly, that he has a girlfriend. *(head:K · comic · D · P)*
 - **28.4 The posting.** From outside, with no narration. One CG of her room: the flattened moving boxes come back out from behind her wardrobe. Over it, her text thread with Chie [P]: "Where to this time?" Her answer. "Have you told them?" No reply. Her father's next posting starts in April. She tells nobody here. *(head:none · Natsuki · CG · D · P · Rev)*
   - *Changed:* How it's shown: one CG and her texts with Chie [P].
+  - *Your call:* You said yes in the thread; check it in place. One CG of her room and her texts with Chie, with no narration.
 - **28.5 Natsuki-chan.** The two girls alone, printing Natsuki's festival photos. It's "Natsuki-chan" again. *(head:Na · Natsuki · CG · D · P)*
 - **28.6 At the edge.** On the shrine path her light, easy company for months now, is agitated and turned toward the hills. *(head:Na · Nanoha · uncanny · dread · D)*
 - **28.7 Nearer.** The eyes again that night, close enough to see they're set in something pale. *(head:K · uncanny · dread · Map)*
@@ -402,6 +416,7 @@ The in-between. Banned from matches, Kōhei learns form from Takatsuki, hears fr
 *When: November · Whose: neither · Closeness: none · Cast: K, T, A, Mom · Uncanny: Kōhei: a walk home he keeps counting, and nothing happens*
 **Changes:** He starts asking people for things, and asks his best friend to see his sister home.
 - **29.2 Asking.** He asks Akane what she wants over winter break, and asks Takatsuki to cover a club errand. Both are so surprised they say yes badly. *(head:K · comic · family · A+T · SB10)*
+  - *Your call:* New to you. With the bow moved to Ch28, this chapter is down to four short scenes. Leave it for now, or fold it into Ch30 when Part 4 is written out?
 - **29.3 The accounts.** He stops checking his mother's sums. *(head:K · family · D)*
 - **29.4 The letter.** School sends a letter home about walking in groups after dark. After his shift that night he catches himself counting the curve mirrors. *(head:K · dread · Map)*
 - **29.5 The favor.** School wants no one walking alone, Akane has her spells, and he has shifts he can't drop. He asks Takatsuki to walk her home on those nights. Takatsuki accepts as if sworn in. *(head:K · A+T · family · D · P)*
@@ -468,6 +483,7 @@ It opens with the old life, whole, dreamed by both of them the night of the bloo
   - *Changed:* He is getting wounded too.
 - **R.6 The trade.** The only move left: he drops his guard and stands open, as if spent, so that it commits to his throat, and as it bites he strikes it in the head. It is what he does in kendo all year, the strike that shouldn't have worked. For a breath it is only a wolf, odd, very large and old. Then it is gone like something long dead, and the mist with it. *(head:none · insert · ink · D · Rev)*
   - *Changed:* How he baits it: he stands open as if spent, and strikes as it bites. It is his bad habit in kendo.
+  - *Your call:* You said yes in the thread; check it in place. How he baits it: he stands open as if spent and strikes as it bites, and it is his bad habit in kendo.
 - **R.7 The promise.** Her kneeling in the snow with him. He is dying, so she does most of the talking: she'll wait for him, and he is to find her. "I'll wait. Don't be late. I promise." His last words are the promise too. The tree blooms over them, and the dream ends there, for both of them. *(head:none · Natsuki · insert · ink · D · P · Rev)*
   - *Changed:* She says she promises, too.
   - *Your call:* One of mine is still unconfirmed: the vow's form, the old saying that husband and wife are bound for two lives, so the promise is spent in this one and nothing hangs over Nanoha. Yes?
@@ -549,6 +565,7 @@ It opens with the old life, whole, dreamed by both of them the night of the bloo
 - **41.2 Bitter.** Natsuki says what it is to be asked to be the fallback, by someone who doesn't know she is meant to be gone by April. So she says that too. Nanoha tells her to stay; nobody has ever asked her to. Then she promises. *(head:Nt · Natsuki · D · P)*
 - **41.4 The windows.** At dinner Mom, who knows nothing, tells Akane to be careful at Nanoha-chan's tomorrow, with him at the table [P]. Later, at the windows, they talk about after: third year, next summer. "I love you." He starts to ask the next thing. *(head:K · Nanoha · CG · D · Rev)*
   - *Changed:* Mom's "be careful" moves here as one line [P]; its own scene (41.3) is cut.
+  - *Your call:* You said yes in the thread; check it in place. Mom's "be careful" is one line at dinner.
 - **41.5 After tomorrow.** She says it back, and stops him: "Ask me again after tomorrow." *(head:K · Nanoha · D)*
 - **41.6 Across.** For once he climbs across the gap. She is in her bed and he is on the floor beside it, holding her hand. Emi looks in, sees, smiles, and says nothing. *(head:K · Nanoha · CG · D · P · Rev)*
   - *Changed:* Her in bed, him on the floor holding her hand; Emi sees and says nothing.
@@ -579,6 +596,7 @@ It opens with the old life, whole, dreamed by both of them the night of the bloo
   - *Changed:* Unchanged, but Takatsuki's lead-up is new (43.3a).
 - **43.5 What it cost.** Natsuki, who knows what Nanoha was spending, gets back to her first. She is on the ground by the lamp, breathing, and can't stand [P]. *(head:Nt · Nanoha · CG · D · P · Rev)*
   - *Changed:* The goodbye moved to 42.6. This is now Natsuki reaching her first [P].
+  - *Your call:* You said yes in the thread; check it in place. With the goodbye moved up, this is Natsuki reaching her first, and Nanoha can't stand.
 - **43.6 Just resting.** They come out where the road lets out, and Akane is the only one standing. She hides the sword, gets under Nanoha's arm, "We're just stopping for a rest," and makes the call with the story ready: a huge stray dog went for them on an early club run, and ran off. *(head:A · CG · family · D · P · Rev)*
   - *Changed:* Confirmed: the stray-dog story and the hidden sword. One CG.
 
@@ -590,12 +608,15 @@ Spring. Everyone is alive and nobody is unchanged: a shoulder in a sling, a leg 
 **Changes:** Life goes on, chosen.
 - **44.1 What it cost.** One hospital room with too many visitors, and a stray-dog story the police can't disprove. His shoulder: no kendo until summer. Takatsuki's leg, which will never fully heal. Natsuki's face, stitched. Nanoha only looks spent, the way she did in February, and sleeps for a day [P]. His mother signs the forms. *(head:K · CG · family · D · P · Rev)*
   - *Changed:* Added: Nanoha looks only spent, so he has no reason to ask [P].
+  - *Your call:* You said yes in the thread; check it in place. Nanoha only looks spent, so he has no reason to ask.
 - **44.1a You'd never believe it.** Later Kazuo asks him what really happened. "You'd never believe it." Kazuo accepts that he doesn't need to know, if it's over. *(head:K · family · D · Rev)*
   - *Changed:* New, from your note.
 - **44.2 What she can't see.** Nanoha sweeping at the shrine; the light under the branch is just light. She tells him she can't see her friend anymore, and that this time they got to say goodbye. He can't fix it and doesn't try. He takes her sight for the whole price, and she lets him [P]: she never lies to him, and he never asks the right question. That she knew it could kill her stays between the two girls. *(head:K · Nanoha · CG · D · Rev)*
   - *Changed:* The argument is gone. He never learns the risk; it stays between the girls.
+  - *Your call:* You said yes in the thread; check it in place. He takes her lost sight for the whole price, and she lets him.
 - **44.2a Usagi-san.** One morning the rabbit has turned around again. She can't see her friend, and now she knows she is still there [P]. *(head:Na · Nanoha · CG · uncanny · P · Rev)*
   - *Changed:* New [P]: the rabbit tells her that her friend hasn't gone.
+  - *Your call:* You said yes in the thread; check it in place. The rabbit turns around again, which tells her that her friend is still there.
 - **44.3 White Day.** Takatsuki returns Akane's chocolate threefold, as custom requires, and walks her to her gate at his new pace; she times his rehab with the stopwatch he gave her. She thanks the road for seeing them home. No confession. *(head:A · CG · comic · A+T · D · P · Rev)*
   - *Changed:* Akane's head now, and one CG.
 - **44.4 Graduation.** Kirishima and the third-years leave. "Next Saturday?" Takatsuki asks, on crutches, and Kōhei, one-armed, says yes. *(head:K · CG · kendo · D · Rev)*
@@ -606,6 +627,7 @@ Spring. Everyone is alive and nobody is unchanged: a shoulder in a sling, a leg 
 - **44.7 In the frame.** Under the tree, in ordinary bloom, with everyone there. Natsuki has never been in one of her own photographs. She gives Nanoha the print from Kyoto, the one of him she never showed anyone, and Nanoha takes the camera and puts her in the frame. *(head:Nt · Natsuki · CG · D · P)*
 - **44.8 Again.** Under the tree, in ordinary bloom, he asks her again. She says yes. One branch of the tree is bare in the bloom; the girls can read it, and he can't [P]. *(head:K · Nanoha · CG×2 · anim · D · Rev)*
   - *Changed:* Added the bare branch [P].
+  - *Your call:* You said yes in the thread; check it in place. One bare branch in the last bloom.
 
 ### Epilogue — At the Old Grave
 *When: much later · Whose: Natsuki · Closeness: none · Cast: Nt, Fairy · Uncanny: Natsuki: the fairy comes out to her*
@@ -626,6 +648,7 @@ Spring. Everyone is alive and nobody is unchanged: a shoulder in a sling, a leg 
 - **Rewritten from your notes:** the horror film (15.4); how he baits the wolf (R.6); the school's punishment (19.8); the confession, heard at lunch (21.3); the posting, shown as one CG and her texts (28.4); the yukata scene (13.2); the night before (41.6).
 - **All twenty flags settled:** thirteen scenes get a CG, five join a manga sequence and two become gag manga. More CGs came from your notes (7.4, 7.5, 8.3, 10.1, 12.9, 23.4, 28.4, 31.8, 33.5).
 - **Confirmed by you, so no longer "Your call":** the tournament beats (5.5), the bookkeeping work, found by Kazuo and Emi (20.2), "You're late," through tears (34.3), the stray-dog story and the hidden sword (43.6), and Q10–Q13.
+- **To check ("Show: needs you" on the page):** 24 scenes. Nine are new to you (3.4, 7.4, 12.3, 12.5, 15.3, 20.2, 24.6, 25.1, 29.2). Thirteen are mine and you said yes to them in the thread (6.5, 7.5, 19.8, 21.2, 21.3, 28.4, R.6, 41.4, 43.5, 44.1, 44.2, 44.2a, 44.8). Two were already open (R.7, 44.6).
 - **Still yours:** the vow's form (R.7); what he writes on the form (44.6); the preparing sequence (42.1); how long the recall runs; and Q14.
 
 ## Changes from the chapter map (for other threads)
@@ -888,6 +911,28 @@ None.
 ### Every scene that needs the author's call, in story order
 | Scene | Question |
 |---|---|
+| 3.4 | New to you. Mine: every old-life image goes to brush and ink, but this split second of snow stays in color, because it is the present-day tree. OK, or ink here too? |
+| 6.5 | You said yes in the thread; check it in place. The real hands are Nanoha's, and we show only that she is in the room when he surfaces. |
+| 7.4 | New to you. I kept the gag manga and added your CG of the game. Or did you mean a CG instead of the gag manga? |
+| 7.5 | You said yes in the thread; check it in place. The rabbit's moves are the same picture twice, and the status bar gets its first try here. |
+| 12.3 | New to you. I made the whole scene gag manga and dropped its CG. Right, or keep a CG too? |
+| 12.5 | New to you. Mine: Rika is the one who tells the stage story. OK, or someone else (Akane, or Nanoha against herself)? |
+| 15.3 | New to you. You said CG or manga. I picked manga: the legend drawn while he tells it. OK? |
+| 19.8 | You said yes in the thread; check it in place. A few days' home suspension, Kazuo in the parent's chair, and the club's regionals at risk. Kendo itself wasn't checked. |
+| 20.2 | New to you. I read your note "He and Emi" as Kazuo and Emi finding the work together. Right? |
+| 21.2 | You said yes in the thread; check it in place. It happens on the bridge, walking home. |
+| 21.3 | You said yes in the thread; check it in place. The confession stays offstage, and the scene is the lunch table with her seat empty. |
+| 24.6 | New to you. With the accounting moved to September, this scene is only Kazuo leaving him the sword. Keep it as a scene, or fold it into the one before? |
+| 25.1 | New to you. Mine: to stay in his head, the girls' room is reported at breakfast. OK, or just cut it? |
+| 28.4 | You said yes in the thread; check it in place. One CG of her room and her texts with Chie, with no narration. |
+| 29.2 | New to you. With the bow moved to Ch28, this chapter is down to four short scenes. Leave it for now, or fold it into Ch30 when Part 4 is written out? |
+| R.6 | You said yes in the thread; check it in place. How he baits it: he stands open as if spent and strikes as it bites, and it is his bad habit in kendo. |
 | R.7 | One of mine is still unconfirmed: the vow's form, the old saying that husband and wife are bound for two lives, so the promise is spent in this one and nothing hangs over Nanoha. Yes? |
+| 41.4 | You said yes in the thread; check it in place. Mom's "be careful" is one line at dinner. |
+| 43.5 | You said yes in the thread; check it in place. With the goodbye moved up, this is Natsuki reaching her first, and Nanoha can't stand. |
+| 44.1 | You said yes in the thread; check it in place. Nanoha only looks spent, so he has no reason to ask. |
+| 44.2 | You said yes in the thread; check it in place. He takes her lost sight for the whole price, and she lets him. |
+| 44.2a | You said yes in the thread; check it in place. The rabbit turns around again, which tells her that her friend is still there. |
 | 44.6 | Still open, by your choice: what he writes. My proposal stands (university, to teach, with kendo) and so does the fallback (we don't see it). |
+| 44.8 | You said yes in the thread; check it in place. One bare branch in the last bloom. |
 <!-- tables:end -->
