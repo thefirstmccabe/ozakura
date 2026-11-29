@@ -516,3 +516,8 @@ All keep the bloom as the second reveal: the love from his side, the wolf, his d
 - **The hood stays on in his dreams until the bloom.** He knows whose face is under it and has never seen it; his own memory shows it to him in the recall (R.2). That is "knows but doesn't feel" as a picture.
 - This reopens his Nov 28 call that Christmas is their first kiss; it is his to make.
 
+**His calls (Nov 29, 9:30 am; decided in discussion, not applied):**
+- **She tells them before the hill road.** ("Before.")
+- **No adult helps her with the records.** "Let's just assume all the old records have been transcribed in a way she can read"; where she wants to be sure the transcription is right, "she can take a look at it and try to make it out." It isn't the kind of adult help the readers meant; the adults complaint is still to come ("We'll get to that in a bit"). Story's adult-helper idea is dropped.
+- Not yet answered: the stopped kiss at Christmas; the staging of the telling.
+
