@@ -600,3 +600,14 @@ The motorcycle gag keeps its distance ("days later"), since two readers found th
   4. A real recovery: weeks, not a day, with him nursing her, the reverse of the porridge war (6.4).
   No lifespan and no disability. Planting in Ch1–4 would go through the Pilot v2 outline; from Ch5 on it is the scene list's.
 
+**Nanoha's gift and price, his picture (Nov 29, 10:46 am; not applied):**
+- "Finding" doesn't quite fit ("but it's a possibility"). Making her very psychic all along "isn't going to work because it raises a bunch of other issues, things she should know that she doesn't."
+- **Latent, and she is afraid of it.** "She has a latent ability. She can feel it within her. She can feel the connection, but she's afraid to draw on it much. Because she doesn't know what it will do or how to use it. At the fight, she takes the risk."
+- **A physical sign of the drain in the final fight.** "We can't use a nosebleed because, of course, Stranger Things already used that. But something like that. We're already showing the branch dying. But I think we need something physical from her too."
+- **Exposition:** "we can probably use the pre-fight promise with Natsuki" (41.1–41.2).
+
+**Story's proposal on that picture (all [P]):**
+- **One tell all year: she won't touch the tree.** She holds back each time it stirs (at the great cherry in spring; the light turning toward the hills in November). December is the first time she lets it lead her, and it costs a little, with the same sign that March makes large. March is all of it. In April she puts her hand on the trunk at last and it is only bark, which is what she lost.
+- **The sign, three candidates:** cold (her hands like ice in December, climbing her arms in March, and weeks afterward when she can't get warm); a lock of her hair going white as she spends, which stays; or the color going out of her in the art while everything around her keeps it. They combine: cold in the story, color leaving her on screen, one white lock left as the mark. It should move in step with the branch dying (42.5a).
+- **The exposition, in 41.1:** a family precedent gives the risk a face. Of the Tachibana women who took the lamp out in bad winters, one came back with white hair and lived long, and one didn't come back. Then what happens to Nanoha is on that scale and the risk has come to something.
+
