@@ -1,0 +1,448 @@
+# Audit items, Nov 29: the source for the audit review page (build_audit_page.py).
+# The prose version is ../audit-nov29.md. Nothing here is applied to story/scene-list.md.
+#
+# @ ID | SRC            a change to an existing scene; the next line is the change
+# x ID | SRC            a cut;   m ID | SRC   a move
+# + ID after ID | SRC | tags | Title      a new scene; the next line is the scene
+# ? Qn | question       a question for the author, on the item above;  > what I'd do
+# = chN | note          a note on the chapter as a whole
+# part N | text         the Part's one-line summary of what changes
+# C id | Title | text   a call the thread would make itself
+# L text                left for Pass 2, or other docs
+# SRC: D = a call he made, placed; P = the thread's, provisional; L = his lean, not closed.
+
+part 1 | Small plants only: the boulder, Kazuo's skepticism, Natsuki's Classics, a few town customs, and Chapter 0's ending.
+part 2 | Summer isn't cut. Yuzu gets one chapter, the stage story goes, and a little dread is added.
+part 3 | Natsuki's head stays open after the kiss night. Mom's recovery starts slower. The Kyoto trip is announced ahead.
+part 4 | Most of the change is here: the Kyoto night, a festival with no speech, Natsuki's research and the telling, the rebuilt hill road, the stopped kiss.
+part 5 | Grief, not a second choice. The adults are asked. The kiss moves to Valentine's. Ch37 is open.
+part 6 | The costs show: the white lock, the leg, and parents who don't say yes at once.
+
+# ---------- Part 1
+@ P.0 | P
+The ending has to match the rebuilt hill road in Ch31: no voices and no flashlights come any more.
+? Q5 | How should Chapter 0 end now?
+> Cut as it starts to come at him, before the shinai breaks, with an engine far off. Or end on one headlight through the trees.
+
+@ 1.1 | P
+The hill road's curve mirror, the one from Chapter 0, is in the daylight backgrounds from here on. One background element, Production's, when Ch1–3 are re-reviewed.
+
+@ 1.8 | P
+The picture is being redrawn in ink anyway: he sits on the boulder under the branch while she binds his wrist. That puts the boulder in the old life from Ch1. (You agreed to use it earlier; V1 and V3 are both at the house, so this is where it can be.)
+
+= ch2 | No changes.
+
+@ 3.4 | DP
+They sit on the boulder under the tree (your call). Nanoha, who grew up under it, doesn't touch the tree; Natsuki does [P]. That starts Nanoha's tell: all year she won't touch it.
+
+@ 3.5 | P
+Natsuki is the one who asks Genji for the legend, as she does in every new town. It plants her interest in a place's history.
+
+@ 3.6 | P
+At the table Kazuo has no time for his father's winter-bloom story. Your idea (a facts-and-material man), planted the day we hear the legend.
+
+@ 4.1 | DP
+Classics is the one subject Natsuki needs no help with. You said to plant it early; putting it here is mine.
+
+@ 4.3 | P
+Leaving at dusk she notices every porch light on the street is on, "for whoever's late," and a lamp going up the hill. Two of the town customs that turn out to be one.
+
+@ 5.6 | P
+Kazuo is just back from a search for a day-hiker who turned up fine, swearing the trail markers repeated. That is spring's near-miss, the adults doing their own part, and Kazuo the practical man, in one line. His "you only have to ask" is what February pays off.
+
+= ch6 | No changes now. One of the two fevers changes in Pass 2, and I lean this one: he goes down from overwork, with no fever.
+= ch7 | No changes.
+
+# ---------- Part 2
+@ 8.6 | D
+Wording only: the light never answers. She talks to it; it doesn't talk back until the bloom.
+
+= ch9 | No changes. The June pact (do this fairly) stays. The pact you cut is the Kyoto one.
+
+@ 10.4 | P
+Stays, with a job: this is the first, comic leak of what Nanoha has.
+? Q11 | The imagined bentō here and the imagined slap (19.3): about half the readers stumbled, and the decision sheet is silent. Keep them?
+> Keep both. 19.3 is what makes Nanoha afraid of what she has, so "latent, and feared" has a cause on the page.
+
+= ch11 | No changes.
+
+@ 12.4 | DP
+Yuzu's one chapter ends here (your call): she tells the two girls, cheerfully, that she isn't signing up as a fourth point. Said to them, with him out of earshot [P].
+
+@ 12.5 | D
+Rika's stage story goes, with the festival speech. The rest of the sleepover stays.
+
+= ch13 | No changes. 13.3 ("You're late" in Nanoha's voice) is a borderline answering clue; it stays, as his mistake (see "Calls I'd make myself").
+= ch14 | No changes.
+
+@ 15.3 | P
+Kazuo snorts at the ghost story. Genji doesn't.
+
+@ 15.5 | P
+While she keeps him talking, her light on the sill is turned toward the hills. In the picture only; nobody remarks on it.
+
+@ 16.2 | P
+The same evening an old man comes down from the family graves at the wrong end of town, sure he had walked ten minutes. Summer's near-miss. Kazuo leaves the lamp to his father.
+
+@ 16.3 | P
+The bundle is a pair, long and short, and he takes both home.
+? Q8 | "He has both": I read that as the storehouse bundle being a pair of swords, long and short. Right?
+> Yes, a pair. The long one goes up the hill road in December.
+
+@ 16.4 | P
+As she walks she reads the old roadside markers. It is what she does in a new town.
+
+@ 16.5 | P
+She tries to read the stone, and it is too worn. Nothing else changes: nothing explains it.
+
+# ---------- Part 3
+= ch17 | No changes.
+
+@ 18.2 | D
+Wording: her hands know what to do and she doesn't know why. Before Kyoto she suspects a connection at most.
+
+@ 18.6 | D
+Stays in her head. "The last time until Ch37" goes: her head never closes.
+
+@ 19.2 | P
+Homeroom lays out the term: Kyoto in late October, the festival in November. (You agreed the trip should be announced ahead.)
+
+@ 19.3 | P
+Stays. This is the leak that frightens her, and why she is afraid of what she has. (Q11, at 10.4.)
+
+@ 19.4 | P
+"Oddly sad, a little off" stays with a new meaning: something about that night she can't account for. It is no longer a secret she is keeping.
+
+@ 20.2 | DP
+Moves later: the bookkeeping work arrives in October (22.4), not within the month, and he gives back shifts in November. Mom's recovery is slowed (your call); the steps are mine.
+
+@ 21.1 | D
+She is sitting on the boulder.
+
++ 21.2a after 21.2 | P | head:Nt · Natsuki | Interlude: Natsuki
+Why she told him: she broke the pact, and stepping out of the way is the only fair thing left. Why she was at the tree at dawn she can't say, and she tells herself it was the view.
+? Q10 | How much of the autumn is in Natsuki's head before Kyoto? You left it open.
+> Two scenes, as in the trial you checked: this interlude, and 23.2 from her side. Her body knows things and she gives herself ordinary reasons. No theory.
+
+@ 21.6 | P
+Emi cooks in their kitchen, and Mom comes out to the table to correct the sugar. She doesn't cook yet.
+
+@ 22.4 | P
+Becomes the first bookkeeping work arriving (from 20.2). She takes the household accounts back later, in November (29.3).
+
+@ 22.5 | P
+Now follows her first try at the bookkeeping: a step forward, then a bad day.
+
+@ 22.6 | P
+The five, being careful, have to pick trip groups for Kyoto. The class picks its festival exhibit: the town in photographs.
+
+@ 23.2 | P
+From her side: she likes being seen this exactly, and doesn't ask herself why it feels familiar. (Q10, at 21.2a.)
+
+@ 24.5 | P
+Wording: to Kazuo the sword is an old piece of steel from his father's storehouse, which is why he lets him keep it.
+
+@ 24.9 | D
+Stays. The trip is no longer news here; it was announced in September.
+
+# ---------- Part 4
+@ 25.2 | P
+Natsuki reads an inscription Ishida can't. Classics again, hours before the dream.
+
+@ 25.5 | D
+As the wedding passes, Ishida recites the old saying that husband and wife are bound for two lives. The sash stays.
+
++ 25.6 after 25.5 | D | head:none · insert · ink · uncanny | Asleep
+Lights out in the girls' room, Rika asleep between them. Both girls go to sleep, and we don't yet know whose night this is. Then the old life, in brush and ink, through a woman's own eyes: a veranda and a man training below it, a cut on a wrist being bound and "You're late," a household's ordinary year. It could be either girl.
+
++ 25.7 after 25.6 | D | head:none · Natsuki · insert · ink · CG | The mirror
+The wedding morning. She is being dressed, and in the mirror the ink turns to color: the white hood not yet on, copper hair, Natsuki's face.
+
++ 25.8 after 25.7 | DP | head:Nt · Natsuki · CG | Interlude: Natsuki, awake
+She wakes overwhelmed, and knowing: she was his wife for about a year, and she loved him. She doesn't know how it ended; her memory stops before the last winter [P: exactly where]. Lying there until it is nearly light, she decides she won't use it. If he chooses her, it has to be her he chooses.
+
++ 25.9 after 25.8 | D | head:Na · Nanoha | Interlude: Nanoha
+Toward dawn. Nanoha heard her wake, shaken and upset. She asks. Natsuki says it was a dream, and Nanoha doesn't press. She knows it is something major, and she is almost sure it is about him. Nothing is told, and there is no pact.
+
++ 25.10 after 25.9 | D | head:K · CG · ink · uncanny | The hood
+Down the hall, the same night, he dreams a wedding from outside. The bride wears the white hood, and he can't see her face or her hair. The reader has just seen both. (Moved from 26.4.)
+
+@ 26.1 | L
+The day after she remembered. In the back streets she asks him, as herself, to go out with her, and tells him to answer after the festival. The photo she doesn't show him stays.
+? Q4 | Natsuki asks him as herself in Kyoto: your lean, not closed. OK to treat it as decided? The roof depends on it.
+> Yes, here. It needs one thing: she stepped out of the way in September (21.2), so 25.8 says why she steps back in. Stepping aside was her hiding; asking plainly is the fair way.
+
+@ 26.2 | D
+Unchanged in what happens. It is now Nanoha's brave moment, and the only one she is asked for.
+
+@ 26.3 | P
+As written it no longer fits: by now Nanoha has acted, on the long steps.
+? Q2 | The girls' second night in Kyoto. The decision sheet covers the first night and not this one. Keep, change or cut?
+> Keep it and change what is said. Each tells the other what she did that day: "I asked him. He'll answer after the festival." / "I told him about September." Nothing about the dream. That is the June pact (do this fairly) being kept, not a new one. Otherwise cut it.
+
+m 26.4 | D
+Moved to 25.10, onto the night of the dream.
+
+@ 26.6 | P
+Added: she tells the light what she saw that night in Kyoto.
+
+@ 27.1 | D
+The exhibit of her photographs makes the festival Natsuki's day.
+
++ 27.1a after 27.1 | D | head:K | The night before
+In his head, the night before the festival: he decides. We aren't told who.
+
+x 27.2 | D
+Cut: there is no speech at all.
+
+x 27.4 | D
+Cut with it.
+
+@ 27.5 | D
+From her side. She asked him in Kyoto; she sees him come up onto the roof and is elated, then sees his face and knows. She has the one thing that might change his mind, and she doesn't use it.
+
+@ 27.6 | P
+He asks her, and says why aloud, in terms that are only hers. Without the why, "the decision is off-screen" comes back. Her imagined answer and her real one stay.
+
+x 28.3 | D
+Cut: Yuzu's one chapter is Ch12.
+
+@ 28.4 | D
+In her head now. The boxes and the texts with Chie stay; at first the posting is almost a relief.
+
++ 28.4a after 28.4 | DP | head:Nt · Natsuki | The reading room
+Natsuki starts on the town's history at the library, alone: the printed transcriptions of the old records, which she can read. She is leaving in April, and for once she wants to know a place before she goes [P: her reason].
+
+@ 28.6 | P
+Added: the light turns toward the hills and Nanoha doesn't follow it. She is still holding back.
+
+@ 28.7 | DP
+His dreams come more often now (your call) and give more of her each time: her voice, her hair. Never her face [P]. Also in this chapter, the first small waking match: a knot she ties [P].
+
+@ 29.2 | P
+Added: he comes in late from a shift and Natsuki says "You're late." The second waking match.
+
+@ 29.3 | P
+Becomes: Mom takes the household accounts back, and he checks them at midnight anyway (from 22.4). He stops checking in February.
+
++ 29.6 after 29.5 | D | head:Nt · Natsuki · dread | The old winter
+In the records Natsuki finds a winter long ago when people were lost on paths they knew. The school's letter about walking in groups is in her bag.
+
+@ 30.2 | P
+Natsuki does the bandaging and Akane files the report. He watches her hands: the third waking match. By now he half-suspects, and says nothing, because he has just started going out with Nanoha.
+
+@ 30.4 | P
+Stays, as part of Nanoha watching since Kyoto.
+
+@ 30.5 | P
+Stays: since Kyoto she has known something major is there. She asks him nothing.
+
++ 30.8 after 30.7 | D | head:Nt · Natsuki · dread | What she found
+The record of a rōnin who died young under the great cherry, near the boulder, in that winter, and the tree in bloom over him. She sets it beside the posters at the station and knows she has to tell them.
+
++ 30.9 after 30.8 | P | head:Na · Nanoha | Asking for the room
+She goes to Nanoha only to ask for the meeting: "I have to tell Kōhei something, and I want you there."
+
++ 30.10 after 30.9 | DP | head:K · CG | It's you
+She tells the two of them together. She shows them the record and means to give only the history. He is the one who says the rest: "It's you." She doesn't lie. "I've known since Kyoto. I didn't want it to be why." His "I thought it was you," to Nanoha, lands here (moved from 35.5).
+
+@ 31.3 | D
+It does come. It goes for Takatsuki, and his shinai shatters.
+
+@ 31.4 | DP
+They call Natsuki on the way (your call). He takes the long sword, because of what she told them three days ago [P]. Following her light is Nanoha's first small use of what she has, and her hands go cold [P].
+
+@ 31.6 | D
+Loses "Natsuki knows nothing until tomorrow": she is on her way. The light only finds the path. It doesn't stop the wolf.
+
++ 31.6a after 31.6 | DP | head:K · insert · CG · dread · uncanny | The headlight
+The beam shows it whole for the first time: pale, huge, old, with a healed split across its skull [P]. It turns from the others and knows him. His hand goes to his throat. He draws the sword and faces it, and it backs away. The manga ends on the two of them in silhouette against the headlight, full screen [P]. Nobody explains either mark.
+
+@ 31.7 | D
+No flashlights or voices. Takatsuki carries Akane out. Natsuki arrives after it is gone, frantic.
+
+@ 31.8 | P
+Stays. Takatsuki's stray-dog report now starts the adults' own effort: patrols on the hill road.
+
+@ 31.9 | P
+Natsuki was there last night, so this becomes the five together: she puts the history in front of all of them, and he tells his dread dreams.
+? Q3 | When do Takatsuki and Akane learn who the two of them were? Here, the day after the hill road, or in January when the body is found (36.2, as now)?
+> Here. Takatsuki has just had a shinai broken by it, and three people managing what two others know is the thing you took out.
+
+@ 32.3 | D
+Stays stopped. The bride in the hood is at his shoulder, and now all three know who she is.
+
+@ 32.4 | D
+In her head now. Chie isn't told about the past life (your check of the trial).
+
+@ 32.5 | P
+"Snow" no longer works: Nanoha knows who the bride is.
+? Q6 | The Christmas window. Does he tell her why the kiss stopped?
+> Yes. He tells her what he saw, and that he won't kiss her with someone at his shoulder. She says she can wait. The wait is then his own rule, and Valentine's ends it.
+
+@ 33.3 | P
+Added: Kazuo has a sensible explanation, a warm winter. Genji doesn't cheer, as now.
+
+@ 33.4 | D
+Her friend has a face and a voice from tonight, for Nanoha alone. Nobody else ever sees or hears her.
+
+@ R.2 | DP
+Shorter, and from his side: the reader saw this morning in Kyoto. It is where he first sees her face [P].
+
+@ R.3 | D
+Shorter, from his side. This is the love from his side, which nobody has had yet.
+
+@ R.7 | D
+The vow stays plain, and the two-lives sentence goes (the saying is Ishida's now). He dies in her arms under the tree, near the boulder, not on it.
+
+# ---------- Part 5
+@ 34.1a | D
+In her head now. She knew he died young; now she has watched it.
+
+@ 34.2 | D
+Nothing is left to hide. "She has known since summer, and doesn't say so" goes: he has known since December that she has known since Kyoto. Now both have the end.
+
+@ 34.3 | D
+"A man who died on this spot" becomes near this spot, under this tree.
+
+@ 34.4 | P
+Becomes his part. He says it: September was his own doing, not the old life's, and he is with Nanoha. Her "not because of her" was said in December.
+
+= ch35 | New title: it is grief, not doubt.
+
+@ 35.1 | D
+The three days stay.
+
+@ 35.3 | P
+She already has "a wife." What he tells her now is what the bloom gave him: the wolf, his death, the promise, and that he remembers loving her.
+
+m 35.5 | D
+Moved to 30.10, the December telling.
+
+@ 35.6 | P
+She offers him the out, and he doesn't take it. He isn't unsure; he is grieving, and he asks whether she can stand that for a while.
+
+x 35.7 | D
+Cut. There is no deliberation to stage, and the kiss is given on Valentine's (39.1).
+
+m 35.8 | P
+Moves to Valentine's night (39.1).
+
+@ 36.2 | DP
+Nanoha relays what her friend says; the others see a light at most [P]. Nobody says "fairy." Takatsuki believing her with no evidence stays.
+
+@ 36.3 | P
+Added: search parties, and the local hunters out for a big dog. Nothing is found.
+
+@ 37.1 | P
+The whole chapter is rebuilt. All five scenes rest on "since summer" and on the girls accounting for who knew what, and both are gone.
+? Q1 | What does Ch37 become? It is open on the decision sheet.
+> Natsuki's chapter. She is grieving a husband and has nobody to tell; Chie can't be told. Nanoha, who is living beside his grief, comes to the one other person who lost that man. Nobody accounts for anything. It ends on "Natsuki," plain. New title.
+
+x 37.2 | P
+Goes with the rebuild (Q1, at 37.1).
+
+x 37.3 | P
+Goes with the rebuild (Q1, at 37.1).
+
+x 37.4 | P
+Goes with the rebuild (Q1, at 37.1).
+
+@ 37.5 | P
+The one beat that survives: no honorific, and they walk home the long way.
+
+@ 38.1 | DP
+His notes change: it came, broke his shinai, and backed off a drawn blade. A wolf that won't come at a ready blade is why, in March, Kōhei has to drop his guard [P].
+
+@ 38.2 | D
+They tell Genji why they are asking. He believes, is too old to go, and puts the lamp in Nanoha's hands.
+
+@ 38.4 | D
+Rewritten: the adults tried their way and found nothing. It has to be the four because the road takes only whom it is hunting and whom the lamp leads.
+
++ 38.6 after 38.5 | DP | head:K · family | The shed
+He tells Kazuo all of it, and asks: the last rung of his asking. Kazuo doesn't believe a word. He'll drive them up, watch them wave a lamp at the dark and take everyone home, with a tire iron for the dog [P].
+? Q7 | The motorcycle. If he tells Kazuo all of it, Kazuo learns who took it, and the wedding gag in the end credits (E.0) has nothing left.
+> Move the laugh here: it is the one part of the story Kazuo believes. The credits get a different last still.
+
+@ 39.1 | DP
+The kiss Christmas stopped is given here: nothing is at his shoulder. That night the dream of her hands doesn't come, and it never comes again [P: moved from 35.8].
+
+@ 39.4 | D
+The sign is the cold: her hands like ice, and she can't get warm afterward. No white lock yet.
+
+@ 40.1 | P
+Added to the plan: Kazuo drives them up and waits where the road lets out.
+
+@ 40.3 | P
+She waits with Kazuo. The story for everyone else is his to tell.
+
+@ 41.1 | DP
+Carries the exposition (your call): what she has is latent; she can feel it and has been afraid to draw on it, because she doesn't know what it will do. Added [P]: of the Tachibana women who took the lamp out in bad winters, one came back with white hair and one didn't come back.
+
+@ 42.2 | P
+Kazuo drives them to the bend.
+
++ 42.2a after 42.2 | P | head:Kz · dread | The bend
+From Kazuo's side: the four walk past the curve mirror and are gone, lamp and all, and he is standing on an ordinary road. That is when he believes.
+
+@ 42.3 | P
+Kazuo joins her at the tree, where the road lets out. This time someone is waiting.
+
+@ 42.6 | D
+Added: at first it is warm and easy, which is the danger; then the cold. Alone with the lamp, a lock of her hair goes white, and it stays. Her eyes are left alone.
+
+@ 43.5 | D
+She has the white lock, and she is cold.
+
+@ 43.6 | DP
+Kazuo and his truck are there. The stray-dog story is his to tell, to the hospital and the police. Akane still gets under Nanoha's arm and says "just stopping for a rest."
+
+# ---------- Part 6
+@ 44.1 | P
+Nanoha's recovery takes weeks, with him nursing her, and she can't get warm. Natsuki's mother sees the room full of visitors (Q9, at 44.5).
+
+@ 44.1a | P
+Kazuo has no need to ask what happened. It becomes: "I didn't believe you." / "You drove us anyway."
+
+@ 44.2 | DP
+She puts her hand on the trunk at last, and it is only bark [P]. He takes the white lock and the weeks for the whole price, and never learns she knew the risk going in (your call).
+
+@ 44.3 | DP
+Becomes the scene that sits with his leg: White Day at rehab, with Akane, who knows more than anyone about a body that won't do what it is told. The confession lands here, from her side, without a speech (your call). Making it this scene and not a new one is mine.
+
+@ 44.5 | DP
+"The promise" is named as hers to Nanoha, from the night before the fight (your call). Her parents don't say yes at once [P].
+? Q9 | Natsuki's parents (shown to you, not answered). The stray-dog story is the obstacle: this is the town where their daughter was mauled. Her mother sees the hospital room full. She asks twice, the second time with the real reason. Her father takes the posting alone.
+> Yes, as two short beats: this one and a new 44.5a.
+
++ 44.5a after 44.5 | P | head:Nt · Natsuki · family | Asking twice
+She asks again, and says the real reason out loud: she wants to stay for the people. Her father takes the posting alone, and her mother stays.
+
+@ 44.8 | D
+One line, here or at graduation: nobody knows whether it stays dead. They did what they could.
+
+@ E.0 | P
+The last still changes if Q7 goes my way (see 38.6).
+
+@ E.1 | D
+Unchanged, and now the first time anyone but Nanoha sees her friend.
+
+# ---------- Calls the thread would make itself
+C C1 | Clues before Kyoto | I went through every one. Nothing needs cutting. Two are borderline "answers" (6.5's hidden hands; 13.3, "You're late" in Nanoha's voice). Both are what "I thought it was you" stands on, so they stay, as his mistake.
+C C2 | "Nobody on the hill road after dark" can't be literal | He walks it home after ten most nights. The custom becomes: you don't stop on it, and you thank it at the top. That folds in "just stopping for a rest" and Ch4's thanking the path, and it makes his walk home part of the dread.
+C C3 | Town customs and the one-owner rule | The customs don't count as a chapter's uncanny "owner" (your Nov 25 rule). Otherwise half of Part 1 breaks it.
+C C4 | December is no longer "a scare nobody can explain" | Canon warned that five teenagers would then be sitting on an attack for ten weeks. The adults' own effort, starting from Takatsuki's report, is the answer to that.
+C C5 | Genji knows a lamp-bearer can die; Kazuo and Kōhei must not | Or "he never learns" breaks. Genji tells Nanoha alone, and father and son have their old argument on the page. Worked out in Pass 2.
+C C6 | "Her friend," never "the fairy" | In the scene text, everywhere.
+C C7 | Color | Kyoto's mirror joins the wedding and the death as the only color in the old life.
+C C8 | Mom, slowed: the steps | The same steps, spread from five weeks to five months. Emi through the door (September); out to the table while Emi cooks (late September); the first bookkeeping, then a bad day (October); the balcony (25.4); she takes the household accounts back (November); the doorway at Christmas; the table at New Year; the station by herself (January); he stops checking her sums (February). He gives back shifts in November, not September.
+C C9 | Housekeeping | The Part summaries, each chapter's "Changes" line, three titles (Ch26, Ch35, Ch37), point-of-view rule 3, and Q14 closed.
+
+# ---------- Left for Pass 2, and other docs
+L Summer: not cut. The check in Pass 2 is whether anything moves between the three from the pact to Obon.
+L Which fever changes: the pick is mine [P], and I lean his, Ch6. Ch9's comes from the rain in Ch8 and the pact needs it. Ch6 is about overwork, so he can simply go down from it, and the porridge war becomes the two girls competing to keep the house quiet. That also thins the feed-him contests.
+L Story's judgment in Pass 2: the dating stretch and the marriage year are thin; Ch38 reads as a checklist; the Kyoto sightseeing could be shorter; a glimpse of who Natsuki loved afterward.
+L Open by your choice: what he writes on the form (44.6); the preparing sequence (42.1); the recall's length.
+L Reader checks in Pass 2: do readers feel dealt to; does the festival read as his choice; does the hill road pay off Chapter 0; is Nanoha's cost felt; do the adults read as helped-by.
+L Other docs when this is applied: canon in place with dated notes (the decision sheet's section G, plus what it implies: Nanoha's flaw pays off on the Kyoto steps, the stage memory retires, the calendar for October to February, her hair hidden until Kyoto, the December run-up, Kazuo, Genji, Natsuki, Nanoha and her friend, "no wolf rules"); a pending block in the chapter map; the Ch0–4 items as pending bullets in the pilot outline; the review notes and the log.

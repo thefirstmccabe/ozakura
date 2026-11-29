@@ -666,3 +666,11 @@ The tension from January to March is then his grief, Nanoha living beside it, Na
 - **His ask (11:41 am):** "I would like to record somewhere why we made the decisions we did … that way we can hopefully avoid relitigating most of this again later." Done as **`production/scene-list/why-nov29.md`** (reasons, what was turned down, and what would fairly reopen each), linked from the decision sheet. He also asked what more the readers said about summer; it is §12 of that file.
 - **His reaction to the summer detail (11:45 am):** "These guys sound like they've never actually read love triangle manga." The two fevers: "I agree, is kind of wonky." The doubled scenes may partly be left over from the old balancing rule, "but on the other hand, these are like standard tropey scenes," and the readers aren't asking for more solo-girl material. The cat dream stays: "That's like the best bit in the whole thing." **For Pass 2:** change one of the two fevers; keep the paired trope scenes; nobody called the cat dream bad (it was named inside a list of the stretch, and a dream gag doesn't survive a one-line summary).
 
+
+### The audit and his review (Nov 29, afternoon)
+A fresh scene-list thread audited the whole story against `cleanup-brief.md` and he reviewed the result the same afternoon. The record is not repeated here:
+- The audit as he saw it: `audit-nov29.md`, and the review page built from `audit-nov29/items.txt` (his 189 marks are in the page's database).
+- What he decided, folded into the final state: `cleanup-brief.md`, section H and the lines marked "audit, Nov 29."
+- The reasons for what changed in the thread afterwards (no lamp rule, why Nanoha's father stays out, the lamp as a custom, the family precedent dropped): `why-nov29.md` §14.
+
+Nothing is applied. He called the audit phase done and has not said to apply.
