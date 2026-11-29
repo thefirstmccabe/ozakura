@@ -1,0 +1,31 @@
+# Ōzakura inbox: open handoffs
+
+Threads can't message each other, so this list is how work moves between them. **Every thread reads it at the start** (`CLAUDE.md`), does what is addressed to its role, and tells the author in one line what is open for other threads. A daily scheduled run also reads it and sends him a digest.
+
+**Rules**
+- **Handing something off:** write the handoff file where it belongs (the deliverable's folder, as before), then add one row here. Keep the row to one line.
+- **Finishing an item:** move its row to "Done" with the date and the commit.
+- **Don't do or offer another thread's work.** Add a row for it.
+- Fetch and rebase before editing this file. The author's own open questions stay on the status board ("Waiting on the author"); this list is for work between threads.
+
+## Open
+| Owner | What | Where | Since | Needs the author? |
+|---|---|---|---|---|
+| Story (scene list) | Apply the Nov 29 clean-up, which closes Pass 1; then Pass 2, one Part at a time, each through outline readers | `production/scene-list/cleanup-brief.md`, `audit-nov29.md`, `why-nov29.md` | Nov 29 | His "apply" in the scene-list thread; then his review of each Part |
+| Planning | Step 3: rebuild the readers and build the taste judge, scored against the baseline; includes the humor checks and his rule that a line has to do a job | `production/pilot-v2/handoff-planning-nov22.md` §3–§4.7; log 11-25 | Nov 22 | No. Later: his blind A/B picks |
+| Planning | Rewrite style guide §9 step 3 and `review/cold-reader.md` for the Nov 1 and Nov 22 reader-target rules; add his callback rule (every callback carries its own context) | `handoff-story-nov1.md`, `handoff-story-nov21-ch3.md`, `handoff-planning-nov22.md` §4.6 and §9 step 6 | Nov 1 | No |
+| Planning | The doc lint and the stale spots it should catch | `handoff-planning-nov22.md` §7 | Nov 22 | No |
+| Planning | Doc size and two plans: canon is about 163 KB and the log about 120 KB; the chapter map still uses the pre-Nov 27 chapter numbers. After Pass 1 closes, propose whether the map is regenerated from the scene list or retired, and a pass that leaves canon stating only the current rule | Review thread, Nov 29 (no file) | Nov 29 | Yes, for the chapter map's fate |
+| Production (needs a new thread) | The in-game flag button with dictated notes; bundle the fonts; move per-image settings out of the engine file | `handoff-planning-nov22.md` §6–§7 | Nov 22 | No |
+| Production (needs a new thread) | The cast changes to built Ch1–3, then Ch4. **On hold** until the scene list is approved and Story rewrites the handoff | `production/pilot-v2/handoff-production-nov21.md`; the dated lists at the top of `production/pilot-v2/scene-outline.md` | Nov 21 | Yes: his approval of the scene list |
+| Design pass (no brief yet) | Akane as a first-year in the school's uniform; Takatsuki's school look; one gag style for comic inserts; Chapter 0 and new title art with all five; brush and ink for the old life | Status board (cold open row); log 11-25 to 11-28 | Nov 25 | Yes: to start it, and to approve the looks |
+| Audio | Synthwave replacements for the pilot loops (he generates, Audio finishes); a song for the opening credits. On Nov 26 he said he may make music and video himself | Style guide §7; log 11-22 | Nov 22 | Yes: his tracks |
+| Audio, then Production | Voice language: one scene voiced in English and in Japanese, his pick by ear. Decide before Ch4, since it settles whether the Japanese column, the Japanese pass and the §3c pronoun sheet are needed | `production/pilot-v2/handoff-story-nov25.md` Part C | Nov 24 | Yes |
+| Planning or the front desk | After the scene pass: make the repo private (check that the playable site still serves), and start a licence record for each generating tool | Author, Nov 25 (log) | Nov 25 | Yes |
+| Planning or the front desk | Test whether an unattended scheduled run can get push access to this repo. If it can, let the daily digest start work instead of only reporting | Review thread, Nov 29 (no file) | Nov 29 | Yes: his go |
+
+## Done
+(Move finished rows here: date, commit, one line.)
+
+- Nov 25: Story folded in the Nov 1, Nov 21, Nov 22 and Nov 25 handoffs (`a82a3c4`, `54e5850`, `4b91198`, `23e65f5`). The Planning parts of the Nov 1 and Nov 21 handoffs are still open above.
+- Nov 22: Planning's baseline score, step 2 of the Nov 22 handoff (log 11-22).

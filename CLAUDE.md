@@ -6,6 +6,7 @@ The repo is **public**, and GitHub Pages serves it at https://thefirstmccabe.git
 
 ## Start here (every thread)
 1. **Read this file and the status board** (`story/production-log.md` §0). The board says what's in flight and who owns it.
+   - **Then read the inbox** (`production/handoffs/INBOX.md`). Do what is addressed to your role. **In your first message, tell the author in one line what is open for other threads,** so nothing depends on him remembering to pass it on.
 2. **Then read only what your job needs** (the docs are long; don't read everything every time):
    - **Story thread:** `story/canon.md`, `story/chapter-map.md`, `story/scene-list.md` (the scene-level plan for the whole story, from Nov 25; a draft until the author approves it), style guide §3b–§3c (speech and address) and §9 step 1 (what an outline contains), `story/pilot-notes.md` (the [P] details to fold in), the deliverable's `scene-outline.md`, and the latest handover note.
    - **Production thread:** the deliverable's brief (`production/<deliverable>/README.md`) and outline, `story/chapter-map.md` (the chapter's row, running threads and reader windows), style guide §1–§9 (§9 is the process), `story/pilot-notes.md`, the decision-log rows since your last session, and the canon sections the chapter touches.
@@ -23,6 +24,14 @@ The repo is **public**, and GitHub Pages serves it at https://thefirstmccabe.git
 | **Planning** | Style guide §9 (the process), `production/pipeline/review/` prompts, the log's structure. A standing thread (it doesn't retire after Pilot v2) | Everyone (process changes) |
 
 Any thread may append to the decision log and update the status board. If a change belongs to another thread, write it down for that thread (a handoff file or a log row) instead of making it.
+
+## Handoffs between threads (from Nov 29)
+Threads can't message each other. The inbox, `production/handoffs/INBOX.md`, is how work moves.
+- **To hand something off:** write the handoff file in the deliverable's folder, as before, and add one row to the inbox (owner, what, where, since, whether it needs the author).
+- **When you finish an item:** move its row to the inbox's "Done" list with the date and the commit.
+- **Don't do or offer another thread's work.** Add a row for it. The author asked for this (Nov 25): threads offering out-of-lane work "leads to creep."
+- A scheduled run reads the inbox every day at 5:41 pm Eastern and sends the author a digest. It only reads; it changes nothing.
+- The author's own open questions stay on the status board ("Waiting on the author").
 
 ## What a thread decides itself, and what it asks the author
 - **Decide, then tell him in a few lines and log it:** wording and clue calibration within the approved reader targets; speech, address and pronoun details; production logistics and [P] details (judged by playing); tool and pipeline choices; anything inside an approved spending cap (ask only for a single item over about $5 or if the total would pass the cap).
