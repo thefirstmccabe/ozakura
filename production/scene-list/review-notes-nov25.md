@@ -503,3 +503,16 @@ All keep the bloom as the second reveal: the love from his side, the wolf, his d
 **Proposed line-up:** festival and the couple (mid-November); the moving boxes and the start of her digging, with an adult's help (late November); the school letter, the missing woman and the first-year's cut, which match the old winter, and she finds he died young (early December); **she tells the two of them (about Dec 7); the hill road (about Dec 10), unchanged in what happens but now he rides toward it knowing;** Christmas, the first kiss, chosen knowing; New Year, the bloom (the wolf, how he died, the promise). The past-life part stays among the three until 36.2; the five get the history and the dreams.
 **Asked him:** she tells before the road (Story's pick, since nine readers found the road a letdown and knowing may fix it without changing the scene) or the road first and she tells the next day (a harder push for her; the road stays as tested).
 
+**His thinking aloud on that version (Nov 29, 9:30 am; discussion only):**
+- "Maybe both of them together works. I think when she starts explaining, Kōhei realizes it's right pretty fast. He's been noticing the same clues. He's been having the dreams. Basically, it fits."
+- He "kind of knows it's her, but doesn't feel it emotionally," so there is "still a need for him to reaffirm his choice after he remembers everything and actually feels the feelings. If we're doing that, maybe we keep the hooded figure in December. Or the aborted kiss in December."
+- Who she tells is the hard part: Kōhei alone "would read like she's trying to steal Nanoha's boyfriend"; Nanoha first means retelling it to Kōhei, "which the readers don't like, which I agree is bad for the story. Maybe we can pull off her telling them together."
+- The full telling after the bloom is awkward too, "but I think that's less of an issue. That was already in there."
+- He has not yet said whether she tells before or after the hill road.
+
+**Story's proposals in reply (all [P]):**
+- **Staging the telling.** She goes to Nanoha only to ask for the meeting ("I have to tell Kōhei something, and I want you in the room"), which says what kind of person she is in one line and retells nothing. At the table she shows them the record, so the page does the first half and there is no speech. She means to give the history; he is the one who says the rest ("It's you"), and she doesn't lie. She never claims him; he names it, with Nanoha hearing it first-hand.
+- **The stopped kiss comes back at Christmas, and Story changes its recommendation to that** (it argued on Nov 28 for a Christmas kiss chosen knowing). With the telling in early December, a kiss at Christmas would make January's choice a repeat. Stopped, the three steps are distinct: he chooses freely at the festival, he can't at Christmas, he chooses with everything in January, and 35.7 gets "this time nothing stops the kiss" back. It is also what three of the four head-to-head readers preferred, and H4 expected it to hurt more once the reader knew whose face it is.
+- **The hood stays on in his dreams until the bloom.** He knows whose face is under it and has never seen it; his own memory shows it to him in the recall (R.2). That is "knows but doesn't feel" as a picture.
+- This reopens his Nov 28 call that Christmas is their first kiss; it is his to make.
+
