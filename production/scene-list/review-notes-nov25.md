@@ -588,3 +588,7 @@ The motorcycle gag keeps its distance ("days later"), since two readers found th
 - **Story's two notes [P]:** he takes the sword because Natsuki told them three days earlier, which is the payoff of her telling before the road; and a wolf that won't come at a ready blade is why, in March, he has to drop his guard (the trade, R.6).
 - **The image (9:59 am):** the two of them "in silhouette in darkness by the lamplight, facing each other. Big CG or manga or anime." Story's call [P]: the attack on Takatsuki as a manga sequence, ending on the face-off as a full-screen CG lit from behind by the motorcycle's headlight; animation only if a later budget allows.
 
+### The smaller complaints (Nov 29, 10:05 am; not applied)
+- **His mother's turnaround:** he agrees it is too quick. "That's an easy enough fix to slow it down a bit." Story's to do in the rewrite.
+- **Takatsuki's leg:** he read the complaint as the price being too small ("he gets his leg like broken and permanently won't be as athletic. Like, why isn't that enough?"). Story's reading of the report: the nine called it the heaviest cost in the story and said the story passes over it lightly. In the list it is one clause in the hospital room (44.1) and a crutches line at graduation (44.4). **Proposed [P]:** the price stays as it is, and one short scene sits with it, with Akane, who knows more than anyone there about a body that won't do what it is told; or with Kōhei, whose apology he refuses ("I did my part"). Then "Next Saturday?" on crutches is earned.
+
