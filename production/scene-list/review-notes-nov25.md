@@ -638,4 +638,5 @@ What the readers said: the second choice is one shift and a walk home (all sixte
 3. She offers him the out ("go and be sure") and he doesn't take it: he isn't unsure, he is grieving, and he asks whether she can stand that for a while.
 4. The kiss Christmas stopped, either within days (the bloom finishes the old life, and that is what frees it) or on Valentine's after a decent interval of mourning. Story leans Valentine's.
 The tension from January to March is then his grief, Nanoha living beside it, Natsuki alone with hers, and the wolf. "One walk home" is answered by there being no deliberation to stage.
+- **His call (11:09 am; not applied): the kiss is on Valentine's.** After the bloom is grief, not a reopened choice: he says his part at the boulder, goes to Nanoha the same day, doesn't take the out she offers, and the kiss Christmas stopped is given on Valentine's (Ch39), after six weeks of mourning.
 
