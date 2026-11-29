@@ -27,6 +27,6 @@ Threads can't message each other, so this list is how work moves between them. *
 ## Done
 (Move finished rows here: date, commit, one line.)
 
-- Nov 29: Story (scene list) applied the Nov 29 clean-up at the author's word, which closes Pass 1 (`e1de71f` the list, `db9c228` canon and canon-revisions, `fef2af8` the pending blocks in the chapter map and the pilot outline, and the records commit that follows them; log 11-29, applied). Pass 2 is the first row above.
+- Nov 29: Story (scene list) applied the Nov 29 clean-up at the author's word, which closes Pass 1 (`e1de71f` the list, `db9c228` canon and canon-revisions, `fef2af8` the pending blocks in the chapter map and the pilot outline, `ec39553` the log, the inbox and the records; log 11-29, applied). Pass 2 is the first row above.
 - Nov 25: Story folded in the Nov 1, Nov 21, Nov 22 and Nov 25 handoffs (`a82a3c4`, `54e5850`, `4b91198`, `23e65f5`). The Planning parts of the Nov 1 and Nov 21 handoffs are still open above.
 - Nov 22: Planning's baseline score, step 2 of the Nov 22 handoff (log 11-22).
