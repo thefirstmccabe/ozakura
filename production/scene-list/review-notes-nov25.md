@@ -521,3 +521,8 @@ All keep the bloom as the second reveal: the love from his side, the wolf, his d
 - **No adult helps her with the records.** "Let's just assume all the old records have been transcribed in a way she can read"; where she wants to be sure the transcription is right, "she can take a look at it and try to make it out." It isn't the kind of adult help the readers meant; the adults complaint is still to come ("We'll get to that in a bit"). Story's adult-helper idea is dropped.
 - Not yet answered: the stopped kiss at Christmas; the staging of the telling.
 
+**His calls (Nov 29, 9:32 am; decided in discussion, not applied):**
+- **No Christmas kiss.** ("Yes, no Christmas kiss.") The stopped kiss returns; this reverses his Nov 28 call that Christmas is their first kiss. Their first kiss is after the bloom, when he is sure (35.7).
+- **Kōhei's dreams and hints come more often once the reader knows** (from Kyoto on). "It also fits with the tree and wolf kind of powering up. Not over the top, but we won't be hiding anymore who the girl is."
+- **Story's one limit on that, proposed [P]:** the dreams give more of her each time (voice, hands, hair) and the reader always knows who it is, but her face straight on stays back for him (the hood at the wedding) until his own memory shows it at the bloom. That keeps his quick recognition in December and gives the bloom her face in his own memory.
+
