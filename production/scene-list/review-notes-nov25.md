@@ -567,3 +567,17 @@ All keep the bloom as the second reveal: the love from his side, the wolf, his d
 - **Story's proposal [P]:** keep the dying vow plain (her "I'll wait. Don't be late. I promise," and his promise back), and move the proverb earlier into someone else's mouth: Ishida reciting it at the shrine wedding in Kyoto (25.5), hours before Natsuki dreams. From then on it is the pressure toward Natsuki, and the answer is said by the characters in January (she asked to be found, and he found her), not got by rereading a proverb. It also gives the second choice something to push against. The alternative is to cut the proverb outright. Either one revises his Nov 28 "Yes."
 - **A wording fix that is Story's to make:** "the promise is void" in 44.5 is a different promise (Natsuki's to Nanoha the night before the fight, 41.2), and four readers took it for the old one. Name it there.
 
+**His calls and idea (Nov 29, 9:55 am; not applied):**
+- **The two-lives proverb: the Ishida version.** "I like the Ishida version. Excellent idea." Ishida recites it at the shrine wedding in Kyoto (25.5); the dying vow stays plain. This revises his Nov 28 "Yes" on the vow's form.
+- **The December road (7) needs more.** "The readers have a point that to have the wolf is our big cold open, and that's all that happens. It's not dangerous enough. It's not scary enough. It's not much of a payoff after waiting, whatever it is, 30 chapters. I think we need more there. I mean, in the reveal, not at the start."
+- **His idea:** "there's some more danger, but one of the things that happens is it sees him. It remembers him. His hand goes to his throat. Maybe showing too much before the bloom, but an idea."
+
+**Story's response and proposed sequence for Ch31 (all [P]):** not too much, provided nobody explains either mark; the bloom pays both off three chapters later (R.6).
+1. The loop, the eyes, Akane down. This time it comes: Takatsuki meets it and his shinai splinters. (This changes 31.3, "it never comes," and 38.1.)
+2. The engine and the headlight: Kōhei and Nanoha arrive, and the beam shows it whole for the first time, pale, huge and old, with a healed split across its skull.
+3. It turns from the others and looks only at him. His hand goes to his throat, and he doesn't know why.
+4. It starts for him. Nanoha's light gets between them and it stops at the light's edge: the first proof that light holds it, which the March plan is built on.
+5. It stays there watching him while they get the others out, and doesn't follow. It is waiting for him, which answers the readers' "why did it only stare in December."
+6. Natsuki arrives after it is gone, frantic (his call above).
+The motorcycle gag keeps its distance ("days later"), since two readers found the cut to it jarring. **Asked him:** whether it goes for Takatsuki first (1) or keeps to staring until Kōhei arrives.
+
