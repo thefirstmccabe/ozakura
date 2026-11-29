@@ -2,6 +2,8 @@
 
 Written by the scene-list thread on Nov 29 for the thread that runs the pass. It holds the **final state** of everything the author and the scene-list thread settled on Nov 28–29, after the reader test. The running record, in the order it was argued and with several calls later reversed, is `review-notes-nov25.md` from "After the readers" to the end. Where the two differ, this sheet is the later word; if something here looks wrong, check the notes and ask him.
 
+**The reasons are in `why-nov29.md`**, with what was weighed and turned down, so that settled things aren't argued again. When you edit canon, carry each change's one-line reason in place and point `story/canon-revisions.md` there.
+
 **Nothing on this sheet is applied.** `story/scene-list.md` is still the third revision (Natsuki knows from September and is shown from outside until Ch37). Canon matches it. `trial-kyoto/scene-list.md` was a trial of an arrangement that has since changed (it has the girls' pact); its Kyoto night (25.6–25.8, 25.10) is still good, 25.9 and what hangs on it are not.
 
 **Marks.** **Decided**: the author said so. **Lean**: he is leaning and hasn't closed it. **[P]**: Story's proposal; he accepted the direction or didn't object, but the detail is provisional and belongs in the review page's "needs you" filter. **Open**: not settled.
@@ -60,7 +62,7 @@ Mechanics: `build_page.py <list.md> <out.html> --key <key> --tables`; `trial-kyo
 - **The Kyoto trip is announced a few chapters ahead. Decided** (agreed).
 
 ## F. Deferred, open, and for Pass 2
-- **Summer (Ch10–15):** not cut now. "I'm not willing to surrender to the readers on Summer yet." Decide after Pass 2.
+- **Summer (Ch10–15):** not cut now. "I'm not willing to surrender to the readers on Summer yet." Decide after Pass 2. What the readers said in detail is in `why-nov29.md` §12: their complaint is sameness (the same rivalry joke, doubled gags, repeated beats) more than length, which the dropped pairing rule should ease.
 - **Yuzu: one chapter,** ending with her making clear she is not going to be the fourth point of their triangle. **Decided.**
 - **Open by his choice:** what he writes on the form (44.6); the preparing sequence (42.1); the recall's length.
 - **Left from his check of the trial:** how much of the autumn is in Natsuki's head.
