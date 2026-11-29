@@ -11,7 +11,7 @@ Threads can't message each other, so this list is how work moves between them. *
 ## Open
 | Owner | What | Where | Since | Needs the author? |
 |---|---|---|---|---|
-| Story (scene list) | Apply the Nov 29 clean-up, which closes Pass 1; then Pass 2, one Part at a time, each through outline readers | `production/scene-list/cleanup-brief.md`, `audit-nov29.md`, `why-nov29.md` | Nov 29 | His "apply" in the scene-list thread; then his review of each Part |
+| Story (needs a fresh thread) | Pass 2 of the scene list: each Part written in full, one Part at a time, each through outline readers before it goes to him. **Pass 1 is closed** (the clean-up was applied Nov 29), and the scene-list thread that applied it has stopped: Pass 2 runs in a fresh thread, at the author's instruction | `production/scene-list/README.md` (§3, §5 and the end of Status), `cleanup-brief.md` section F (what waits for Pass 2, and its checks), `why-nov29.md`, `story/scene-list.md` | Nov 29 | Yes: his OK before readers are spawned; his review of each Part; four "needs you" scenes on the fourth-revision page |
 | Planning | Step 3: rebuild the readers and build the taste judge, scored against the baseline; includes the humor checks and his rule that a line has to do a job | `production/pilot-v2/handoff-planning-nov22.md` §3–§4.7; log 11-25 | Nov 22 | No. Later: his blind A/B picks |
 | Planning | Rewrite style guide §9 step 3 and `review/cold-reader.md` for the Nov 1 and Nov 22 reader-target rules; add his callback rule (every callback carries its own context) | `handoff-story-nov1.md`, `handoff-story-nov21-ch3.md`, `handoff-planning-nov22.md` §4.6 and §9 step 6 | Nov 1 | No |
 | Planning | The doc lint and the stale spots it should catch | `handoff-planning-nov22.md` §7 | Nov 22 | No |
@@ -27,5 +27,6 @@ Threads can't message each other, so this list is how work moves between them. *
 ## Done
 (Move finished rows here: date, commit, one line.)
 
+- Nov 29: Story (scene list) applied the Nov 29 clean-up at the author's word, which closes Pass 1 (`e1de71f` the list, `db9c228` canon and canon-revisions, `fef2af8` the pending blocks in the chapter map and the pilot outline, and the records commit that follows them; log 11-29, applied). Pass 2 is the first row above.
 - Nov 25: Story folded in the Nov 1, Nov 21, Nov 22 and Nov 25 handoffs (`a82a3c4`, `54e5850`, `4b91198`, `23e65f5`). The Planning parts of the Nov 1 and Nov 21 handoffs are still open above.
 - Nov 22: Planning's baseline score, step 2 of the Nov 22 handoff (log 11-22).

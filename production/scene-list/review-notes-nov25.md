@@ -673,4 +673,13 @@ A fresh scene-list thread audited the whole story against `cleanup-brief.md` and
 - What he decided, folded into the final state: `cleanup-brief.md`, section H and the lines marked "audit, Nov 29."
 - The reasons for what changed in the thread afterwards (no lamp rule, why Nanoha's father stays out, the lamp as a custom, the family precedent dropped): `why-nov29.md` §14.
 
-Nothing is applied. He called the audit phase done and has not said to apply.
+He called the audit phase done. One call came after the page: the motorcycle (he tells Kazuo they took their bikes, and the wedding gag stays), which is in `cleanup-brief.md` section C3.
+
+### Applied (Nov 29, late afternoon)
+**His word (4:01 pm): "Ok go ahead and apply."** Applied by the same thread that ran the audit, working from `cleanup-brief.md` as the final state.
+- **The scene list** is the fourth revision (`archive/revise_nov29.py`): 306 scenes, no ID moved, eighteen added, ten cuts and moves leaving gaps. Its "What changed in this revision" section is the summary.
+- **Canon** is edited in place with lines dated Nov 29 (`archive/canon_nov29.py`), each carrying its reason and pointing to `why-nov29.md`; `story/canon-revisions.md` has the block. The chapter map and the pilot outline carry dated pending blocks.
+- **The review page:** "Ōzakura scene list, Pass 1 (fourth revision)" (slug `81a674d4-df89-4215-8a0e-56ce90c3075d`, https://claude.ai/artifact/H1Zqfj8zZ2NAqitmFJ6tma), key `pass1r4`, a clean notes store.
+- **What this thread invented while applying, marked [P] and "your call" on the page:** where Natsuki's memory stops (25.8: an ordinary evening in the first cold of that autumn); Ch37 in detail (37.1, 37.1a, 37.1b, 37.5; the title "The Long Way Home"); how Akane's confession lands (44.3: the way she would read him a time off the stopwatch). Smaller [P] details are listed in the canon-revisions block.
+- **Not done:** no reader or agent read the applied list (that needs his ask). Summer is not cut and neither fever is changed; both wait for Pass 2.
+- **His instruction at 4:15 pm:** stop when the clean-up is done and Pass 1 is closed; Pass 2 runs in a fresh thread. So this file's record ends here for Pass 1.
