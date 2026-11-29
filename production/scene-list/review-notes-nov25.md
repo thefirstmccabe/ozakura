@@ -539,4 +539,7 @@ All keep the bloom as the second reveal: the love from his side, the wolf, his d
 6. His help is what changes the ending: in the old life they were trapped with no one coming (R.5); this time a man with a truck is where the road lets out, with Akane. It could be why Kōhei lives.
 7. The stray-dog story becomes Kazuo's, told to the hospital and the police: an adult covering for them, not children lying to adults.
 **Story would build all seven:** the fight stays with the four, it costs about four scenes, and its weak point is 4, which needs Kazuo set up early as a skeptic (his idea).
+**His verdict on the seven (9:41 am):** "This is good, and I think it's the best we can do with a part of the story that's going to be awkward no matter what." Taken as the direction for complaint 2; not applied.
+
+**Where the eight stand after the morning:** 1 mostly answered (he decides before the speech, the stopped Christmas kiss, the choice again after the bloom; January's "one walk home" is still open). 2 answered in direction. 3 answered (no pact; Natsuki tells both before the hill road). 4 half answered (her research covers November and December; after the boulder is open). 5 open, and the pact it retold is gone. 6 open. 7 partly answered (they go up the road knowing). 8 open. The smaller ones are open.
 
