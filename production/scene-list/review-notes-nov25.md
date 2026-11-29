@@ -543,3 +543,12 @@ All keep the bloom as the second reveal: the love from his side, the wolf, his d
 
 **Where the eight stand after the morning:** 1 mostly answered (he decides before the speech, the stopped Christmas kiss, the choice again after the bloom; January's "one walk home" is still open). 2 answered in direction. 3 answered (no pact; Natsuki tells both before the hill road). 4 half answered (her research covers November and December; after the boulder is open). 5 open, and the pact it retold is gone. 6 open. 7 partly answered (they go up the road knowing). 8 open. The smaller ones are open.
 
+### Complaint 1 again, the festival (Nov 29, 9:46 am; his proposal, not applied)
+- "I think we cut the entire speech thing. Probably even her giving the speech at all. She already had her big brave moment in Kyoto talking about what the kiss did to her. We shouldn't force her to do more." (27.2 and 27.4 go; her near-confession is 26.2, the long steps.)
+- "We show Kōhei POV the night before the festival deciding, but we don't tell the reader who."
+- "Then when he goes up to see Natsuki, which I picture being on the roof, she sees him come up. And she's elated, and then she sees his face and knows."
+- (He had briefly considered making the choice a branch for the player and is glad he didn't.)
+
+**Story's response:** better than its own version (the reader told at once). Each of three scenes gives one piece: the night before, that he decides; the roof, who, learned in Natsuki's head at the moment she learns it; with Nanoha, why. **The why has to be said aloud to Nanoha (27.6), or "the decision is off-screen" comes back.** One loose end: the stage-fright story Rika tells at the sleepover (12.5) was planted for that speech. If the speech goes, the story goes too (a small trim to summer), or she faces a stage later for herself, graduation for instance [P]. With no speech the festival is Natsuki's day (her photographs are the class exhibit), which sharpens the roof.
+**He asked when the boulder is:** the morning after the bloom, at the start of January (Ch34). The two of them wake with the whole memory and meet there, on the spot where he died, to compare what each has.
+
