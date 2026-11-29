@@ -458,3 +458,12 @@ He came back the same evening with a direction, not a decision:
 - "I still kinda like Natsuki asking him, and if he decides before Nanoha basically confesses at the speech that kinda works too. I do like both those moments. We can figure out the rest later." So Natsuki asking him as herself in Kyoto is back on the table, alongside him deciding on screen before the speech. They fit together: she asks, he decides before Nanoha speaks, he answers Natsuki on the roof, and he is the one who asks Nanoha.
 - Still open: whether he asks Natsuki about the dream woman before Christmas or after; what she answers; everything in "Not yet discussed" above.
 
+**His idea for a Natsuki chapter, to workshop (Nov 28, 8:30 pm; nothing applied):** "after she loses out to Nanoha, but before the bloom … she starts doing a little bit more past life investigation. So maybe she locates information about them. She finds out he dies young. She starts reading more about the myth, things like that."
+Story's first reading, for the workshop:
+- It answers complaint 4 (she is lost in November and December) with something she does, and it pairs with his seed for Kōhei: he works from the inside (the dreams, toward who she is), she from the outside (records, toward what happened). The same split as 38.5.
+- What there is for her to find, from canon: the old stone she weeded at Obon (16.5), the sword from the Tachibana storehouse (16.3), Genji's customs, and what the old town found (a dead rōnin, his wife and the tree in bloom in winter, no beast).
+- It raises December for her: she learns he died young, in a winter when the tree bloomed, while people are going missing now. That presses on her silence.
+- Two decided things it must not break: her life after his death stays out of the story (Nov 27), and nothing explains the stone (Nov 27). So the trail gives her him and goes quiet on the wife.
+- It changes 34.1a: she would know he died, and not how, that she was there, or the promise. The bloom keeps the death as lived, the trade and the promise.
+- A possible bonus for complaint 2: her source can be an adult who helps without knowing why.
+
