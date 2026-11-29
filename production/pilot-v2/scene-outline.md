@@ -15,6 +15,17 @@
 - **Third round (Nov 28, author; also not yet written into the scenes below):** the dream (1.8) is brush and ink, as every image of the old life is until the recall, so its CG is redrawn. The split second of snow at the tree (3.4) stays in color [P]. The fever dream, the eyes and the other dreams past Ch4 follow the same rule (canon §2).
   - **Natsuki's mother is a nurse,** to be planted before the wound care (the scene list puts it in 6.4 and 9.1 [P]); nothing in Ch1–4 has to change for it.
   - The chapters were renumbered once on Nov 27 (Ch1–4 unchanged): `production/scene-list/id-map-nov27.md`. Later-chapter numbers in this outline's notes are the old ones.
+- **Clean-up pass (Nov 29, author; also not yet written into the scenes below).** From the audit of the whole story against what was settled after the reader test (`production/scene-list/cleanup-brief.md`); he reviewed each change. The scene list's Chapter 0 to Ch4 has every one. [P] marks Story's placement or detail. **The holds stand:** nothing here is built until he approves the scene list, and the built Ch1–3 change only when he re-reviews them.
+  - **P.0 (Chapter 0):** it no longer ends on voices and flashlights. It cuts to black as the wolf starts toward Takatsuki, before the shinai breaks, with an engine far off. It flashes forward to Ch31, about Dec 10, which is now an attack and not a scare: his shinai shatters, and Kōhei faces the wolf with a drawn sword until it backs away (canon §1, §6). P.0 below still says January, Ch37, flashlight beams and "the eyes hold where they are."
+  - **1.1 [P]:** from here on, Chapter 0's curve mirror is in the daylight backgrounds of the hill road. A background element only.
+  - **1.8 [P]:** in the dream he sits on a boulder under the low branch, so the rock is in the old life from Ch1. The CG is being redrawn in ink anyway.
+  - **3.1 [P]:** the hill-road custom, in passing: he never stops on the hill road and thanks it at the top, as everyone here does.
+  - **3.4:** they sit on the boulder under the tree (agreed). [P] Natsuki puts her hand flat on the trunk, and Nanoha, who grew up under it, doesn't touch it: the start of Nanoha's tell.
+  - **3.5 [P]:** Natsuki asks about the tree, as she asks in every new town, and that is what starts Genji on its legend.
+  - **3.6:** Kazuo, hearing which story his father has been telling, has no time for it: a tree is a tree. That Kazuo is irreligious is the author's idea; placing it here is [P].
+  - **4.1:** Classics (koten) is the one subject Natsuki needs no help with. Decided; placing it here is [P].
+  - **4.3 [P]:** two town customs as she leaves at dusk: every porch light on the street is on "for whoever's late," and far up the hill a lamp is being carried toward the tree.
+  - Nothing else in Chapter 0 to Ch4 changes.
 
 ---
 
