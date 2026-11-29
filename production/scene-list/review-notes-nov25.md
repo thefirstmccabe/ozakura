@@ -552,3 +552,18 @@ All keep the bloom as the second reveal: the love from his side, the wolf, his d
 **Story's response:** better than its own version (the reader told at once). Each of three scenes gives one piece: the night before, that he decides; the roof, who, learned in Natsuki's head at the moment she learns it; with Nanoha, why. **The why has to be said aloud to Nanoha (27.6), or "the decision is off-screen" comes back.** One loose end: the stage-fright story Rika tells at the sleepover (12.5) was planted for that speech. If the speech goes, the story goes too (a small trim to summer), or she faces a stage later for herself, graduation for instance [P]. With no speech the festival is Natsuki's day (her photographs are the class exhibit), which sharpens the roof.
 **He asked when the boulder is:** the morning after the bloom, at the start of January (Ch34). The two of them wake with the whole memory and meet there, on the spot where he died, to compare what each has.
 
+### His calls on the rest of the list (Nov 29, 9:51 am; decided in discussion, not applied)
+- **The stage-fright story goes too** (12.5), "and we just forget about speeches."
+- **Losing Natsuki after the boulder (4):** "we can just find some way to have more POV stuff when we go ahead and rewrite around all this." Left to the rewrite.
+- **The hill road (7):** "in the Takatsuki and Akane scene, they call her to tell her what they're doing. She rushes over. She gets there late after the wolf is gone. She's frantic." She is Natsuki. This replaces "Natsuki is across town and knows nothing until tomorrow" (31.6).
+- **Ch37 (5):** "getting redone anyway. I'm not worried about that."
+- **Summer (6):** "I'm not willing to surrender to the readers on Summer yet." Decide after Pass 2, the fuller treatment.
+- **Yuzu:** "we collapse to a single Yuzu chapter. And at the end of it, Yuzu makes clear she's not interested in being the 4th point in their love triangle and that's that."
+- (A branching route at the festival was a joke: "If he picks Natsuki, it dooms Nanoha. I'm just kidding. We're not doing that.")
+
+### Complaint 8, the "two lives" line (he asked when it happens)
+- **Where it is:** once, in R.7, as the form of the dying vow at the end of the old-life chapter on the night of the bloom ("husband and wife are bound for two lives, so the promise is spent in this one"). 34.3 closes it the next morning at the boulder ("You're late … the promise is kept"). He confirmed that form on Nov 28 ("Yes").
+- **Why Story thinks fourteen readers stumbled:** the real proverb (parent and child one life, husband and wife two, lord and vassal three) plainly means the marriage carries into the next life, so on its face it argues for Natsuki, and the line asks it to mean the opposite. Nobody has heard it before the death scene, and one sentence there carries the story's verdict.
+- **Story's proposal [P]:** keep the dying vow plain (her "I'll wait. Don't be late. I promise," and his promise back), and move the proverb earlier into someone else's mouth: Ishida reciting it at the shrine wedding in Kyoto (25.5), hours before Natsuki dreams. From then on it is the pressure toward Natsuki, and the answer is said by the characters in January (she asked to be found, and he found her), not got by rereading a proverb. It also gives the second choice something to push against. The alternative is to cut the proverb outright. Either one revises his Nov 28 "Yes."
+- **A wording fix that is Story's to make:** "the promise is void" in 44.5 is a different promise (Natsuki's to Nanoha the night before the fight, 41.2), and four readers took it for the old one. Name it there.
+
