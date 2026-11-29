@@ -64,6 +64,7 @@ Mechanics: `build_page.py <list.md> <out.html> --key <key> --tables`; `trial-kyo
 ## F. Deferred, open, and for Pass 2
 - **Summer (Ch10–15):** not cut now. "I'm not willing to surrender to the readers on Summer yet." Decide after Pass 2. What the readers said in detail is in `why-nov29.md` §12: their complaint is sameness (the same rivalry joke, doubled gags, repeated beats) more than length, which the dropped pairing rule should ease.
 - **Yuzu: one chapter,** ending with her making clear she is not going to be the fourth point of their triangle. **Decided.**
+- **From his reaction to the summer detail (Nov 29). Decided:** the paired trope scenes stay ("these are like standard tropey scenes"); **the cat dream stays** ("That's like the best bit in the whole thing"); **one of the two fevers changes** (his in Ch6, Natsuki's in Ch9; "kind of wonky"; which one is Story's, [P]). For Pass 2, Story's check: whether anything moves between the three of them from the pact to Obon.
 - **Open by his choice:** what he writes on the form (44.6); the preparing sequence (42.1); the recall's length.
 - **Left from his check of the trial:** how much of the autumn is in Natsuki's head.
 - **Not discussed; Story's judgment in Pass 2:** the dating stretch and the marriage year are thin; Ch38 reads as a checklist; the Kyoto sightseeing could be shorter; five readers wanted a glimpse of who Natsuki loved afterward.
