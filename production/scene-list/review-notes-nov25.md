@@ -581,3 +581,9 @@ All keep the bloom as the second reveal: the love from his side, the wolf, his d
 6. Natsuki arrives after it is gone, frantic (his call above).
 The motorcycle gag keeps its distance ("days later"), since two readers found the cut to it jarring. **Asked him:** whether it goes for Takatsuki first (1) or keeps to staring until Kōhei arrives.
 
+**His calls on the hill road (Nov 29, 9:59 am; decided in discussion, not applied):**
+- **It comes for Takatsuki, and the shinai shatters.** "Basically, I agree with everything you said about showing more."
+- **Kōhei brings the real sword, the long one** ("he'll just bring the big one. He has both"), and it is what stops the wolf, not the light: "I like an image of Kōhei, who's brought the samurai sword … He has it unsheathed, facing the wolf. Huge and menacing, who then backs away."
+- **Go easy on light.** "It makes sense for a creature of darkness like this to be a little scared of light, but [we] don't want to overdo it." So in this scene the headlight only shows it and Nanoha's light only finds the way; Story's step 4 (her light stopping it) is dropped.
+- **Story's two notes [P]:** he takes the sword because Natsuki told them three days earlier, which is the payoff of her telling before the road; and a wolf that won't come at a ready blade is why, in March, he has to drop his guard (the trade, R.6).
+
