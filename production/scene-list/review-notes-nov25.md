@@ -475,3 +475,21 @@ Story's proposal for that problem (all [P]):
 - **Practical:** the school subject is Classics (koten); classical Japanese is kobun. Real records of that age are handwritten in a cursive that even strong students can't read, so the believable route is the printed transcriptions in the town history at the library, with an adult helping who doesn't know why (which also eases complaint 2). Her being good at Classics should be planted early.
 - **What the bloom keeps:** the fight from inside, how the thing dies, that she was kneeling there, and the promise. It also moves some of Ch38's research earlier, which bears on complaint 7.
 
+### Nov 29, morning: he reopens who knows what, and when (discussion only, NOTHING applied)
+After a night on it:
+- **The girls' pact is out.** "I don't think that Natsuki and Nanoha keeping this secret from him is workable." "Natsuki can keep it from him but the girls conspiracy I don't think works." So Nanoha is not told in Kyoto and does not hold it with her (the trial's 25.9, and everything hung on it: 26.2, 27.2, 28.5, 30.5, 32.5, 35.3, 35.6).
+- **Stands:** when we are in Natsuki's head, the reader knows what she knows.
+- **Wavering, not rejected:** "the Natsuki asymmetry of learning before him is hard to make work."
+- **New:** "having 2 reveals is a good idea. Once that she's the wife, and second, what the deal with the wolf is and what happened after." So the bloom is the second reveal, and he learns who she is before it.
+- **His options:** both or only Natsuki know at the September kiss (he thinks too early: with months of the two of them training and Nanoha on the outs, "it's hard to see why they wouldn't end up together"); or one or both know at Kyoto, with the cultural festival perhaps pushed back a little.
+
+**The full set Story gave him** (reader ahead of Kōhei in brackets):
+1. September, both. Too early, for his reason.
+2. September, only Natsuki: the list of record. [15 chapters, or 17 outside her head]
+3. Kyoto, only Natsuki; he works it out in December and asks; he tells Nanoha himself. Yesterday's leanings minus the pact. [about six chapters]
+4. Kyoto, only Natsuki; he works it out before the festival, which moves back two or three weeks; he asks, she says yes, and he chooses Nanoha knowing. [about two chapters]
+5. Kyoto, both the same night. [none] It is handed to him instead of worked out, and if both get the whole year his September objection returns.
+6. December, both together or him first. [none] Kyoto loses the mirror and her decision not to use it, the best-liked things in the test.
+All keep the bloom as the second reveal: the love from his side, the wolf, his death, the promise.
+**Story's pick: 3, with 4 as the bolder one.** In 3 he chooses three times, knowing more each time (free at the festival, knowing who she was at Christmas, knowing everything in January). In 4 the festival is the strongest single choice and January risks repeating it. For either: what she keeps from him can be how much she felt, not who she was, which is hers to keep. **Asked him:** does about six chapters of the reader being ahead still bother him, or was it mostly the pact?
+
