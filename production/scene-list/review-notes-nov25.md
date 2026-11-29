@@ -614,4 +614,5 @@ The motorcycle gag keeps its distance ("days later"), since two readers found th
 - **His call (10:54 am; not applied): the white lock is in, and it happens during the fight.** So the sign is the cold plus the lock; the lock stays.
 - **Floated and half withdrawn by him:** her eyes blacking out or bleeding as she draws on the tree; "there's something dangerous, even alluring, about drawing on the power fully. But maybe we don't want to get too far into that. I feel like it might break up the pacing of the fight. Might be a little excessive."
 - **Story's view [P]:** leave her eyes alone (eyes in the dark are the wolf's image, the story's supernatural side is quiet, and he is right about the fight's pacing), but keep the alluring part as one beat in her head when she is alone with the lamp (42.6): at first it is warm and easy, which is the danger and the reason she was afraid of it all year, and then she understands that the warmth is hers, going out. Then the cold.
+- **His call (10:55 am; not applied):** "I like that suggestion. Let's go with that." Her eyes are left alone; the one beat in her head (warm and easy at first, then the cold) is in.
 
