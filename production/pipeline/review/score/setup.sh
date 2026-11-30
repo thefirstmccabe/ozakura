@@ -12,9 +12,13 @@ for b in json.load(open(sys.argv[1]))["builds"]:
 PY
 cd "$REPO"
 while IFS=$'\t' read -r id sha ch scripts split rvfrom brief; do
-  git cat-file -e "$sha" 2>/dev/null || git fetch -q --depth=1 origin "$sha"
+  # --filter keeps the fetch small (blobs come down only for the sparse paths at checkout)
+  git cat-file -e "$sha" 2>/dev/null || git fetch -q --depth=1 --filter=blob:none origin "$sha" || git fetch -q --depth=1 origin "$sha"
+  # TEXT_ONLY=1 (text candidates, Nov 29): leave out voices, audio and the art references; the CGs stay
+  if [ -n "$TEXT_ONLY" ]; then PATS=(/v2/ '!/v2/voice/' '!/v2/audio/' /story/ /production/pilot-v2/ '!/production/pilot-v2/reviews/' '!/production/pilot-v2/voice/' '!/production/pilot-v2/art/' /production/pipeline/ /CLAUDE.md)
+  else PATS=(/v2/ /story/ /production/pilot-v2/ '!/production/pilot-v2/reviews/' /production/pipeline/ /production/refs/ /production/design/ /CLAUDE.md); fi
   [ -d "$S/$id" ] || { git worktree add -q --no-checkout --detach "$S/$id" "$sha"
-    (cd "$S/$id" && git sparse-checkout set --no-cone /v2/ /story/ /production/pilot-v2/ '!/production/pilot-v2/reviews/' /production/pipeline/ /production/refs/ /production/design/ /CLAUDE.md && git checkout -q "$sha"); }
+    (cd "$S/$id" && git sparse-checkout set --no-cone "${PATS[@]}" && git checkout -q "$sha"); }
   [ -n "$brief" ] && git show "$sha:$brief" > "$S/briefs/$id.md"
 done < "$S/builds.tsv"
 while IFS=$'\t' read -r id sha ch scripts split rvfrom brief; do
