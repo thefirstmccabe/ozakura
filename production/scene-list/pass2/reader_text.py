@@ -34,8 +34,6 @@ READER_EDITS = {
         ("P.1", "line", ", and holds there with one button to begin", ""),
         ("P.1", "where", " A first visit runs a bare start screen, Chapter 0, the credits, the title; later visits open on the title, with Continue and a way to replay the opening.", ""),
         ("6.5", "line", " We don't show whose they were.", ""),
-        ("7.5", "line", "A small status bar for the rabbit's sentence, with a damage meter, gets its first try here.",
-         "A small status bar on screen tracks the rabbit's sentence, with a damage meter."),
     ],
 }
 
