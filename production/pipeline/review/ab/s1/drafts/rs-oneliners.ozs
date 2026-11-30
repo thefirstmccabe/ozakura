@@ -1,0 +1,55 @@
+== c2_tuesday | Tuesday night at Kitchen Komugi
+@chapter 2 | Kendo
+@card Tuesday, April 8
+@bg bg_restaurant_night
+@wear kohei work
+@bgm daily
+> Kitchen Komugi, the family restaurant by the station. Five-thirty to close.
+> I'm the dish pit, the drink bar and the register, in whatever order they start beeping.
+manager: "Fujisawa-kun! Somebody called in sick again. Can you take the floor too? You're a lifesaver!" || -
+> I say sure. It's six-fifteen, and I've saved his life four times already.
+> At seven, my phone buzzes in my apron pocket.
+@cg cg_akane_selfie
+> A selfie from Akane, holding up the container I left her dinner in, scraped clean.
+> Good. Some nights she can't.
+@cg -
+@sfx door_slide
+> At eight-thirty the door slides open on six girls from Two-B, still at karaoke volume.
+classmate: "Nacchan, you have to sing that one again on Friday! I cried!" || -
+> Yesterday she was the transfer student. Today she's Nacchan.
+@bgm natsuki
+@show natsuki school_surprised c
+natsuki: "…Fujisawa?" || -
+natsuki<grin>: "Hey! Nice apron. Nobody told me you came with the restaurant." || -
+kohei(deadpan): "Tuesdays, Thursdays and Sundays." || -
+> This is usually where people ask why a second-year needs three shifts a week.
+natsuki<smirk>: "Okay. I'll have the one in the window. That exact one." || -
+kohei(deadpan): "That one's plastic." || -
+@hide natsuki
+> At nine-thirty the others remember they have trains.
+@show natsuki school_smile c
+natsuki: "Go, go! I live right there!" || -
+@sfx door_slide
+> The door shuts on the noise. Mizuno stays.
+> I start wiping down tables. She follows me from booth to booth with her melon soda.
+natsuki<curious>: "Where does everybody go at night around here?" || -
+kohei(deadpan): "Here." || -
+natsuki<laugh>: "This is the nightlife?" || -
+> Then she wants the rest, so I tell her: the bakery that sells out of melon bread by eight, the shortcut through the rice paddies, the bend in the river that's deep enough to swim.
+natsuki<grin>: "So, that kendo sign over the dry cleaner's? It's a ballet class now. I bowed in the doorway, and eight tiny ballerinas bowed back." || -
+> I laugh. It's out before I can do anything about it.
+> She watches me wipe two more tables before she can't stand it.
+natsuki<smirk>: "You wipe with your wrists. Hips, Fujisawa." || -
+kohei(deadpan): "It's a table." || -
+> For a minute she just looks out at the station. The last bus pulls out with nobody on it.
+natsuki<wistful>: "It's quiet. Everybody's lived here forever." || -
+natsuki<laugh>: "Two moves ago, we lived over a karaoke bar. I know every sad salaryman song ever written. Against my will." || -
+> I laugh again, loud enough that the manager leans out of the kitchen to see what broke.
+> At ten he turns off the sign out front, and she takes the hint before I have to.
+natsuki<smile>: "Night, Fujisawa. Club tomorrow." || -
+kohei(smile): "Night, Mizuno." || -
+@sfx door_slide
+@hide natsuki
+@bg bg_houses_night
+> I'm almost home before I notice my throat's dry. It takes me until the front gate to work out why.
+> I talked more tonight than I have in months.

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ōzakura A/B, session 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+/* VOICE: quiet, personal, a game's own menu rather than a form
+   IDEA: the end-of-chapter card in Ōzakura's engine, turned into a ballot
+   PICTURE: each round is a card of version tiles you tap to play, then a single pick row
+   COLOUR and TYPE: night indigo ground, paper ink, one sakura accent; Shippori Mincho titles, Zen Kaku Gothic body (the game's own fonts)
+   LAYOUT: one calm column, rounds in story order, the player opens over everything */
+:root{color-scheme:light dark;--bg:light-dark(#f6f1ea,#141725);--card:light-dark(#fffdf9,#1d2133);--ink:light-dark(#1b1d2a,#ece6dc);--dim:light-dark(#5d5f6e,#a7a6b4);--line:light-dark(#e2d9cc,#2d3248);--accent:light-dark(#b8325a,#f08aa8);--accent-ink:light-dark(#fff,#1b1020);--chip:light-dark(#f3e6ea,#2a2337)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,52px) max(5vw,16px);max-width:860px;margin:0 auto}
+.kicker{font:600 15px/1.2 "Shippori Mincho",serif;color:var(--accent);margin:0 0 10px}
+h1{font:800 clamp(30px,5vw,44px)/1.08 "Shippori Mincho",serif;margin:0 0 14px;text-wrap:balance}
+.lede{color:var(--dim);margin:0;max-width:62ch}
+.round{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);margin:0 0 22px}
+.round h2{font:700 clamp(22px,3vw,28px)/1.15 "Shippori Mincho",serif;margin:0 0 4px}
+.round .where{color:var(--dim);margin:0 0 18px;font-size:15px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 18px}
+.tile{appearance:none;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:16px 14px;min-height:88px;text-align:left;cursor:pointer;font:inherit;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+.tile b{font:800 26px/1 "Shippori Mincho",serif}
+.tile span{font-size:14px;color:var(--dim)}
+.tile.played span{color:var(--accent)}
+.tile:focus-visible,.pick:focus-visible,button:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.ask{font-weight:700;margin:0 0 10px}
+.picks{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.pick{appearance:none;min-height:48px;min-width:64px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--ink);font:700 16px/1 "Zen Kaku Gothic New",sans-serif;cursor:pointer}
+.pick[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.pick.none{font-weight:500}
+textarea{width:100%;min-height:48px;resize:vertical;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px;line-height:1.5;padding:10px 12px}
+.status{font-size:13px;color:var(--dim);margin:8px 0 0;min-height:1.4em}
+.done{display:none;border-left:4px solid var(--accent);padding:4px 0 4px 14px;margin:6px 0 22px}
+.done.on{display:block}
+.foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;color:var(--dim);font-size:14px}
+.foot button{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;min-height:44px;padding:0 16px;font-family:inherit;font-size:15px;font-weight:500;cursor:pointer}
+#player{position:fixed;inset:0;background:#000;z-index:50;display:none}
+#player.on{display:block}
+#player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#closeP{position:absolute;top:max(8px,env(safe-area-inset-top));left:max(8px,env(safe-area-inset-left));z-index:2;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:rgba(16,19,31,.72);color:#f2ece2;font:500 14px "Zen Kaku Gothic New",sans-serif;cursor:pointer}
+@media (prefers-reduced-motion:no-preference){.tile,.pick{transition:background .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<main class="band">
+  <p class="kicker">Ōzakura · Planning</p>
+  <h1>Which version would you rather read?</h1>
+  <p class="lede">Two scenes from Chapter 2, each written more than one way. Play every version of a scene (tap to advance, as in the game; no voices or music), then pick the one you enjoyed more. Pick on how it reads, not on how close it is to the chapter you've played. You'll hear who or what wrote which only after you've picked. About ten minutes.</p>
+</main>
+<section class="band" style="padding-top:0" id="rounds"></section>
+<section class="band" style="padding-top:0">
+  <p class="done" id="allDone">That's all of them. Tell the Planning thread you're done, and I'll show you what each version was and how your picks compare with what the judge and the readers predicted.</p>
+  <div class="foot"><button type="button" id="copy">Copy my picks</button><span id="copied" aria-live="polite"></span></div>
+</section>
+<div id="player" role="dialog" aria-label="Version player"><button type="button" id="closeP">✕ Back to the picks</button><iframe id="frame" title="The scene" allow="autoplay"></iframe></div>
+<script id="rounds-data" type="application/json">__ROUNDS__</script>
+<script>
+{
+const ROUNDS = JSON.parse(document.getElementById('rounds-data').textContent);
+const LS = 'ozk-ab-s1';
+let state = {};                    // roundId -> {pick, note, played:[ids], at}
+try { state = JSON.parse(localStorage.getItem(LS) || '{}') || {}; } catch(e) { state = {}; }
+let db = null, remoteAt = {};
+const $ = s => document.querySelector(s);
+const now = () => new Date().toISOString();
+const entry = id => state[id] || (state[id] = {pick:'', note:'', played:[], at:''});
+function saveLocal(){ try { localStorage.setItem(LS, JSON.stringify(state)); } catch(e) {} }
+function el(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text != null) e.textContent = text; return e; }
+
+const statusEls = {};
+function setStatus(id, msg){ if(statusEls[id]) statusEls[id].textContent = msg; }
+const timers = {};
+function save(id){
+  const v = entry(id); v.at = now(); saveLocal();
+  if(!db){ setStatus(id, v.pick ? 'Saved on this device. Use Copy my picks if the thread can’t see it.' : ''); return; }
+  clearTimeout(timers[id]); setStatus(id, 'Saving…');
+  timers[id] = setTimeout(() => {
+    const body = {round:id, pick:v.pick || '', label:labelOf(id, v.pick), note:v.note || '', played:v.played || [], at:v.at};
+    db.doc('picks/' + id).set(body).then(() => { remoteAt[id] = body.at; setStatus(id, v.pick ? 'Saved.' : ''); },
+      () => setStatus(id, 'Couldn’t save to the page. It’s kept on this device; Copy my picks works too.'));
+  }, 400);
+}
+function labelOf(id, vid){ const r = ROUNDS.find(x => x.id === id); const v = r && r.versions.find(x => x.v === vid); return v ? v.label : (vid === 'none' ? 'can’t choose' : ''); }
+
+function render(){
+  const box = $('#rounds'); box.textContent = '';
+  ROUNDS.forEach((r, n) => {
+    const v = entry(r.id);
+    const card = el('article', 'round'); card.id = 'round-' + r.id;
+    card.append(el('h2', '', (n + 1) + '. ' + r.title), el('p', 'where', r.where));
+    const tiles = el('div', 'tiles');
+    r.versions.forEach(x => {
+      const t = el('button', 'tile' + ((v.played || []).includes(x.v) ? ' played' : '')); t.type = 'button';
+      t.append(el('b', '', 'Version ' + x.label), el('span', '', (v.played || []).includes(x.v) ? 'Played · play again' : 'Tap to play'));
+      t.onclick = () => openPlayer(r.id, x.v); tiles.append(t);
+    });
+    card.append(tiles, el('p', 'ask', r.ask));
+    const picks = el('div', 'picks');
+    r.versions.concat([{v:'none', label:'Can’t choose'}]).forEach(x => {
+      const b = el('button', 'pick' + (x.v === 'none' ? ' none' : ''), x.v === 'none' ? x.label : x.label); b.type = 'button';
+      b.setAttribute('aria-pressed', v.pick === x.v ? 'true' : 'false');
+      b.onclick = () => { entry(r.id).pick = x.v; save(r.id); render(); };
+      picks.append(b);
+    });
+    const note = el('textarea'); note.rows = 1; note.placeholder = 'Why, if you feel like saying (optional; dictation works)'; note.value = v.note || '';
+    note.setAttribute('aria-label', 'Note on round ' + (n + 1));
+    note.oninput = () => { entry(r.id).note = note.value; save(r.id); };
+    const st = el('p', 'status'); st.setAttribute('aria-live', 'polite'); statusEls[r.id] = st;
+    card.append(picks, note, st); box.append(card);
+  });
+  $('#allDone').classList.toggle('on', ROUNDS.every(r => entry(r.id).pick));
+}
+
+let playing = null;
+function openPlayer(rid, vid){
+  playing = {rid, vid};
+  const f = $('#frame'); f.src = 'about:blank';
+  setTimeout(() => { f.src = 'player.html#' + vid; }, 30);
+  $('#player').classList.add('on'); $('#closeP').focus();
+}
+function closePlayer(){ $('#player').classList.remove('on'); $('#frame').src = 'about:blank'; const p = playing; playing = null; render(); if(p){ const c = document.getElementById('round-' + p.rid); if(c) c.scrollIntoView({block:'start'}); } }
+$('#closeP').onclick = closePlayer;
+window.addEventListener('message', e => {
+  const d = e.data; if(!d || typeof d !== 'object' || !playing) return;
+  if(d.ab === 'done'){ const v = entry(playing.rid); v.played = v.played || []; if(!v.played.includes(playing.vid)) v.played.push(playing.vid); save(playing.rid); }
+  if(d.ab === 'close') closePlayer();
+});
+document.addEventListener('keydown', e => { if(e.key === 'Escape' && playing) closePlayer(); });
+
+$('#copy').onclick = () => {
+  const lines = ROUNDS.map((r, n) => { const v = entry(r.id); return (n + 1) + '. ' + r.title + ': ' + (labelOf(r.id, v.pick) || 'no pick') + (v.note ? ' (' + v.note + ')' : '') + ' [' + r.id + ':' + (v.pick || '-') + ']'; });
+  const txt = 'Ōzakura A/B, session 1\n' + lines.join('\n');
+  navigator.clipboard.writeText(txt).then(() => { $('#copied').textContent = 'Copied. Paste it into the Planning thread.'; },
+    () => { $('#copied').textContent = txt; });
+};
+
+render();
+(function initStore(){
+  if(!(window.claude && typeof window.claude.use === 'function')) return;
+  window.claude.use('db').then(ns => {
+    if(!ns) return; db = ns;
+    return db.collection('picks').limit(100).get().then(snap => {
+      snap.docs.forEach(d => { const x = d.data(); if(!x) return; remoteAt[d.id] = x.at || '';
+        const cur = state[d.id];
+        if(!cur || (x.at || '') > (cur.at || '')) state[d.id] = {pick:String(x.pick || ''), note:String(x.note || ''), played:Array.isArray(x.played) ? x.played.map(String) : [], at:String(x.at || '')}; });
+      saveLocal(); render();
+      Object.keys(state).forEach(id => { if((state[id].at || '') > (remoteAt[id] || '')) save(id); });
+    });
+  }).catch(() => { db = null; });
+})();
+}
+</script>
+</body>
+</html>

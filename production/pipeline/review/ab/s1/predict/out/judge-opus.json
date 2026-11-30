@@ -1,0 +1,122 @@
+{"rounds": [
+{"round": "r1",
+ "predict": "B",
+ "probs": {"A": 16, "B": 44, "C": 40},
+ "reasons": [
+  "P4 (a longer joke has to escalate; someone on screen reacts; the reader knows more than a character): B's call-button bit escalates at every step (fries, ketchup, a second ketchup, then pressing the button while he's standing at the table). The manager's \"…You're a lifesaver!\" lets the reader know more than he does, and the table laughs on screen each time. It's the version least likely to read flat (P3).",
+  "P3/P4 (flat, too dry, a deadpan with no delivery): most of A's humor is Natsuki telling anecdotes, plus deadpans nobody reacts to (\"That one's plastic.\", \"It's a table.\"). It also has the cryptic \"Good. Some nights she can't.\" (P2/A37). It's the cleanest version and the least funny.",
+  "C is a close second. Its gags come from the situation and get reactions (the flag, the boar map, the bowing loop), and it avoids the A61 line about rationing a laugh, which both A and B have. But several of Kōhei's straight-man lines get no reaction (\"That's your elbow.\", \"I know what day it is.\"), so it reads gentler and a little drier than B on a blind read."
+ ],
+ "your_best": "C",
+ "your_best_why": "C earns its ending: he really does talk (the crayon map, then the list of places on the way home), so \"I talked more tonight than I have in months\" is shown, not just claimed. Every gag is short and gets a reaction, the boar map and the bowing loop make natural CGs or comic inserts, and it has no A61 line. B is funnier in the moment, but its gag takes up the middle of the scene, so the talking is squeezed into one summary paragraph. Its opening narration also explains the lifesaver count before the gag plays.",
+ "versions": {
+  "A": {
+   "cuts": [
+    {"quote": "Good. Some nights she can't.", "why": "P2/A37: a hint about Akane that the reader can't place, in a scene that isn't about her. Say it plainly or cut it; as written it reads as cryptic."},
+    {"quote": "I laugh. It's out before I can do anything about it.", "why": "A61: the same move as \"I laugh before I can decide not to\" (it plays him as a brooder who rations laughs). It becomes \"I laugh.\""},
+    {"quote": "Fujisawa Kōhei: \"That one's plastic.\"", "why": "P4/P6a: a deadpan with no reaction, and it depends on Japanese plastic display food, which he may not picture. It reads as a misunderstanding, not a joke."},
+    {"quote": "For a minute she just looks out at the station. The last bus pulls out with nobody on it.", "why": "P2: a mood detail with no visible point (\"What's the point?\")."},
+    {"quote": "Mizuno Natsuki: \"You wipe with your wrists. Hips, Fujisawa.\"", "why": "P4/P6b: a kendo in-joke (power comes from the hips) with a flat reply and no reaction. Too dry for anyone who doesn't do kendo."}
+   ],
+   "jokes": [
+    {"quote": "It's six-fifteen, and I've saved his life four times already.", "verdict": "lands", "why": "One line of clear hyperbole. It's a mild narrator wink (some A07 risk), but it reads as a joke."},
+    {"quote": "Nobody told me you came with the restaurant.", "verdict": "lands", "why": "A quick tease, and his schedule reply works as the straight answer."},
+    {"quote": "I'll have the one in the window. That exact one.", "verdict": "too dry", "why": "Paired with \"That one's plastic.\" and nobody reacts. It depends on display food the reader may not know."},
+    {"quote": "This is the nightlife?", "verdict": "lands", "why": "A setup, a one-word answer and a retort: one line and one reply, as P4 asks."},
+    {"quote": "I bowed in the doorway, and eight tiny ballerinas bowed back.", "verdict": "lands", "why": "Easy to picture, and it gets a laugh on screen. The problem is only the narration line after it."},
+    {"quote": "Hips, Fujisawa.", "verdict": "too dry", "why": "\"It's a table.\" is a reply, not a reaction. It needs kendo knowledge."},
+    {"quote": "I know every sad salaryman song ever written. Against my will.", "verdict": "lands", "why": "It escalates in one beat and gets a big reaction (the manager leans out)."},
+    {"quote": "loud enough that the manager leans out of the kitchen to see what broke", "verdict": "lands", "why": "A small reaction gag riding on the bigger laugh."}
+   ]
+  },
+  "B": {
+   "cuts": [
+    {"quote": "I laugh before I can stop myself.", "why": "A61 almost word for word (he cut \"I laugh before I can decide not to\" as too edgy). It becomes \"I laugh.\""},
+    {"quote": "The manager says it about nine times a shift. Number three came stapled to an extra Sunday shift.", "why": "P1/A07: quippy narration that explains the running gag before it plays. The gag teaches its own count."},
+    {"quote": "I've lived in six.", "why": "A51: \"six\" is already a refrain in Ch2 (\"Six schools\" was the third use). Don't add another."},
+    {"quote": "Yesterday was her first day, and they already have a nickname for her.", "why": "A11-type: the classmates' \"Nacchan\" lines already show it."}
+   ],
+   "jokes": [
+    {"quote": "That's lifesaver number four tonight.", "verdict": "lands", "why": "It sets up the running gag cleanly. The two narration lines after it are what drag."},
+    {"quote": "Table for five?", "verdict": "lands", "why": "Dodging \"You work here?\" with a work voice is a quick comeback."},
+    {"quote": "Somebody comes. Within thirty seconds. There's a poster about it in the back.", "verdict": "lands", "why": "A deadpan, but \"She grins.\" shows it was a joke, and it sets up the timing bit."},
+    {"quote": "Twenty-two seconds. Fries, please. Just fries. For now.", "verdict": "lands", "why": "She's teasing through the situation; \"For now\" sets up the escalation."},
+    {"quote": "Then the ketchup needs a second ketchup.", "verdict": "lands", "why": "Each step is one line, and the manager's lines get shorter as it goes."},
+    {"quote": "I'm at table six.", "verdict": "lands", "why": "The peak: the reader knows more than the manager, and \"…You're a lifesaver!\" is the reaction."},
+    {"quote": "Zero seconds! New record!", "verdict": "lands", "why": "The table loses it on screen, a clear signal."},
+    {"quote": "That's the worst ghost story I've ever heard. Try again.", "verdict": "lands", "why": "Her retort tells you \"It drips. / Water.\" was a joke. It's slightly long at four lines, though."},
+    {"quote": "the crow that's learned to chirp back", "verdict": "lands", "why": "A small, easy-to-picture detail. It doesn't need a reaction because it's narration, not a bit."},
+    {"quote": "Number nine.", "verdict": "lands", "why": "It pays off the count, and \"Do I get an apron?\" escalates it, with his biggest laugh."},
+    {"quote": "I walk over anyway. Under thirty seconds.", "verdict": "lands", "why": "A quiet button that shows affection without naming it."}
+   ]
+  },
+  "C": {
+   "cuts": [
+    {"quote": "Fujisawa Kōhei: \"That's your elbow.\"", "why": "P4: a deadpan with no reaction, which just repeats what the line before showed. Cut the beat or give her a comeback."},
+    {"quote": "Fujisawa Kōhei: \"I know what day it is.\"", "why": "A flat retort that nobody reacts to, right after the bowing laugh. It adds nothing."},
+    {"quote": "Then the hamburg steak.", "why": "P6a (a change, not a cut): add a word of gloss (a hamburger patty served as a plate, no bun)."},
+    {"quote": "the whole history of the corn soup machine by the shrine steps", "why": "P6a (a change, not a cut): hot canned corn soup from a vending machine is unfamiliar; add a word (\"the hot corn soup vending machine\")."}
+   ],
+   "jokes": [
+    {"quote": "He's back through the kitchen door before I can answer.", "verdict": "lands", "why": "A small situational gag, with \"…Sure.\" as the reaction."},
+    {"quote": "Nacchan! Fujisawa-kun has a work voice!", "verdict": "lands", "why": "Teasing from the situation, with a classmate's reaction and Natsuki's \"Do it again.\""},
+    {"quote": "Then the hamburg steak. With a flag in it, like the kids' plate.", "verdict": "lands", "why": "It escalates (the order he writes down, then the flag arrives), the table laughs, and the line explains the flag itself."},
+    {"quote": "She gives it fangs. Then she makes it bigger than the school.", "verdict": "lands", "why": "A visual escalation that shows her character (danger delights her), and he laughs out loud on screen."},
+    {"quote": "Hey, Fujisawa. You missed a spot.", "verdict": "too dry", "why": "\"That's your elbow.\" just repeats the setup, and nobody reacts."},
+    {"quote": "He bows back over the cash tray. She bows again. So does he.", "verdict": "lands", "why": "A situational loop, clearly signalled by him laughing into the dish towel. It would work as a visual gag."},
+    {"quote": "I know what day it is.", "verdict": "flat", "why": "A mild retort with no reaction."},
+    {"quote": "like I'm the one who went to karaoke", "verdict": "lands", "why": "A light callback to the start of the same scene, so it works without memory of an earlier chapter."},
+    {"quote": "the whole history of the corn soup machine by the shrine steps", "verdict": "lands", "why": "The exaggeration is clear and it earns the closing line."}
+   ]
+  }
+ }
+},
+{"round": "r2",
+ "predict": "A",
+ "probs": {"A": 60, "B": 40},
+ "reasons": [
+  "P3/P4 (humor needs execution and a visible reaction): A's banter clearly reads as banter. \"Do you have to stand still to think?\" / \"For this one.\", the petals line answered by her head-thrown-back laugh, and \"It's a lot of stairs.\" / \"Is that a no?\" B's comic beats are drier: her laugh at the trash bags is never shown, only \"She stops laughing\" afterward, and \"Gloves.\" gets nothing.",
+  "A30/A62 (unclear meaning) and P6b (unglossed terms): B has lines he'd ask about. \"That's your shoulder.\" doesn't parse, and \"We never got to the third point.\" depends on kendo's three-point scoring. A's matching beats are plain.",
+  "P2 vs A56: B's hands-in-pockets bookend is an observed detail he doesn't count as doing a job, and it carries B's whole emotional arc. A's overreach sits in separate narration lines (the kendo distance line, the laugh that \"came back thin\") that he can cut and keep the scene. B's real pull is its restraint and the failed photo."
+ ],
+ "your_best": "A",
+ "your_best_why": "A does more with the beat. The banter lands, trash bags and petals set up a running bit, the wrist callback lands cold (it restates Monday), and the ending gives the reader something Natsuki doesn't know (Nanoha will be at the shrine). Cut its four or five overwritten narration lines and it's clearly stronger. B's failed photo and \"You took so long, I lost the light.\" beat anything comparable in A, and could be moved into A.",
+ "versions": {
+  "A": {
+   "cuts": [
+    {"quote": "Kendo teaches you to know the distance to another person without looking. Tonight I'd like to be able to turn that off.", "why": "A56: narration explaining the emotional hit instead of letting the distance sit. It also tries too hard (P1)."},
+    {"quote": "In the dojo her laugh went up to the ceiling and came back thin. This one just goes.", "why": "A30: a figurative line whose literal sense isn't clear, and it points at the tear that the scene has the characters avoid."},
+    {"quote": "Then she studies me for a second, like she did across the line this afternoon, right before she took my wrist.", "why": "P6b/A55: \"took my wrist\" is kendo shorthand (a wrist strike) that he won't read, and it's a second clue beat about her reading him."},
+    {"quote": "I said the same thing to Nanoha on Monday. She said \"Mm\" and let it go.", "why": "P2: a pointed Nanoha-versus-Natsuki comparison whose point he'll question here. The ending already puts Nanoha in the scene."},
+    {"quote": "She doesn't tell me it's all right not to have an answer, either.", "why": "A11-type: narration naming what her silence means, which \"She doesn't help.\" already showed."}
+   ],
+   "jokes": [
+    {"quote": "Whether Kirishima-senpai has ever blinked.", "verdict": "lands", "why": "One line, clear exaggeration, and it works without a reaction because it's part of a list."},
+    {"quote": "The vending machine that eats coins, which she fed anyway.", "verdict": "lands", "why": "A light line that shows character."},
+    {"quote": "Takatsuki's left heel.", "verdict": "flat", "why": "Unclear what's funny without kendo footwork, or without remembering who Takatsuki is (P5)."},
+    {"quote": "They are now. Kendo doesn't count. Neither does anything you do in an apron.", "verdict": "lands", "why": "A quick comeback, and \"apron\" calls back to the night before in the same chapter."},
+    {"quote": "You stopped walking. Do you have to stand still to think?", "verdict": "lands", "why": "Teasing, and \"For this one.\" is a clean reply."},
+    {"quote": "They're not heavy. It's mostly petals.", "verdict": "lands", "why": "It's built like the cut \"It's mostly vending machines\" (A34), but here her big laugh is on screen and the image is clear."},
+    {"quote": "Is that a no?", "verdict": "lands", "why": "\"…Wear shoes you can climb in.\" is a warm, readable comeback."}
+   ]
+  },
+  "B": {
+   "cuts": [
+    {"quote": "Fujisawa Kōhei: \"That's your shoulder.\"", "why": "A62/A30: he'd ask what it means. It doesn't clearly answer her condition."},
+    {"quote": "Mizuno Natsuki: \"Good. We never got to the third point.\"", "why": "P6b: kendo matches are first to two points out of three, which isn't explained, so the line is opaque."},
+    {"quote": "Somewhere on the way, I notice my hands are out of my pockets. I couldn't tell you when I took them out.", "why": "P2: an observed detail (paired with the opening hands-in-pockets lines) whose point he won't see (\"What's the point?\")."},
+    {"quote": "She stops laughing and waits again. It turns out there's more.", "why": "P4: the laugh was never shown, so the reaction comes after the fact; \"It turns out there's more\" is narrator commentary."},
+    {"quote": "I'm home before I realize Mizuno never said what the project was.", "why": "A11/A49: narration repeating what the scene just showed (\"She doesn't answer.\")."}
+   ],
+   "jokes": [
+    {"quote": "Fix your left shoulder first.", "verdict": "lands", "why": "A quick kendo comeback to her challenge, readable on its own."},
+    {"quote": "That's your shoulder.", "verdict": "flat", "why": "Confusing rather than funny, and nobody reacts."},
+    {"quote": "Trash bags? That's your one thing?", "verdict": "lands", "why": "Her disbelief makes it read, but the laugh is only reported afterward."},
+    {"quote": "a gray smudge on a black hill, and most of a streetlight.", "verdict": "lands", "why": "A visual payoff of the light running out, with \"You took so long, I lost the light.\" as the tease."},
+    {"quote": "…Bring gloves.", "verdict": "too dry", "why": "Her \"Gloves.\" echo has no delivery in English text and gets no reaction."},
+    {"quote": "I'll work on my shoulder. You work on thinking faster.", "verdict": "lands", "why": "A clean parting tease that pays off both the shoulder and his slow answer."}
+   ]
+  }
+ }
+}
+]}

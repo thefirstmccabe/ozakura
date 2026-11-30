@@ -1,0 +1,87 @@
+{"rounds":[
+{"round":"r1","predict":"C","probs":{"A":12,"B":33,"C":55},
+"reasons":[
+"C's humor is situation and reaction (P4): kids' plate with a flag, boar map, elbow print, the endless bow with the manager. Someone on screen always reacts, so every joke is readable as a joke, and the bow loop is close to a visual gag. P3/P4 favor this.",
+"B's lifesaver/table-six button bit is a long run (about 12 lines). It does escalate (22 seconds, 'Zero seconds', 'Number nine'), but P3/P4 punish too many lines for the joke, and the tunnel exchange ('Drips what?' 'Water.') is the dry deadpan he can't tell is a joke. B also has 'I laugh before I can stop myself', which is a near-copy of the cut A61 line.",
+"A is the leanest but its jokes are mostly dry, with little reaction: 'That one's plastic', 'Hips, Fujisawa', 'It's a table'. This is the 'so dry he can't tell' failure (P3, A34 'vending machines'). 'Good. Some nights she can't.' and the 'why a second-year needs three shifts' line explain the feeling (P1)."],
+"your_best":"C",
+"versions":{
+"A":{"cuts":[
+{"quote":"Good. Some nights she can't.","why":"On the nose; tells us what the selfie means (P1, P2)."},
+{"quote":"This is usually where people ask why a second-year needs three shifts a week.","why":"Narration pointing at its own hint; the same beat appears in all three versions, and here it is the most explicit."},
+{"quote":"Fujisawa Kōhei: \"That one's plastic.\"","why":"Deadpan with no delivery in text; a reader may not know a window display model is meant."},
+{"quote":"Yesterday she was the transfer student. Today she's Nacchan.","why":"Tidy observation that does little work (P2)."},
+{"quote":"It takes me until the front gate to work out why.","why":"Slightly coy setup for an ending that is plain anyway."}],
+"jokes":[
+{"quote":"Okay. I'll have the one in the window. That exact one. / That one's plastic.","verdict":"flat","why":"Needs Japanese restaurant food-sample-display knowledge (P6a) and no one reacts."},
+{"quote":"Nobody told me you came with the restaurant.","verdict":"lands","why":"Quick teasing opener, short and in character."},
+{"quote":"I bowed in the doorway, and eight tiny ballerinas bowed back.","verdict":"lands","why":"Funny image and he laughs, so the reader knows it was a joke."},
+{"quote":"You wipe with your wrists. Hips, Fujisawa. / It's a table.","verdict":"lands","why":"Teasing plus comeback; the 'hips' idea is kendo jargon-light and fine."},
+{"quote":"Mizuno Natsuki: \"This is the nightlife?\"","verdict":"lands","why":"Short and situational."},
+{"quote":"I know every sad salaryman song ever written. Against my will.","verdict":"too dry","why":"Mildly funny, but 'against my will' is a tacked-on quip."},
+{"quote":"I've saved his life four times already.","verdict":"too dry","why":"The narrator quip is the type he cut as winking at the reader (A07)."}]},
+"B":{"cuts":[
+{"quote":"Number three came stapled to an extra Sunday shift. I never actually said yes.","why":"Explains character (pushover) and adds a count that muddles the later 'Number nine'."},
+{"quote":"The whole table loses it. I laugh before I can stop myself.","why":"Same as the cut A61 'I laugh before I can decide not to'; use 'I laugh.'"},
+{"quote":"Fujisawa Kōhei: \"There's a tunnel under the tracks. It drips.\" / \"Drips what?\" / \"Water.\"","why":"Dry deadpan he may not read as a joke (A34). It runs 3 lines."},
+{"quote":"None of them is why a second-year works on a school night. People usually get to that one by now.","why":"Hint-and-explain; it names what the scene is avoiding."},
+{"quote":"Manager: \"Six! Life—!\"","why":"The gag is over-extended; trim a ketchup round or two."}],
+"jokes":[
+{"quote":"Twenty-two seconds. Fries, please. Just fries. For now.","verdict":"lands","why":"Situation and quick callback, readers see the teasing."},
+{"quote":"\"For now\" lasts ninety seconds. The fries need ketchup.","verdict":"lands","why":"Escalation that shows her character."},
+{"quote":"Then the ketchup needs a second ketchup.","verdict":"lands","why":"Quick and visual."},
+{"quote":"Fujisawa Kōhei: \"I'm at table six.\" / Manager: \"…You're a lifesaver!\"","verdict":"lands","why":"The best beat, a real payoff with a reaction."},
+{"quote":"Manager: \"Table six! Lifesaver!\" / \"Six! Life—!\"","verdict":"too long","why":"Repeated lifesaver lines past the point of escalation."},
+{"quote":"Mizuno Natsuki: \"…Did I just get one?\" / \"Number nine.\" / \"Do I get an apron?\"","verdict":"lands","why":"Strong callback that restates itself cold (P5), and 'Do I get an apron?' lands."},
+{"quote":"That's the worst ghost story I've ever heard. Try again.","verdict":"lands","why":"Teasing, but the setup ('Water.') is dry."},
+{"quote":"On her way out, she reaches over table six and presses the button. / I walk over anyway. Under thirty seconds.","verdict":"lands","why":"Sweet closing payoff of the button bit."}]},
+"C":{"cuts":[
+{"quote":"She doesn't ask why a second-year works three nights a week. People usually do, and then they get careful with me.","why":"Explains the hint, naming the subtext; can be shorter or plain."},
+{"quote":"Fujisawa Kōhei: \"I know what day it is.\"","why":"Small quip with little function."},
+{"quote":"The bakery and the boars, sure. But also the shortcut behind the post office, the bridge that floods every June, and at some point the whole history of the corn soup machine by the shrine steps.","why":"List of details whose point he may question (P2), though the corn-soup machine is a joke."},
+{"quote":"Fujisawa Kōhei: \"Enjoy your meal.\"","why":"Dry and flat; the flag already did the joke."},
+{"quote":"Then she makes it bigger than the school.","why":"Fine, but stacks onto fangs; one escalation is enough."}],
+"jokes":[
+{"quote":"Classmate: \"Nacchan! Fujisawa-kun has a work voice!\" / \"Do it again.\"","verdict":"lands","why":"Teasing and flustered, reaction built in."},
+{"quote":"The kids' plate / That's ten and under. / Then the hamburg steak. With a flag in it","verdict":"lands","why":"Classic comeback with an on-screen laugh and a payoff when the flag comes out."},
+{"quote":"I write down \"hamburg, flag.\"","verdict":"lands","why":"Dry, but the table laughing makes it clear."},
+{"quote":"Mizuno Natsuki: \"It has a flag!\" / \"Enjoy your meal.\"","verdict":"lands","why":"Payoff of the setup."},
+{"quote":"She gives it fangs. Then she makes it bigger than the school.","verdict":"lands","why":"Visual, character-driven, and fast."},
+{"quote":"Fujisawa Kōhei: \"That's your elbow.\"","verdict":"lands","why":"One line and one reply."},
+{"quote":"He bows back over the cash tray. She bows again. So does he. Neither of them can find a way to stop","verdict":"lands","why":"Situational, a quasi-visual gag with reaction (laughing into a dish towel)."},
+{"quote":"my throat is sore, like I'm the one who went to karaoke","verdict":"lands","why":"Quiet, clear closing that shows how much he talked."}]}}},
+{"round":"r2","predict":"B","probs":{"A":42,"B":58},
+"reasons":[
+"A names feelings the scene already shows (P1, A11, A56): 'Tonight I'd like to be able to turn that off', 'She doesn't tell me it's all right not to have an answer, either', and the Nanoha wrap-up 'On the bridge, I never thought to say so' is coy (A37). Ending with 'still looking for a second answer' is cryptic. B shows the awkwardness through the hands-in-pockets motif and a silence that doesn't need spelling out.",
+"B's jokes are clear and situational (P4): the failed photo ('a gray smudge on a black hill, and most of a streetlight') with 'You took so long, I lost the light', and 'You work on thinking faster'. These are teasing with a visible reaction. B is also tighter, so there is less to get a 'what's the point?'.",
+"B has real risks. 'We never got to the third point' / 'Fix your left shoulder first' is kendo jargon he has flagged (P6b); the unexplained 'project' and the closing line about it risk the A64/A62 'what does that mean?' response. It's close, since A's trash-bag, petals and tree setup is the stronger comedy and clearer. A's 'came back thin' laugh detail could get a 'what's the point' (P2)."],
+"your_best":"B",
+"versions":{
+"A":{"cuts":[
+{"quote":"Kendo teaches you to know the distance to another person without looking. Tonight I'd like to be able to turn that off.","why":"Narration naming the feeling; on the nose (A11, A56)."},
+{"quote":"She doesn't help. She doesn't tell me it's all right not to have an answer, either.","why":"Explains the emotional beat; keep 'She doesn't help.'"},
+{"quote":"In the dojo her laugh went up to the ceiling and came back thin. This one just goes.","why":"Observant detail whose point he can't see (P2); comparing laughs is also overwritten."},
+{"quote":"I said the same thing to Nanoha on Monday. She said \"Mm\" and let it go.","why":"Reads as a clue, with no purpose until the ending."},
+{"quote":"I'm most of the way there before I notice I'm still looking for a second answer.","why":"Cryptic (A37); and the Nanoha ending 'On the bridge, I never thought to say so' is coy."}],
+"jokes":[
+{"quote":"Neither does anything you do in an apron.","verdict":"lands","why":"Quick tease that continues the restaurant joke from the prior scene."},
+{"quote":"Those two things aren't related. / They are now.","verdict":"lands","why":"Natural comeback."},
+{"quote":"You stopped walking. Do you have to stand still to think? / For this one.","verdict":"lands","why":"Short and in character."},
+{"quote":"I ask for fun, and I get trash bags. / They're not heavy. It's mostly petals.","verdict":"lands","why":"Strong flustered-reaction joke; a clear moment."},
+{"quote":"Is that a no? / …Wear shoes you can climb in.","verdict":"lands","why":"Quick and charming; sets up the Saturday plan."},
+{"quote":"Whether Kirishima-senpai has ever blinked.","verdict":"lands","why":"Quick character-flavored aside, though Kirishima is context-reliant (P5)."},
+{"quote":"The vending machine that eats coins, which she fed anyway.","verdict":"flat","why":"Another vending machine line like the cut A34; point unclear."}]},
+"B":{"cuts":[
+{"quote":"Mizuno Natsuki: \"Good. We never got to the third point.\"","why":"Kendo jargon he won't parse (P6b); 'third point' needs plain English."},
+{"quote":"Fujisawa Kōhei: \"That's your shoulder.\"","why":"Reads like a non sequitur."},
+{"quote":"I've got my hands in my pockets. I don't remember putting them there. / Somewhere on the way, I notice my hands are out of my pockets. I couldn't tell you when I took them out.","why":"Motif the reader may not see the point of (P2), and the bookend is neat but explanatory."},
+{"quote":"Mizuno Natsuki: \"Gloves.\" / \"…Bring gloves.\"","why":"Flat; why gloves, since the job was trash bags?"},
+{"quote":"I'm home before I realize Mizuno never said what the project was.","why":"A hint with no real mystery (P2); also unclear since she said she'd come Saturday."}],
+"jokes":[
+{"quote":"Mizuno Natsuki: \"Trash bags? That's your one thing?\"","verdict":"lands","why":"Short reaction."},
+{"quote":"She stops laughing and waits again.","verdict":"flat","why":"She wasn't laughing in the text, so it is a continuity slip."},
+{"quote":"Fix your left shoulder first. / Only if you tell me one thing you do for fun. / That's your shoulder.","verdict":"too dry","why":"Reads as a non sequitur rather than banter."},
+{"quote":"You took so long, I lost the light.","verdict":"lands","why":"A visual gag, the gray smudge and streetlight, with a teasing blame."},
+{"quote":"I'll work on my shoulder. You work on thinking faster.","verdict":"lands","why":"A clean quick parting tease; the reader knows what both mean."},
+{"quote":"And it's quiet up there.","verdict":"lands","why":"A character reveal in a single line; the scene's best moment."}]}}}
+]}

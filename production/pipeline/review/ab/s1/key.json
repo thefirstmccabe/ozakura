@@ -1,0 +1,34 @@
+{
+ "_about": "Blind labels for the Nov 30 A/B (session 1). Don't show the author before he has picked.",
+ "rounds": {
+  "r1": [
+   {
+    "draft": "rs-oneliners",
+    "v": "ce824a",
+    "label": "A"
+   },
+   {
+    "draft": "rs-extended",
+    "v": "008826",
+    "label": "B"
+   },
+   {
+    "draft": "rs-situation",
+    "v": "fa7565",
+    "label": "C"
+   }
+  ],
+  "r2": [
+   {
+    "draft": "br-fable",
+    "v": "e5e4c2",
+    "label": "A"
+   },
+   {
+    "draft": "br-opus",
+    "v": "f7fd8a",
+    "label": "B"
+   }
+  ]
+ }
+}
