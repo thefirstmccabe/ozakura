@@ -1,0 +1,33 @@
+{"findings": [
+{"ids": ["c1_0234"], "quote": "She did not let herself think about why it had needed deciding at all.", "kind": "explains", "problem": "The shut-a-window simile already shows the deciding was a struggle; this line then names the subtext out loud.", "fix": "cut", "confidence": "high", "rests_on": "A50, A56, A37, P1"},
+{"ids": ["c1_0131", "c1_0132"], "quote": "She went looking for mine before her own. / I don't know why that's the thing that sticks with me all through the opening ceremony.", "kind": "explains", "problem": "The reveal that Nanoha's excuse was false is already in 'Fukuda's not in Two-B'; the next two lines spell it out and then tell us it matters.", "fix": "cut", "confidence": "high", "rests_on": "A56, A48, P1"},
+{"ids": ["c1_0201", "c1_0202"], "quote": "I feel like furniture. / I eat my rice. It's good rice. I made it myself.", "kind": "joke", "problem": "Narration states the feeling the scene just showed, then a deadpan rice quip nobody reacts to, which has no delivery in English.", "fix": "cut", "confidence": "medium", "rests_on": "P3, P4, A56"},
+{"ids": ["c1_0098"], "quote": "She walks a little faster after that, and for a while I actually have to work to keep up.", "kind": "unclear", "problem": "Reader can't tell why she speeds up after 'I do supervise beautifully'; reads as coy and cryptic.", "fix": "say it plainly", "confidence": "medium", "rests_on": "A37, P2"},
+{"ids": ["c1_0261", "c1_0262", "c1_0182"], "quote": "Do you always sit this straight? / Big talk for someone who sits like he's being graded.", "kind": "overplayed", "problem": "The sitting-straight tease is made twice a few lines apart, and 'I—' then 'What are you, shodan?' reads as a non sequitur.", "fix": "cut", "confidence": "medium", "rests_on": "A51, P2"},
+{"ids": ["c1_0278"], "quote": "Six new schools. Every dojo bows the same way.", "kind": "overplayed", "problem": "'Six' is already her intro line, and the number becomes a refrain across chapters.", "fix": "say it plainly", "confidence": "medium", "rests_on": "A51"},
+{"ids": ["c1_0085"], "quote": "Monday, Wednesday, Friday, Saturday morning. Shifts Tuesday, Thursday, Sunday.", "kind": "overplayed", "problem": "Repeats the whiteboard schedule from c1_0008 almost word for word; the beat only needs 'So you'd hear yourself say it.'", "fix": "one line and one reply", "confidence": "medium", "rests_on": "P2, A51"},
+{"ids": ["c1_0092"], "quote": "A few steps of nothing. The river is loud this time of year, fat with spring rain off the Tanzawa Mountains.", "kind": "no-job", "problem": "Observed scenery that sets up nothing; fine but the point isn't visible.", "fix": "cut", "confidence": "medium", "rests_on": "P2"},
+{"ids": ["c1_0215"], "quote": "She'd had practice.", "kind": "explains", "problem": "Narration names the subtext of Nanoha saying 'real childhood friends' lightly, which the line before already shows.", "fix": "cut", "confidence": "medium", "rests_on": "A50, A49"}
+],
+"jokes": [
+{"ids": ["c1_0019", "c1_0020", "c1_0021"], "lines": 3, "reaction": true, "verdict": "lands", "why": "Hovering tease with a quick comeback; Akane reacts."},
+{"ids": ["c1_0040", "c1_0041", "c1_0042", "c1_0043", "c1_0044", "c1_0045"], "lines": 6, "reaction": true, "verdict": "lands", "why": "Short-person tease; Nanoha retorts and Akane piles on with 'Traitor', so it escalates."},
+{"ids": ["c1_0059", "c1_0060", "c1_0061", "c1_0062", "c1_0063", "c1_0064", "c1_0065", "c1_0265", "c1_0266", "c1_0067"], "lines": 10, "reaction": true, "verdict": "lands", "why": "Paperwork bit escalates and ends with 'I laugh'; long but every line adds."},
+{"ids": ["c1_0094", "c1_0095"], "lines": 2, "reaction": true, "verdict": "lands", "why": "Setup question, one punchline, and Kōhei plays along; plants Genji's back for Ch3."},
+{"ids": ["c1_0108", "c1_0109", "c1_0110", "c1_0111", "c1_0112", "c1_0114", "c1_0115", "c1_0116", "c1_0117", "c1_0118"], "lines": 10, "reaction": true, "verdict": "lands", "why": "Taiyaki argument is Ryōsuke's whole introduction; Kōhei and Rika react and it escalates to 'I'll need a diagram'. Longest bit in the chapter, so the one most at risk."},
+{"ids": ["c1_0125", "c1_0126"], "lines": 2, "reaction": true, "verdict": "lands", "why": "Quick comeback from Rika."},
+{"ids": ["c1_0134"], "lines": 1, "reaction": false, "verdict": "lands", "why": "Single-line narration gag, plainly a joke."},
+{"ids": ["c1_0143", "c1_0144"], "lines": 2, "reaction": true, "verdict": "lands", "why": "Class laughs and claps."},
+{"ids": ["c1_0279"], "lines": 1, "reaction": false, "verdict": "lands", "why": "One clear line about yelling in a room full of people."},
+{"ids": ["c1_0193", "c1_0194", "c1_0197", "c1_0198"], "lines": 6, "reaction": true, "verdict": "lands", "why": "Vending machine and 'I'm working up to it'; Natsuki reacts and both laugh."},
+{"ids": ["c1_0201", "c1_0202"], "lines": 2, "reaction": false, "verdict": "too dry", "why": "'I feel like furniture' and the rice line are deadpan narration with nobody reacting."},
+{"ids": ["c1_0237", "c1_0238"], "lines": 2, "reaction": true, "verdict": "lands", "why": "Wrong-day trash with a quick comeback."},
+{"ids": ["c1_0249", "c1_0250", "c1_0251", "c1_0252", "c1_0253"], "lines": 5, "reaction": true, "verdict": "lands", "why": "Nanoha's impression and her catalogue of his faces; Kōhei reacts and 'Secret' pays off."}
+],
+"keep": [
+{"ids": ["c1_0147"], "why": "Her grin stutters: a physical reaction with no narrated certainty, planting the real mystery."},
+{"ids": ["c1_0187"], "why": "'The way she holds things when she's about to do something brave' shows Nanoha with no explaining."},
+{"ids": ["c1_0218"], "why": "Nanoha not saying the drawer stuck pays off c1_0038 and shows her feeling without naming it."},
+{"ids": ["c1_0230"], "why": "Natsuki's smaller smile that cost her something gives her depth and likability."},
+{"ids": ["c1_0259"], "why": "'A while longer than the garbage requires' lands the pull toward Nanoha as a light joke with no explaining."}
+]}

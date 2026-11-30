@@ -1,0 +1,334 @@
+[
+ {
+  "rank": 1,
+  "ids": [
+   "L165",
+   "L166"
+  ],
+  "quote": "She went looking for mine before her own. / I don't know why that's the thing that sticks with me all through the opening ceremony.",
+  "problem": "'There's no Fukuda in Two-B this year' is the reveal; the next two sentences explain it, and the 'always right under Fukuda's' setup is tangled. Cold readers also said it was spelled out.",
+  "fix": "Cut both lines; end the beat on 'there's no Fukuda in Two-B this year.'",
+  "raised_by": [
+   "judge",
+   "diagnosis",
+   "fan1",
+   "fan2",
+   "wide",
+   "confusion"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 2,
+  "ids": [
+   "L284"
+  ],
+  "quote": "She did not let herself think about why it had needed deciding at all.",
+  "problem": "Narration names the subtext the window simile on L283 already carries (same fault as 'didn't quite believe herself'). Confusion reader also stalled on it.",
+  "fix": "Cut; end the interlude on the window line.",
+  "raised_by": [
+   "judge",
+   "diagnosis",
+   "fan2",
+   "wide",
+   "confusion"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 3,
+  "ids": [
+   "L296"
+  ],
+  "quote": "She says it a little too clearly, the way you say something you'd like written down.",
+  "problem": "Decodes Nanoha's tell right after the interlude showed it, and adds a 'the way you' and a 'says it' to the tic count.",
+  "fix": "Cut.",
+  "raised_by": [
+   "judge",
+   "diagnosis",
+   "fan1",
+   "lint"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 4,
+  "ids": [
+   "L223"
+  ],
+  "quote": "Something about the way she says it makes me laugh.",
+  "problem": "Narration labels a laugh the line didn't need explained. He has already changed this exact pattern to a bare 'I laugh.'",
+  "fix": "Replace with 'I laugh.'",
+  "raised_by": [
+   "judge",
+   "diagnosis",
+   "lint"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 5,
+  "ids": [
+   "L87",
+   "L88",
+   "L89",
+   "L90",
+   "L91",
+   "L92",
+   "L93",
+   "L94"
+  ],
+  "quote": "There are six second-year classes... A file has been opened. There have been meetings.",
+  "problem": "Eight lines for one joke. The 1-C exchange-program reply is a tangent that contradicts 'same class four years running' and lost the confusion reader; 'That's what they want you to think' is stock.",
+  "fix": "Keep the odds line, the meetings and 'The pool is green.' as the end. Cut L92-94 (1-C, scheduling error, 'what they want you to think').",
+  "raised_by": [
+   "judge",
+   "confusion",
+   "fan1",
+   "fan2",
+   "wide",
+   "diagnosis"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 6,
+  "ids": [
+   "L234",
+   "L235",
+   "L238"
+  ],
+  "quote": "Which vending machine eats coins... The vending machine part is the most important.",
+  "problem": "Dry vending-machine gag with no one reacting; the same shape as the Ch2 vending-machine line he cut as not working.",
+  "fix": "Cut the vending-machine mentions from both lines; keep the library, music rooms and lockers.",
+  "raised_by": [
+   "judge"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 7,
+  "ids": [
+   "L16",
+   "L17"
+  ],
+  "quote": "That someone was waiting for me. / That I kept them waiting far too long.",
+  "problem": "Names the feeling the dream already showed ('she says it like she's been waiting a very long time') right after saying he can't name it.",
+  "fix": "Cut both; end on 'a feeling I can't put a name to.'",
+  "raised_by": [
+   "judge",
+   "diagnosis",
+   "fan1"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 8,
+  "ids": [
+   "L117"
+  ],
+  "quote": "She doesn't say it like a criticism. She says it like a weather report. That's somehow worse.",
+  "problem": "Narration grades the line Nanoha just delivered ('So you'd hear yourself say it'), with a quippy button and another 'says it like'.",
+  "fix": "Cut L117; let 'Mm.' land after his answer.",
+  "raised_by": [
+   "judge",
+   "diagnosis",
+   "confusion"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 9,
+  "ids": [
+   "L267",
+   "L268"
+  ],
+  "quote": "Someone who knows which drawer sticks in your kitchen. / Nanoha didn't say that Kōhei's kitchen drawer stuck. She didn't say she'd known it since she was six.",
+  "problem": "Natsuki can't know about the drawer, so the echo reads as the author's hand or a stray recognition signal; the next line then spells out the irony.",
+  "fix": "Make Natsuki's image general ('someone who knows where everything is in your house') and cut L268.",
+  "raised_by": [
+   "judge",
+   "diagnosis",
+   "continuity"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 10,
+  "ids": [
+   "L141",
+   "L144",
+   "L145",
+   "L146",
+   "L148",
+   "L149",
+   "L150",
+   "L151"
+  ],
+  "quote": "—which is why, structurally, a hot dog is a sandwich.",
+  "problem": "The sandwich/pancake/diagram argument runs eight lines, sounds like an American internet bit, and most readers skimmed it. A joke gets one line and one reply.",
+  "fix": "Cut to Ryōsuke's claim and Rika's one reply; drop the timestamp, pancake and diagram lines. Keep the seat line.",
+  "raised_by": [
+   "fan1",
+   "fan2",
+   "wide",
+   "judge",
+   "diagnosis"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 11,
+  "ids": [
+   "L121"
+  ],
+  "quote": "Grandpa says the Ōzakura's the best it's been in years. I'm helping him sweep up there Saturday.",
+  "problem": "Every reader guessed at what the Ōzakura is and where 'up there' is. It is the title; this is an ordinary fact that should be said plainly.",
+  "fix": "Say what and where in one clause (the big cherry tree at the shrine, if canon agrees).",
+  "raised_by": [
+   "confusion",
+   "fan1",
+   "fan2",
+   "wide"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 12,
+  "ids": [
+   "L269",
+   "L270",
+   "L271",
+   "L272"
+  ],
+  "quote": "Does he ever seem like… someone you've met before?",
+  "problem": "Natsuki says the recognition aloud on day one, right after the grin stutter had shown it. Three readers called it heavy and continuity says it spends Ch2.8's beat and tells Nanoha early. 'Every day. For sixteen years.' is the part to keep.",
+  "fix": "Plot-level: ask him. If kept, have Natsuki circle it without naming recognition, and keep Nanoha's 'Every day. For sixteen years.'",
+  "raised_by": [
+   "continuity",
+   "diagnosis",
+   "fan1",
+   "fan2",
+   "wide"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 13,
+  "ids": [
+   "L199"
+  ],
+  "quote": "Takes one to know one.",
+  "problem": "Generic button after the callus line already made the point; one reader didn't get it.",
+  "fix": "Cut.",
+  "raised_by": [
+   "diagnosis",
+   "fan1",
+   "wide",
+   "confusion"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 14,
+  "ids": [
+   "L277"
+  ],
+  "quote": "They both laughed, and the moment closed up, and it was fine. / It was fine.",
+  "problem": "'The moment closed up' explains and the repeat underlines it.",
+  "fix": "Reduce to 'They both laughed.' then 'It was fine.' once.",
+  "raised_by": [
+   "judge",
+   "diagnosis",
+   "wide"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 15,
+  "ids": [
+   "L280"
+  ],
+  "quote": "Smaller. It looked like it cost her something.",
+  "problem": "Interprets the smile; 'Smaller.' already does the work and the phrase is stock.",
+  "fix": "End the sentence at 'Smaller.'",
+  "raised_by": [
+   "judge",
+   "fan1"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 16,
+  "ids": [
+   "L236"
+  ],
+  "quote": "She looks almost startled, like she isn't used to being the one who gets asked.",
+  "problem": "Explains Natsuki's inner state that her 'Really? You'd do that?' already shows.",
+  "fix": "Cut.",
+  "raised_by": [
+   "judge",
+   "diagnosis"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 17,
+  "ids": [
+   "L99"
+  ],
+  "quote": "it's like walking through snow that forgot to be cold",
+  "problem": "Quippy simile that tries too hard; the petals sentence works without it.",
+  "fix": "End at 'Petals come down so thick.'",
+  "raised_by": [
+   "judge",
+   "fan1"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 18,
+  "ids": [
+   "L45"
+  ],
+  "quote": "I've got an egg with your name on it. That's basically a license.",
+  "problem": "Kōhei tops Akane's joke instead of playing straight; two readers marked it flat.",
+  "fix": "Cut; Akane's 'I could make my own lunch' follows the doctor-face line.",
+  "raised_by": [
+   "diagnosis",
+   "fan1",
+   "wide"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 19,
+  "ids": [
+   "L201",
+   "L202"
+  ],
+  "quote": "I keep my eyes on the board for the entire first period. / I don't hear a single word of it.",
+  "problem": "Stock scene-ending button; the pen grip already showed it.",
+  "fix": "Cut both.",
+  "raised_by": [
+   "diagnosis",
+   "fan1",
+   "wide"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 20,
+  "ids": [
+   "L175"
+  ],
+  "quote": "like she's walking onto a court she's already won on",
+  "problem": "'Court' reads as tennis for a kendo girl and the line tries too hard.",
+  "fix": "Use a dojo or floor image, or cut the simile.",
+  "raised_by": [
+   "fan1",
+   "wide"
+  ],
+  "confidence": "medium"
+ }
+]

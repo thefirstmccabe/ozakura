@@ -1,0 +1,296 @@
+[
+ {
+  "rank": 1,
+  "ids": [
+   "c1_0130",
+   "c1_0131",
+   "c1_0132"
+  ],
+  "quote": "Yours was easier. It's always right under Fukuda-kun's. Fukuda-kun is easy to find. / ... She went looking for mine before her own. / I don't know why that's the thing that sticks with me all through the opening ceremony.",
+  "problem": "The Fukuda-is-in-Two-E reveal already shows she looked for his name first; the narration then spells it out and adds the oblivious-hero shrug. 'Fukuda-kun is easy to find' is a flat quip nobody reacts to. Readers said it deflated the beat and tried too hard.",
+  "fix": "Cut the last sentence of c1_0131 and all of c1_0132; trim c1_0130 to 'Yours was easier. It's always right under Fukuda-kun's.'",
+  "raised_by": [
+   "judge",
+   "diagnosis",
+   "fan1",
+   "fan2",
+   "wide"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 2,
+  "ids": [
+   "c1_0234"
+  ],
+  "quote": "She did not let herself think about why it had needed deciding at all.",
+  "problem": "States the subtext right after the window-against-the-wind simile has done the job. Same family as the lines he cut for naming the subtext.",
+  "fix": "Cut it; end the interlude on the window line.",
+  "raised_by": [
+   "judge",
+   "diagnosis",
+   "fan1",
+   "fan2",
+   "wide"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 3,
+  "ids": [
+   "c1_0218"
+  ],
+  "quote": "Nanoha didn't say that Kōhei's kitchen drawer stuck. She didn't say she'd known it since she was six.",
+  "problem": "Explains the drawer callback the reader already caught, and Natsuki naming that exact drawer is already a little too neat. On the nose and clue-heavy.",
+  "fix": "Cut it.",
+  "raised_by": [
+   "judge",
+   "wide",
+   "fan1"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 4,
+  "ids": [
+   "c1_0062",
+   "c1_0063",
+   "c1_0064",
+   "c1_0065",
+   "c1_0066"
+  ],
+  "quote": "The pool turns green. / The pool is green. / Because last year they put you in 1-C for five days during the exchange program... / That's what it says in the minutes.",
+  "problem": "The opening riff (file, meetings) is the best bit, but the pool payoff spends five lines on a backstory that contradicts 'same class four years running'. Two readers had to reread or couldn't tell if the pool was really green. Too many lines for the size of the joke.",
+  "fix": "Keep 'The pool turns green.' / 'The pool is green.' then one Nanoha reply ('It's in the minutes.'); cut the 1-C / exchange-program / scheduling-error lines.",
+  "raised_by": [
+   "judge",
+   "fan2",
+   "wide",
+   "confusion"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 5,
+  "ids": [
+   "p_0013",
+   "p_0014"
+  ],
+  "quote": "That someone was waiting for me. / That I kept them waiting far too long.",
+  "problem": "'You're late' and 'a very long time' already carry waiting; the waking narration says it again and names the feeling it just said he can't name. Four checks and four readers called it heavy-handed. (The judge would instead cut p_0009 and keep these; I side with the readers.)",
+  "fix": "Cut p_0013 and p_0014; end on 'a feeling I can't put a name to.' Consider also dropping the third 'She says it like...' (p_0009) if it still reads as a refrain.",
+  "raised_by": [
+   "judge",
+   "fan1",
+   "fan2",
+   "wide"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 6,
+  "ids": [
+   "c1_0227",
+   "c1_0228"
+  ],
+  "quote": "Natsuki laughed first. The moment closed up, and it was fine. / It was fine.",
+  "problem": "The laugh is already on screen; 'the moment closed up' names the mechanism and the repeated 'fine' tells the reader what to feel.",
+  "fix": "Cut 'The moment closed up, and it was fine.' and the repeat; leave 'Natsuki laughed first.' plus a single 'It was fine.' at most.",
+  "raised_by": [
+   "judge",
+   "diagnosis",
+   "wide"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 7,
+  "ids": [
+   "c1_0085",
+   "c1_0090"
+  ],
+  "quote": "Monday, Wednesday, Friday, Saturday morning. Shifts Tuesday, Thursday, Sunday. / It's fine. Saturday afternoons are free.",
+  "problem": "He recites the whole schedule the reader read off the whiteboard minutes earlier; one reader skimmed it and another had to reread 'It's fine' as it answers nothing. Nanoha's 'So you'd hear yourself say it' is the good part.",
+  "fix": "Shorten his answer to a line like 'Club and shifts. Same as always.' and keep 'I know.' / 'So you'd hear yourself say it.'; make 'It's fine' answer something.",
+  "raised_by": [
+   "judge",
+   "fan1",
+   "confusion"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 8,
+  "ids": [
+   "c1_0054"
+  ],
+  "quote": "Nanoha walks on the river side.",
+  "problem": "A line with no visible point (two readers asked why they were told), and the collar CG puts Kōhei on the river side.",
+  "fix": "Cut it.",
+  "raised_by": [
+   "fan1",
+   "wide",
+   "onmodel",
+   "triage"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 9,
+  "ids": [
+   "c1_0102",
+   "c1_0129"
+  ],
+  "quote": "Two-B! You're in Two-B! I'm in Two-B! ... / You found mine before yours?",
+  "problem": "Rika tells Nanoha her class in front of Kōhei, so Nanoha never had to look for hers and the 'before yours' logic and the Fukuda inference don't hold.",
+  "fix": "Take Nanoha's class out of Rika's tackle ('I'm in Two-B! It's destiny! ... matching keychains!'), so c1_0129 and c1_0131 work.",
+  "raised_by": [
+   "diagnosis",
+   "continuity",
+   "fan2"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 10,
+  "ids": [
+   "c1_0108",
+   "c1_0109"
+  ],
+  "quote": "Ryōsuke: \"—which is why the correct way to eat a taiyaki is head first.\" / Tokiwa has arrived...",
+  "problem": "The name tag says Ryōsuke and the narration and Kōhei say Tokiwa; four checks had to stop and work out they were one person.",
+  "fix": "Tag him 'Tokiwa' (as narration and Kōhei do), or add one line that gives both names.",
+  "raised_by": [
+   "build",
+   "fan1",
+   "wide",
+   "confusion"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 11,
+  "ids": [
+   "c1_0008"
+  ],
+  "quote": "Hoshino Kitchen: Tuesday, Thursday and Sunday.",
+  "problem": "Nobody says what Hoshino Kitchen is; readers guessed a job, one thought it was Nanoha's family's.",
+  "fix": "Say it plainly once: 'Shifts at Hoshino Kitchen: Tuesday, Thursday and Sunday.'",
+  "raised_by": [
+   "confusion",
+   "fan1",
+   "wide",
+   "fan2"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 12,
+  "ids": [
+   "c1_0215"
+  ],
+  "quote": "Nanoha said it as lightly as she knew how. She'd had practice.",
+  "problem": "The first sentence glosses the delivery and 'She'd had practice' names the subtext. Same kind of line as the ones he cut for naming the subtext. (Readers liked 'She'd had practice', so this is the closest call.)",
+  "fix": "Cut 'Nanoha said it as lightly as she knew how.' and consider cutting the rest too.",
+  "raised_by": [
+   "judge",
+   "diagnosis",
+   "confusion"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 13,
+  "ids": [
+   "c1_0190",
+   "c1_0193",
+   "c1_0194"
+  ],
+  "quote": "Which vending machine eats coins. / The vending machine part is the most important. / Which one eats coins?",
+  "problem": "A vending-machine bit repeated three times with no reaction, close to the vending-machine joke he said doesn't work; the middle line also answers Natsuki's unguarded '…Really?' with a quip.",
+  "fix": "Cut c1_0193 and the 'Which one eats coins?' tail of c1_0194; keep the offer in c1_0190.",
+  "raised_by": [
+   "judge",
+   "diagnosis"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 14,
+  "ids": [
+   "c1_0098"
+  ],
+  "quote": "She walks a little faster after that, and for a while I actually have to work to keep up.",
+  "problem": "The reader can't tell why she speeds up (embarrassed, annoyed, pleased?); the line has no visible job.",
+  "fix": "Cut it.",
+  "raised_by": [
+   "judge",
+   "confusion"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 15,
+  "ids": [
+   "c1_0076"
+  ],
+  "quote": "Her hands stay a second longer than the collar strictly needs.",
+  "problem": "The CG already shows the beat; the narration points at it and at her hands, which also rhyme with the dream hands.",
+  "fix": "Cut it.",
+  "raised_by": [
+   "judge",
+   "fan1",
+   "fan2",
+   "wide",
+   "triage"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 16,
+  "ids": [
+   "c1_0150"
+  ],
+  "quote": "I realize I've been holding my pen hard enough to hurt.",
+  "problem": "Three readers couldn't tell why Kōhei is tense (recognition? nerves?) and one said it bothered them most; it's cryptic and sits on top of the grin stutter and 'met him somewhere before'.",
+  "fix": "Cut it, or give him a plain, non-clue reason.",
+  "raised_by": [
+   "confusion",
+   "fan1",
+   "wide"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 17,
+  "ids": [
+   "c1_0264"
+  ],
+  "quote": "In bed I run my thumb over the callus on my left palm.",
+  "problem": "Last image before the dream, and it belongs only to Natsuki (she found the callus), so it points the dream at her and makes 'Tonight, it comes back' read as her trigger. Readers noticed and the outline wants the dream ambiguous.",
+  "fix": "Move it earlier or cut it; end the night scene on her light across the gap.",
+  "raised_by": [
+   "diagnosis",
+   "continuity",
+   "wide"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 18,
+  "ids": [
+   "c1_0105",
+   "c1_0106",
+   "c1_0107"
+  ],
+  "quote": "Rika: \"And you walked in with Fujisawa-kun. Hm. Hmmm.\" / \"What's 'hmmm'?\" / \"Nothing! Nothing! I'm just humming! Hmm-hmm-hmmm!\"",
+  "problem": "Stock teasing-friend beat; two readers called it flat and skimmed it, and it runs a line and two replies.",
+  "fix": "Cut the humming reply (c1_0107) or the whole bit.",
+  "raised_by": [
+   "fan1",
+   "wide",
+   "judge"
+  ],
+  "confidence": "medium"
+ }
+]

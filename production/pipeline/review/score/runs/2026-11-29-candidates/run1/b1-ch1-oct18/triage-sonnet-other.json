@@ -1,0 +1,175 @@
+[
+ {
+  "where": "c1_entrance, c1_0099-0127",
+  "problem": "Entrance hall background is empty while the text calls it chaos with two hundred students.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "c1_0230",
+  "problem": "Narration says a smaller, different smile but the sprite shows her standard smile; wistful arrives a line late.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "c1_0159",
+  "problem": "Natsuki sprite stays front and centre after the text says she is past him; move @hide natsuki before c1_0159.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "c1_0114",
+  "problem": "Rika on the surprised face for her confident 'Tail first!' line; use grin, keep surprised for c1_0116.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "c1_0024",
+  "problem": "Akane's puffed-cheek pout on her quiet sincere line '...You always are.'; use a soft expression.",
+  "raised_by": [
+   "build",
+   "diagnosis"
+  ]
+ },
+ {
+  "where": "c1_0007-0009 kitchen background",
+  "problem": "Kitchen plate has a wall calendar, not a whiteboard on the fridge, and a man's gray jacket on a chair beside 'Dad's' handwriting; the fridge and calendar fall outside the iPad crop.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "c1_0135-0137, c1_0151",
+  "problem": "Ōno-sensei's hair is clipped by the top of the screen and he reads younger than his 40s; c1_0151 has no face window while his sprite is hidden.",
+  "raised_by": [
+   "build",
+   "continuity"
+  ]
+ },
+ {
+  "where": "c1_0146-0148 falter",
+  "problem": "Fast tapping skips the 0.8 s silence and cuts the falter short; wrap in @hold.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "c1_dream p_0012-0014",
+  "problem": "The wake-up lines play over a solid white screen (and the dream CG is never cleared; add @cg - slow after the flash).",
+  "raised_by": [
+   "build",
+   "onmodel"
+  ]
+ },
+ {
+  "where": "c1_dream p_0007, p_0010",
+  "problem": "The two dream voice lines are about 6 dB under the rest; needs a listen on the iPad.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "c1_dream speaker id",
+  "problem": "Speaker id past_natsuki names the dream woman; rename it (e.g. dream_woman) and check that name tag, backlog and voice filenames all show '???'.",
+  "raised_by": [
+   "continuity"
+  ]
+ },
+ {
+  "where": "cg_dream",
+  "problem": "Check for visible hair or cord (canon hides her hair until the bloom); no winter cues (snow/frost) although the past era is winter per the style guide; two readers saw the cut on the back of the wrist rather than the inside.",
+  "raised_by": [
+   "continuity",
+   "onmodel",
+   "fan2"
+  ]
+ },
+ {
+  "where": "cg_cold_mist and loop",
+  "problem": "Wall and pole are on the left, but on the right in cg_cold_mirror; flip horizontally.",
+  "raised_by": [
+   "onmodel"
+  ]
+ },
+ {
+  "where": "cg_cold_hand",
+  "problem": "Reads as his left hand carrying the sword, not a right hand about to draw.",
+  "raised_by": [
+   "onmodel"
+  ]
+ },
+ {
+  "where": "cg_collar",
+  "problem": "The CG shows the wedge-shaped hair clip rather than the sprite's small clip; hands at the tie knot not the collar; two readers felt Nanoha doesn't look short enough (measured as fine at tiptoe).",
+  "raised_by": [
+   "onmodel",
+   "fan1",
+   "wide"
+  ]
+ },
+ {
+  "where": "cg_natsuki_intro and falter",
+  "problem": "The wall clock's 8 is drawn as a 'B' and the clock is cut by the top edge; fix in both files.",
+  "raised_by": [
+   "onmodel"
+  ]
+ },
+ {
+  "where": "c1_0149-0152",
+  "problem": "@cg - sits after c1_0152, so the waving CG stays over 'She bows' and 'She walks down the aisle'; move it to after c1_0148.",
+  "raised_by": [
+   "onmodel"
+  ]
+ },
+ {
+  "where": "cg_natsuki_intro_falter",
+  "problem": "Gaze direction disputed: on-model check says toward the window side where Kōhei sits; three readers said she looks away from him. Worth one look.",
+  "raised_by": [
+   "onmodel",
+   "fan1",
+   "wide",
+   "build"
+  ]
+ },
+ {
+  "where": "ch01.ozs lines 83, 91, 128, 230, 249",
+  "problem": "Lint: Nanoha's deadpan and Natsuki's smirk expressions stay on screen two lines past the punchline; change them back.",
+  "raised_by": [
+   "lint"
+  ]
+ },
+ {
+  "where": "c1_0026",
+  "problem": "'There's never a knock' contradicts the later first-knock-free origin; 'never a knock anymore' fixes it.",
+  "raised_by": [
+   "continuity"
+  ]
+ },
+ {
+  "where": "c1_0093-0097",
+  "problem": "Shrine sweep exchange ties the Ōzakura to Nanoha's family in Ch1 and spends Ch3's 'convenient back' gag, against outline decision 5; needs an author/Story call (readers liked the lines).",
+  "raised_by": [
+   "continuity"
+  ]
+ },
+ {
+  "where": "c1_0092",
+  "problem": "'the Tanzawa' names a real range while canon keeps the map open; log as [P] or write 'the mountains'.",
+  "raised_by": [
+   "continuity",
+   "fan1",
+   "wide"
+  ]
+ },
+ {
+  "where": "c1_0104",
+  "problem": "'The frog is new' promises a daily-changing clip the sprites can't show.",
+  "raised_by": [
+   "continuity"
+  ]
+ }
+]

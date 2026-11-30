@@ -19,6 +19,13 @@ Handoff: `production/pilot-v2/handoff-planning-nov22.md` §3.
 - `matcher.md`: the fixed prompt for the agent that matches findings to items (one per build).
 - `score.py RUN_DIR`: the table (`RUN_DIR/results.md`).
 - `runs/`: each scoring run's reports, matches and results.
+- **Candidates (Nov 29, step 3):** `make_candidates.py SCRATCH RUN STAGE [TRIAGE_MODELS]` fills the prompts in
+  `../candidates/` (readers with lossy memory, the confusion reader, the taste judge and triage) stage by stage, since
+  each reader sitting carries the notes the last one wrote. Run `setup.sh` first (`TEXT_ONLY=1` skips voices and art).
+  `score_candidates.py OUT RUN1 RUN2 [--overrides FILE]` scores every combination against the baseline's two runs;
+  `normalize_ids.py` maps a report's line references back to IDs by quote; `likes_check.py` counts flags on lines he
+  praised. The matcher sees the ground truth as it was on Nov 22 (`git show e1de71f:…`), so new tags don't move the
+  match. Results: `runs/2026-11-29-candidates/summary.md`.
 
 ## Running a score
 1. `./setup.sh $SCRATCH` then `python3 make_prompts.py $SCRATCH` (change the prompt under test in
@@ -40,7 +47,9 @@ findings and the share that matched an item. The lenient count is shown but not 
   expressions; the on-model prompt's "which wrist" from the Oct 17 round). Their catches are marked in the results;
   don't count them as evidence that the harness works.
 - **The Japanese pass isn't scored:** the author can't read Japanese, so none of his items can test it.
-- **Same model throughout so far** (Opus 5.5 for writer, reviewers, readers and matcher). Say which model ran each
-  check when that changes.
+- **Models:** Opus 5.5 for the writer, the Nov 22 checks and every matcher. From Nov 29 some candidates run on Sonnet
+  5.5 (fan2, the confusion reader, one judge and triage); `make_candidates.py` names the model for each prompt.
+- **Hold the chapter out:** the taste judge's profile is rendered with the chapter under test held out
+  (`../taste/make_profile.py --hold-out N`), so it isn't scored on punch items it was shown.
 - New punch lists add ground truth: append items with the build they reacted to, and add the build to
   `builds.json`.

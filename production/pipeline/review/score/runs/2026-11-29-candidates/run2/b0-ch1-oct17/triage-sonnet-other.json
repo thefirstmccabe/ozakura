@@ -1,0 +1,162 @@
+[
+ {
+  "where": "c1_0138 / cg_natsuki_intro",
+  "problem": "Text/image: narration says 'She counts on her fingers' (c1_0140ish) while the CG shows a raised open-palm wave; hair is longer and layered, not 'cut neat at her shoulders'; Rika's 'super tall' is not shown.",
+  "raised_by": [
+   "onmodel",
+   "fan1",
+   "fan2",
+   "wide"
+  ]
+ },
+ {
+  "where": "cg_dream",
+  "problem": "Four extra fingertips on the back of the rōnin's hand (blocking); no winter cues though past era is winter; hand reads middle-aged; the loop has almost no motion and one petal blinking in place.",
+  "raised_by": [
+   "onmodel"
+  ]
+ },
+ {
+  "where": "cg_natsuki_intro",
+  "problem": "Clock hand disagrees with the 10:10 plate; three cloned black-haired girls in the foreground; skirt about 2.75 in shorter than the locked look.",
+  "raised_by": [
+   "onmodel"
+  ]
+ },
+ {
+  "where": "sprites: akane_school_sleepy, Rika frog clip, Akane skirt",
+  "problem": "Akane's 'sleepy' sprite has wide-open eyes and reads surprised (c1_0011); Rika's frog clip has no crown though c1_0104 says it does; Akane's skirt is mid-thigh against 'below the knee' spec.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "engine showSpr/hideSpr",
+  "problem": "Hidden sprites return as ghosts and stale expressions stick when taps outrun image loads on slow connections (e.g. c1_0238 shows four extra characters).",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "@flash white (prologue p_0011-p_0014)",
+  "problem": "Flash does not flash: the dream CG fades to plain white and holds for three lines; @bg black slow runs 0.6 s.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "all @bg crossfades",
+  "problem": "Every background crossfade dips about 25% toward black halfway, most visible room->kitchen (c1_0006) and the lit-window beat (c1_0257).",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "c1_0137-c1_0145 CG cut",
+  "problem": "@cg - cut runs before the Natsuki sprite shows, so the empty classroom flashes and she fades back in. Swap the two lines.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "dim class on non-speaking sprites",
+  "problem": "Dimming of non-speakers works only in the interlude; invalid filter on day backgrounds.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "p_0007, p_0010",
+  "problem": "The two dream voice lines are about 6 dB quieter than the rest.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "c1_intro -> c1_lunch; Chapters menu",
+  "problem": "The intro->lunch scene change shows no visible change (same classroom, brightness dip only); starting Ch1 from the Chapters menu skips the title card; second quick tap shows CG text over an empty background.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "music loops",
+  "problem": "natsuki.mp3 likely clicks at its loop point; bgmIter() never called; night/daily/memory loops are 34-52 s.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "c1_0028-c1_0044, c1_0127",
+  "problem": "Akane holds the closed-eye laugh for ~12 lines (reset after c1_0030); Ryōsuke and Rika leave the stage just before 'While they argue...'.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "c1_0109/c1_0110 and narration",
+  "problem": "Name mismatch: narration says 'Tokiwa' while the on-screen name tag says 'Ryōsuke'; three readers needed a beat to match them. Use one name on first sight.",
+  "raised_by": [
+   "fan1",
+   "fan2",
+   "continuity"
+  ]
+ },
+ {
+  "where": "c1_0302 (ch01:366) 'Night.'",
+  "problem": "Planted nickname missing: style guide planned 'Night, Chibi' answering 'Good night, Kō-chan'; Ch11/Ch25 depend on it.",
+  "raised_by": [
+   "continuity",
+   "diagnosis"
+  ]
+ },
+ {
+  "where": "ch01:282 (Japanese column)",
+  "problem": "Natsuki says きみ to Nanoha; her signature is kimi only for Kōhei. Also Nanoha drops to plain form with a stranger (284, 287) and past-life Natsuki's じっとして should be polite.",
+  "raised_by": [
+   "continuity",
+   "diagnosis"
+  ]
+ },
+ {
+  "where": "c1_0100 area (Nanoha's hair clip)",
+  "problem": "Text puts a petal 'on the clip' but Nanoha's design has a loose side braid and no clip.",
+  "raised_by": [
+   "continuity"
+  ]
+ },
+ {
+  "where": "c1_0022 'Nothing from the room down the hall' / calendar / Tanzawa",
+  "problem": "Mom's room is placed upstairs here but downstairs by the fusuma; a dated wall calendar cannot carry Dad's year-old line (use a whiteboard calendar); 'the Tanzawa' names a real range canon keeps Open (use 'the mountains').",
+  "raised_by": [
+   "continuity",
+   "confusion",
+   "fan1"
+  ]
+ },
+ {
+  "where": "c1_0152, c1_0177",
+  "problem": "Ryōsuke promises to resume the debate at lunch but he is not in the lunch scene; Genji's 'very convenient back' also appears in outline 3.5, so Ch3 would repeat it.",
+  "raised_by": [
+   "continuity"
+  ]
+ },
+ {
+  "where": "c1_0218-c1_0225 (Natsuki 'someone you've met before')",
+  "problem": "Story-level call, not taste: the continuity check says this is the most explicit recognition beat in the chapter and canon keeps how much Natsuki perceives Open; readers called it slightly heavy but a good hook. For the author to decide.",
+  "raised_by": [
+   "continuity",
+   "fan1",
+   "fan2",
+   "wide"
+  ]
+ },
+ {
+  "where": "lint",
+  "problem": "Five sprite-expression flags (deadpan/smirk left on screen two lines later at ch01.ozs 86, 95, 131, 259, 327, one on the tender collar line 'Kō-chan. Your collar.'); spoken 'very' 8 times against a limit of 3; 'says it like' x3.",
+  "raised_by": [
+   "lint",
+   "diagnosis"
+  ]
+ }
+]

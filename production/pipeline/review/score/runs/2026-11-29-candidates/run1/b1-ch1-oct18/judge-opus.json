@@ -1,0 +1,619 @@
+{
+ "findings": [
+  {
+   "ids": [
+    "c1_0006",
+    "c1_0010",
+    "c1_0032",
+    "c1_0046",
+    "c1_0047"
+   ],
+   "quote": "the last of the frozen karaage … The fusuma to Mom's room is closed. … Kinpira. Mom made too much again. … Nanoha-chan brought kinpira! … I knock twice on the fusuma.",
+   "kind": "term",
+   "problem": "One kitchen scene stacks karaage, fusuma (twice) and kinpira (twice) with no gloss. 'Burdock' only half-covers the first kinpira, and the fusuma carries the Mom beat, so a reader has to be able to picture it.",
+   "fix": "gloss it (every use: fusuma = the sliding paper door; karaage = fried chicken; kinpira both times)",
+   "confidence": "high",
+   "rests_on": "P6b, P7",
+   "ids_as_written": [
+    "c1_0006",
+    "c1_0010",
+    "c1_0032",
+    "c1_0045",
+    "c1_0046"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0008"
+   ],
+   "quote": "Kendo: Monday, Wednesday, Friday and Saturday morning. Hoshino Kitchen: Tuesday, Thursday and Sunday.",
+   "kind": "overplayed",
+   "problem": "The whole week gets read off the board here and recited again on the river walk (c1_0083), where it actually does a job ('So you'd hear yourself say it'). Reading it twice blunts that line.",
+   "fix": "other: keep the board but drop the days here ('Kendo. Shifts at Hoshino Kitchen. A red circle around the 18…')",
+   "confidence": "medium",
+   "rests_on": "A51, P2"
+  },
+  {
+   "ids": [
+    "c1_0021"
+   ],
+   "quote": "There's an egg with your name on it. / Yaaay.",
+   "kind": "joke",
+   "problem": "The hovering bit already got its line and its reply ('I'm standing in my own kitchen' / 'Then go hover over the eggs!'). The egg line is one more beat that doesn't escalate, and 'Yaaay' reacts to very little.",
+   "fix": "cut (c1_0021 and 'Yaaay.', so Akane goes straight to '…I could make my own lunch, you know.')",
+   "confidence": "medium",
+   "rests_on": "P4",
+   "ids_as_written": [
+    "c1_0021",
+    "c1_0022"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0051"
+   ],
+   "quote": "That's an answer. Sort of.",
+   "kind": "explains",
+   "problem": "The creak already is the answer. The narration explains it when it could just leave the pause on the floorboard.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "A56, A49",
+   "ids_as_written": [
+    "c1_0050"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0054"
+   ],
+   "quote": "Nanoha walks on the river side.",
+   "kind": "no-job",
+   "problem": "With 'I don't remember when we decided that' cut, this is a bare detail with nothing left to do. What's the point?",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "P2"
+  },
+  {
+   "ids": [
+    "c1_0075"
+   ],
+   "quote": "She's needed the extra inches since middle school.",
+   "kind": "explains",
+   "problem": "'Up on her toes' already shows this. It's a height joke dropped into the collar moment, which was kept joke-free when 'stubborn crease' was cut, and the chapter already uses her height three other times (c1_0039–c1_0042, c1_0120, c1_0240).",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "A49, A51, P2; outline Ch1 decision 9"
+  },
+  {
+   "ids": [
+    "c1_0104"
+   ],
+   "quote": "Today's clips are a strawberry, a star and a small frog wearing a crown. The frog is new.",
+   "kind": "no-job",
+   "problem": "An observed detail on top of the 'novelty hair clips' two lines up. Nobody reacts and nothing comes of the frog.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "P2 (the c3_0310 sleeve example)",
+   "ids_as_written": [
+    "c1_0101"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0108"
+   ],
+   "quote": "—which is why the correct way to eat a taiyaki is head first.",
+   "kind": "term",
+   "problem": "Head-first or tail-first only makes sense if you know a taiyaki is shaped like a fish. Nothing says so, and Ryōsuke's whole introduction depends on it.",
+   "fix": "gloss it (say the shape in the narration line that follows, c1_0106)",
+   "confidence": "medium",
+   "rests_on": "P6b, P7",
+   "ids_as_written": [
+    "c1_0105",
+    "c1_0108"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0131"
+   ],
+   "quote": "She went looking for mine before her own.",
+   "kind": "explains",
+   "problem": "Fukuda being in Two-E already tells the reader her excuse was a cover. The narration spells out the inference, and then the next line says it again as a feeling.",
+   "fix": "cut (this sentence only)",
+   "confidence": "medium",
+   "rests_on": "A49, P1",
+   "ids_as_written": [
+    "c1_0124"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0201"
+   ],
+   "quote": "I feel like furniture.",
+   "kind": "joke",
+   "problem": "Two buttons on one beat. 'Over the top of my head' already shows him left out, and the rice line is the better joke. 'I feel like furniture' tells it before the rice line can.",
+   "fix": "cut (keep 'I eat my rice. It's good rice. I made it myself.')",
+   "confidence": "medium",
+   "rests_on": "P4, A56",
+   "ids_as_written": [
+    "c1_0189"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0215"
+   ],
+   "quote": "Nanoha said it as lightly as she knew how. She'd had practice. … It was fine.",
+   "kind": "explains",
+   "problem": "The narration keeps naming what Nanoha is hiding while the dialogue already shows it ('Real childhood friends.', the drawer she doesn't mention, her '…'). 'She'd had practice' and the repeated 'It was fine' are winks at the reader.",
+   "fix": "cut ('She'd had practice.' and the second 'It was fine.')",
+   "confidence": "medium",
+   "rests_on": "A50, A49, A37",
+   "ids_as_written": [
+    "c1_0203",
+    "c1_0213"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0234"
+   ],
+   "quote": "She did not let herself think about why it had needed deciding at all.",
+   "kind": "explains",
+   "problem": "It names the subtext the window simile just carried. It's the same move as 'and didn't quite believe herself'.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "A50, A48",
+   "ids_as_written": [
+    "c1_0219"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0256"
+   ],
+   "quote": "Night, Chibi.",
+   "kind": "term",
+   "problem": "It's untranslated, and it's both the button on the height bit and his pet name for her. A reader who doesn't know the word misses both.",
+   "fix": "gloss it",
+   "confidence": "medium",
+   "rests_on": "P6b, P7",
+   "ids_as_written": [
+    "c1_0240"
+   ]
+  },
+  {
+   "ids": [
+    "p_0009",
+    "p_0012",
+    "p_0013",
+    "p_0014"
+   ],
+   "quote": "She says it like she's been waiting a very long time. … the only thing left is a feeling I can't put a name to. / That someone was waiting for me. / That I kept them waiting far too long.",
+   "kind": "explains",
+   "problem": "The waiting is said three times in six lines, and 'a feeling I can't put a name to' is followed straight away by its name.",
+   "fix": "other: cut c1_0254 and end 'And then I wake up, and the only thing left is the feeling that someone was waiting for me. That I kept them waiting far too long.'",
+   "confidence": "high",
+   "rests_on": "A49, A56, P1",
+   "ids_as_written": [
+    "c1_0254",
+    "c1_0257",
+    "c1_0258",
+    "c1_0259"
+   ]
+  }
+ ],
+ "jokes": [
+  {
+   "ids": [
+    "c1_0013",
+    "c1_0014",
+    "c1_0015",
+    "c1_0016"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "'Every single morning!' makes it a ritual and shows his worry without saying it."
+  },
+  {
+   "ids": [
+    "c1_0018",
+    "c1_0019",
+    "c1_0020"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "A tease, a comeback and her retort. It comes from the situation, and the worry shows under it."
+  },
+  {
+   "ids": [
+    "c1_0021",
+    "c1_0022"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "flat",
+   "why": "One beat too many on the hovering bit. It doesn't escalate, and 'Yaaay' reacts to very little."
+  },
+  {
+   "ids": [
+    "c1_0027",
+    "c1_0028",
+    "c1_0029"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "A quick comeback on 'I'm coming in' that also sets up how she just walks in."
+  },
+  {
+   "ids": [
+    "c1_0032",
+    "c1_0033",
+    "c1_0034"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "The 'Again.' echo makes the dry 'It's a sickness' read as a joke."
+  },
+  {
+   "ids": [
+    "c1_0039",
+    "c1_0040",
+    "c1_0041",
+    "c1_0042",
+    "c1_0043",
+    "c1_0044",
+    "c1_0045"
+   ],
+   "lines": 7,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "It escalates at every step: his thought, her 'I heard that', 'short-person direction', Akane switching sides, then Akane's innocent change of subject."
+  },
+  {
+   "ids": [
+    "c1_0055",
+    "c1_0056",
+    "c1_0057",
+    "c1_0058",
+    "c1_0059",
+    "c1_0060",
+    "c1_0061",
+    "c1_0062",
+    "c1_0063",
+    "c1_0064",
+    "c1_0065",
+    "c1_0066",
+    "c1_0067"
+   ],
+   "lines": 13,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "It's long, but every line raises it. 'The pool is green' is a real comeback, and he laughs."
+  },
+  {
+   "ids": [
+    "c1_0068",
+    "c1_0069",
+    "c1_0070"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "It turns the laugh into a reveal: she's always been keeping score."
+  },
+  {
+   "ids": [
+    "c1_0077",
+    "c1_0078"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "A tease with the truth under it, and '…Thanks.' is the reaction."
+  },
+  {
+   "ids": [
+    "c1_0091",
+    "c1_0092",
+    "c1_0093",
+    "c1_0094"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "The convenient back, his offer to help as a tease back, and her 'I do supervise beautifully'."
+  },
+  {
+   "ids": [
+    "c1_0097",
+    "c1_0098",
+    "c1_0099"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Rika's tackle and keychains, with Nanoha's calm 'Good morning' as the contrast."
+  },
+  {
+   "ids": [
+    "c1_0102",
+    "c1_0103",
+    "c1_0104"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Teasing plus a flustered cover, and it shows the class already reads the two of them as a pair."
+  },
+  {
+   "ids": [
+    "c1_0105",
+    "c1_0106",
+    "c1_0107",
+    "c1_0108",
+    "c1_0109",
+    "c1_0110",
+    "c1_0111",
+    "c1_0112",
+    "c1_0113",
+    "c1_0114"
+   ],
+   "lines": 10,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "It's Ryōsuke's whole introduction, and it escalates when Rika's side collapses ('…Oh no.'). It needs the taiyaki gloss (see findings)."
+  },
+  {
+   "ids": [
+    "c1_0117",
+    "c1_0118",
+    "c1_0119"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "One retort and Rika's cheerful non-logic. Short enough."
+  },
+  {
+   "ids": [
+    "c1_0126"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "Quick narration callbacks to the conspiracy and the diagram from this same chapter."
+  },
+  {
+   "ids": [
+    "c1_0127"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "'Born in a cardigan' reads as a joke from the image alone."
+  },
+  {
+   "ids": [
+    "c1_0128"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "The teacher's dry aside about Rika's rumor. The wording carries it."
+  },
+  {
+   "ids": [
+    "c1_0132"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "'Ironed by someone who meant it' is wry and tells you something about her."
+  },
+  {
+   "ids": [
+    "c1_0135",
+    "c1_0136"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "The class laughs and someone claps, so the reader knows it was a joke."
+  },
+  {
+   "ids": [
+    "c1_0149",
+    "c1_0150"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "His hand 'betrayed' him, then her smug button."
+  },
+  {
+   "ids": [
+    "c1_0153"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "'Whose names I don't think I've ever said out loud' plays his isolation lightly."
+  },
+  {
+   "ids": [
+    "c1_0155",
+    "c1_0156"
+   ],
+   "lines": 2,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "A dry deflection. She presses right past it, which shows her."
+  },
+  {
+   "ids": [
+    "c1_0160",
+    "c1_0161"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "How fast the gossip travelled, and his 'Great.'"
+  },
+  {
+   "ids": [
+    "c1_0166",
+    "c1_0167",
+    "c1_0168",
+    "c1_0169",
+    "c1_0170",
+    "c1_0171"
+   ],
+   "lines": 6,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "She pokes, he postures ('We'll find out on the floor'), she punctures it, and he retreats to the schedule. It escalates and shows both of them."
+  },
+  {
+   "ids": [
+    "c1_0181",
+    "c1_0182"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Nanoha's deadpan priority, and Natsuki's eager follow-up shows it was a joke."
+  },
+  {
+   "ids": [
+    "c1_0183",
+    "c1_0184",
+    "c1_0185",
+    "c1_0186",
+    "c1_0187",
+    "c1_0188"
+   ],
+   "lines": 6,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "'I'm working up to it' against 'I'm doing it anyway'. It shows both girls, and they laugh."
+  },
+  {
+   "ids": [
+    "c1_0189",
+    "c1_0190"
+   ],
+   "lines": 2,
+   "reaction": false,
+   "verdict": "too long",
+   "why": "Two buttons on one beat. The rice line is the joke, and 'I feel like furniture' tells it first."
+  },
+  {
+   "ids": [
+    "c1_0194",
+    "c1_0195",
+    "c1_0196"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "'Perfect.' pays off her horror-movie introduction."
+  },
+  {
+   "ids": [
+    "c1_0210",
+    "c1_0211",
+    "c1_0212"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Nanoha's 'Every day. For sixteen years.' gets Natsuki's 'Ha—', and Natsuki laughing first does the rest."
+  },
+  {
+   "ids": [
+    "c1_0222",
+    "c1_0223"
+   ],
+   "lines": 2,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "A quick comeback that covers Dad's handwriting. The reader knows why, which gives it weight."
+  },
+  {
+   "ids": [
+    "c1_0230",
+    "c1_0231",
+    "c1_0232",
+    "c1_0233",
+    "c1_0234",
+    "c1_0235",
+    "c1_0236",
+    "c1_0237"
+   ],
+   "lines": 8,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "It escalates from the impression to the catalog to 'Secret', and shows how closely she watches him."
+  },
+  {
+   "ids": [
+    "c1_0240"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "The button on the height bit, but only if the reader knows the word (see findings)."
+  }
+ ],
+ "keep": [
+  {
+   "ids": [
+    "c1_0009",
+    "c1_0220"
+   ],
+   "why": "Dad's handwriting on the garbage line, then the bins going out on Dad's day. The grief is never named and pays off as an action."
+  },
+  {
+   "ids": [
+    "c1_0083",
+    "c1_0084",
+    "c1_0085",
+    "c1_0086"
+   ],
+   "why": "'So you'd hear yourself say it': her worry and his overload in four short lines, with nothing explained."
+  },
+  {
+   "ids": [
+    "c1_0204",
+    "c1_0205"
+   ],
+   "why": "Natsuki describes Nanoha without knowing it, and Nanoha's silence pays off the kitchen. The reader knows more than Natsuki does."
+  },
+  {
+   "ids": [
+    "c1_0230",
+    "c1_0231",
+    "c1_0232",
+    "c1_0233",
+    "c1_0234",
+    "c1_0235",
+    "c1_0236",
+    "c1_0237"
+   ],
+   "why": "'You smiled' shows his pull toward Natsuki through Nanoha's eyes, inside a joke that escalates, and 'Secret' plants something without explaining it."
+  },
+  {
+   "ids": [
+    "c1_0244"
+   ],
+   "why": "The callus in bed, right before the dream. One plain action puts Natsuki on his mind, so the dream doesn't point at Nanoha after the window."
+  }
+ ]
+}

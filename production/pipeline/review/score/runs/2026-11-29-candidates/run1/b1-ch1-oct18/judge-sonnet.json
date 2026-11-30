@@ -1,0 +1,494 @@
+{
+ "findings": [
+  {
+   "ids": [
+    "c1_0062",
+    "c1_0063",
+    "c1_0064"
+   ],
+   "quote": "The pool turns green. / The pool is green. / Because last year they put you in 1-C for five days during the exchange program.",
+   "kind": "joke",
+   "problem": "The meetings theory is funny, but the pool-green payoff needs an exchange-program backstory the reader doesn't have, and it contradicts 'same class four years running'. Too many lines for the payoff, and the last two beats are confusing.",
+   "fix": "cut the pool/1-C/minutes exchange; end on 'Meetings.' and move on, or one line and one reply",
+   "confidence": "high",
+   "rests_on": "P3, P4, A34",
+   "ids_as_written": [
+    "L0079",
+    "L0080",
+    "L0081",
+    "L0082",
+    "L0083"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0076"
+   ],
+   "quote": "Her hands stay a second longer than the collar strictly needs.",
+   "kind": "explains",
+   "problem": "Narration points at the beat the CG already shows, and puts the focus on her hands, which the outline says not to do (it rhymes with the dream).",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "P1, A49; outline decision 7",
+   "ids_as_written": [
+    "L0094"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0098"
+   ],
+   "quote": "She walks a little faster after that, and for a while I actually have to work to keep up.",
+   "kind": "unclear",
+   "problem": "The reader can't tell why she speeds up. Is she embarrassed, annoyed, or hiding something? I can't name the line's job.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "P2, A30",
+   "ids_as_written": [
+    "L0114"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0130"
+   ],
+   "quote": "Yours was easier. It's always right under Fukuda-kun's. Fukuda-kun is easy to find.",
+   "kind": "joke",
+   "problem": "It reads as a quip, but no one reacts and 'easy to find' has no punch. It only sets up the Fukuda reveal below.",
+   "fix": "say it plainly: 'Yours was easier. I just looked for yours.'",
+   "confidence": "medium",
+   "rests_on": "P3, P4",
+   "ids_as_written": [
+    "L0148"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0131",
+    "c1_0132"
+   ],
+   "quote": "She went looking for mine before her own. / I don't know why that's the thing that sticks with me all through the opening ceremony.",
+   "kind": "explains",
+   "problem": "Narration spells out the beat the scene just showed and then names his reaction to it. The 'Fukuda's not in Two-B' mechanics are also hard to follow.",
+   "fix": "cut L0150 and shorten L0149 to the plain fact",
+   "confidence": "high",
+   "rests_on": "P1, A49, A56",
+   "ids_as_written": [
+    "L0149",
+    "L0150"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0180"
+   ],
+   "quote": "What are you, shodan (first dan)?",
+   "kind": "term",
+   "problem": "The gloss 'first dan' is still jargon for a general VN reader. 'Dan' needs plain English.",
+   "fix": "gloss it: 'shodan (first-degree black belt)'",
+   "confidence": "medium",
+   "rests_on": "P6b, P7",
+   "ids_as_written": [
+    "L0204"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0190",
+    "c1_0193",
+    "c1_0194"
+   ],
+   "quote": "Which vending machine eats coins. / The vending machine part is the most important. / Which one eats coins?",
+   "kind": "joke",
+   "problem": "A vending-machine bit said three times, with no one reacting. It is close to the vending-machine joke he said doesn't work.",
+   "fix": "cut L0218 and L0219 (keep the offer in L0215)",
+   "confidence": "medium",
+   "rests_on": "A34, P4",
+   "ids_as_written": [
+    "L0215",
+    "L0218",
+    "L0219"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0201"
+   ],
+   "quote": "I feel like furniture.",
+   "kind": "explains",
+   "problem": "It names the feeling that the rice line right after it already lands.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "P1, A49",
+   "ids_as_written": [
+    "L0226"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0204"
+   ],
+   "quote": "She noticed that the third-floor girls' bathroom had a window that looked straight at the mountains, and she said \"Oh,\" softly, like she'd been handed something.",
+   "kind": "no-job",
+   "problem": "A fine observed detail with no payoff. The squeaky stairs pay off at L0268, but this one doesn't.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "P2",
+   "ids_as_written": [
+    "L0232"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0215"
+   ],
+   "quote": "Nanoha said it as lightly as she knew how. She'd had practice.",
+   "kind": "explains",
+   "problem": "Narration names the subtext of the pause. 'Real childhood friends' already carries it.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "A50, A37, P1",
+   "ids_as_written": [
+    "L0244"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0218"
+   ],
+   "quote": "Nanoha didn't say that Kōhei's kitchen drawer stuck. She didn't say she'd known it since she was six.",
+   "kind": "explains",
+   "problem": "It replies to Natsuki's drawer line by explaining what Nanoha leaves out. That is on the nose and clue-heavy, and 'since she was six' sits oddly beside 'since we were born' and the kitchen scene.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "P1, A48, A49",
+   "ids_as_written": [
+    "L0246"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0227"
+   ],
+   "quote": "The moment closed up, and it was fine. / It was fine.",
+   "kind": "explains",
+   "problem": "Coy narration that points at the subtext. The repeated 'fine' tells the reader what to feel, and the scene already showed it.",
+   "fix": "cut L0254, and shorten L0253 to 'Natsuki laughed first.'",
+   "confidence": "high",
+   "rests_on": "A37, A50",
+   "ids_as_written": [
+    "L0253",
+    "L0254"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0234"
+   ],
+   "quote": "She did not let herself think about why it had needed deciding at all.",
+   "kind": "explains",
+   "problem": "It states the subtext outright after the window simile has already done the job.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "A50, A52, P1",
+   "ids_as_written": [
+    "L0260"
+   ]
+  },
+  {
+   "ids": [
+    "c1_0085"
+   ],
+   "quote": "Monday, Wednesday, Friday, Saturday morning. Shifts Tuesday, Thursday, Sunday.",
+   "kind": "overplayed",
+   "problem": "The reader read this exact schedule on the whiteboard at L0020. Reciting it again is a refrain. 'So you'd hear yourself say it' is good, but it doesn't need the full list.",
+   "fix": "one line and one reply: Kōhei: 'Same as always.' / Nanoha: 'I know. Say it anyway.'",
+   "confidence": "medium",
+   "rests_on": "A51, P2",
+   "ids_as_written": [
+    "L0102",
+    "L0103",
+    "L0104",
+    "L0105"
+   ]
+  },
+  {
+   "ids": [
+    "p_0009",
+    "p_0013",
+    "p_0014"
+   ],
+   "quote": "She says it like she's been waiting a very long time. / That someone was waiting for me. / That I kept them waiting far too long.",
+   "kind": "overplayed",
+   "problem": "'Waiting' is stated in the dream and again in the waking narration, which then names the feeling it said he couldn't name. The third 'She says it like…' is trying too hard.",
+   "fix": "cut L0304 and keep the ending",
+   "confidence": "high",
+   "rests_on": "A56, A49, P1",
+   "ids_as_written": [
+    "L0304",
+    "L0309",
+    "L0310"
+   ]
+  }
+ ],
+ "jokes": [
+  {
+   "ids": [
+    "L0052",
+    "L0053",
+    "L0054",
+    "L0055",
+    "L0056",
+    "L0057",
+    "L0058"
+   ],
+   "lines": 7,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Nanoha's 'I heard that' makes it a joke, and Akane's 'He totally did' and 'Traitor' escalate it. The reader knows what was thought."
+  },
+  {
+   "ids": [
+    "L0072",
+    "L0073",
+    "L0074",
+    "L0075",
+    "L0076",
+    "L0077",
+    "L0078",
+    "L0079",
+    "L0080",
+    "L0081",
+    "L0082",
+    "L0083",
+    "L0084",
+    "L0085"
+   ],
+   "lines": 14,
+   "reaction": true,
+   "verdict": "too long",
+   "why": "Opening riff (file opened, meetings) is great. The pool-green payoff needs backstory and has no punch. Kōhei laughs, so it reads as a joke."
+  },
+  {
+   "ids": [
+    "L0111",
+    "L0112",
+    "L0113"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "'Very convenient back' is a clean setup, and 'I do supervise beautifully' answers it. Kōhei's reply shows he took it as a joke."
+  },
+  {
+   "ids": [
+    "L0125",
+    "L0126",
+    "L0127"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Rika's teasing hum, with Kōhei flustered or suspicious. Standard situational humor."
+  },
+  {
+   "ids": [
+    "L0129",
+    "L0130",
+    "L0131",
+    "L0132",
+    "L0133",
+    "L0134",
+    "L0135",
+    "L0136",
+    "L0137",
+    "L0138"
+   ],
+   "lines": 10,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Long, but it escalates and shows Ryōsuke. Kōhei's 'It's seven-fifty in the morning' and 'Please don't' and Rika's 'Oh no' give clear reactions."
+  },
+  {
+   "ids": [
+    "L0142",
+    "L0143"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "One line and one reply. Rika's 'narrowed it down' is a clean comeback."
+  },
+  {
+   "ids": [
+    "L0148"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "flat",
+   "why": "'Fukuda-kun is easy to find' has no punch and no reply."
+  },
+  {
+   "ids": [
+    "L0154"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "Narrator aside, 'born in a cardigan.' It's a narration quip with no one to react, but it's short and harmless."
+  },
+  {
+   "ids": [
+    "L0164",
+    "L0165"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "'Please don't go easy on me,' with laughter and a clap from the class."
+  },
+  {
+   "ids": [
+    "L0181",
+    "L0182",
+    "L0183"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "'Takes one to know one' with Kōhei looking at his hand like it betrayed him. It reads as a joke and as charm."
+  },
+  {
+   "ids": [
+    "L0215",
+    "L0218",
+    "L0219"
+   ],
+   "lines": 3,
+   "reaction": false,
+   "verdict": "flat",
+   "why": "The vending machine that eats coins is repeated and nobody reacts. It is too close to the vending-machine joke he said doesn't work."
+  },
+  {
+   "ids": [
+    "L0222",
+    "L0223"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "'Eh, san?' and 'I'm working up to it.' A one-line comeback that shows Nanoha's character."
+  },
+  {
+   "ids": [
+    "L0226",
+    "L0227"
+   ],
+   "lines": 2,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "'I eat my rice. It's good rice. I made it myself.' lands as a self-deprecating beat if 'I feel like furniture' is cut. It's narration, so no one reacts."
+  },
+  {
+   "ids": [
+    "L0236",
+    "L0237"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "A ghost, 'pipes sound like a ghost,' 'Perfect.' It's short, and it sets up Natsuki's horror-movie habit."
+  },
+  {
+   "ids": [
+    "L0252",
+    "L0253"
+   ],
+   "lines": 1,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "'A normal face. Don't tell him.' Natsuki laughs first, so it's clear it's a joke."
+  },
+  {
+   "ids": [
+    "L0266",
+    "L0267"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "'Closer to the right day.' One line and one reply, and the reader knows about Dad's handwriting."
+  },
+  {
+   "ids": [
+    "L0276",
+    "L0277",
+    "L0278",
+    "L0279",
+    "L0280",
+    "L0281",
+    "L0282"
+   ],
+   "lines": 7,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "The impression, 'I don't have a face,' face number four, and 'Secret.' It escalates and shows character, and Kōhei reacts."
+  }
+ ],
+ "keep": [
+  {
+   "ids": [
+    "L0024",
+    "L0025",
+    "L0026",
+    "L0027",
+    "L0028",
+    "L0029",
+    "L0030",
+    "L0031",
+    "L0032",
+    "L0033",
+    "L0034",
+    "L0035",
+    "L0036",
+    "L0037",
+    "L0038"
+   ],
+   "why": "The Akane breakfast shows the hovering, her illness and his making two lunches through dialogue, with 'to the rice cooker, not to me' as the quiet hit."
+  },
+  {
+   "ids": [
+    "L0020",
+    "L0021"
+   ],
+   "why": "The whiteboard and Dad's handwriting plant the real foreshadowing, which pays off at the trash scene. Each line does a job."
+  },
+  {
+   "ids": [
+    "L0212",
+    "L0222",
+    "L0223",
+    "L0224"
+   ],
+   "why": "Nanoha's brave-hands approach and 'I'm working up to it' show her character and make Natsuki's warmth likable."
+  },
+  {
+   "ids": [
+    "L0263",
+    "L0266",
+    "L0267"
+   ],
+   "why": "Wrong-day trash restates Dad's handwriting for a cold reader and lands the joke in one line and one reply."
+  },
+  {
+   "ids": [
+    "L0278",
+    "L0279",
+    "L0280",
+    "L0281",
+    "L0282"
+   ],
+   "why": "The face catalogue is the best Nanoha and Kōhei exchange: teasing, a comeback and a hook ('Secret.')."
+  }
+ ]
+}

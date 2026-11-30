@@ -1,0 +1,53 @@
+{
+ "findings": [
+  {"ids": ["c2_0009"], "quote": "At seven she sends me a photo of the empty container. A minute later she sends a second one, closer up, in case I had questions.", "kind": "unclear", "problem": "Same photos he already read as Kohei checking up on her ('reads as Kohei controlling her'); 'in case I had questions' makes it worse.", "fix": "other: recast as Akane's own cheerful habit with no 'questions' angle, or cut and let Ch3 plant the routine", "confidence": "high", "rests_on": "A54, P2"},
+  {"ids": ["c2_0163"], "quote": "Pure, clean joy at having hit someone on the wrist with a stick. I understand it completely.", "kind": "explains", "problem": "Narration names and sums up the feeling her line 'That's why I'm so happy' just showed, with a quippy wink.", "fix": "cut", "confidence": "high", "rests_on": "A11, A07, P1"},
+  {"ids": ["c2_0227"], "quote": "It wasn't. She's been carrying it since the dojo, like a cup filled too full.", "kind": "explains", "problem": "Explains the beat the scene already showed ('looking hard at the river', 'Forget it, it was a random thought').", "fix": "cut", "confidence": "high", "rests_on": "A11, A56, P1"},
+  {"ids": ["c2_0250"], "quote": "Halfway up the hill, it occurs to me that something's been decided, and I wasn't the one who decided it.", "kind": "explains", "problem": "Spells out what 'That's my project, then' just did; 'It's only trash bags' already carries the beat.", "fix": "cut", "confidence": "medium", "rests_on": "A11, P1"},
+  {"ids": ["c2_0213"], "quote": "Then one of a crow on a lamppost, which looks offended.", "kind": "joke", "problem": "A quippy observed detail with no job and no reaction; reads as the narrator being cute.", "fix": "cut", "confidence": "high", "rests_on": "A19, P2, P3"},
+  {"ids": ["c2_0219"], "quote": "A train goes by toward the station, a bright little chain of windows.", "kind": "no-job", "problem": "Pretty detail whose point he can't see; nothing hangs on it.", "fix": "cut", "confidence": "medium", "rests_on": "P2"},
+  {"ids": ["c2_0074"], "quote": "The jacket has been washed so many times it's gone soft and pale at the seams. Old equipment. Well loved.", "kind": "no-job", "problem": "Observed detail about her gear with no payoff; 'Well loved' just tells the reader what to feel.", "fix": "cut", "confidence": "medium", "rests_on": "P2, A19"},
+  {"ids": ["c2_0064", "c2_0065", "c2_0066"], "quote": "Your hakama is tied off center. ... Yes. It has been off center for a year.", "kind": "joke", "problem": "Dry deadpan with no one reacting, so he can't tell a joke was meant; also a second knot-tying bit after the apron.", "fix": "cut", "confidence": "medium", "rests_on": "P3, P4, A12"},
+  {"ids": ["c2_0081", "c2_0082"], "quote": "That was a joke. / Nobody laughs. He seems satisfied anyway.", "kind": "joke", "problem": "Four-line deadpan bit where the 'joke' has to be announced and nobody on screen reacts; the text has no delivery to carry it.", "fix": "cut", "confidence": "medium", "rests_on": "P3, P4"},
+  {"ids": ["c2_0300"], "quote": "Also, you laughed inside your helmet after the point. That was the part of zanshin you left out.", "kind": "joke", "problem": "A payoff to a setup 170 ids back, delivered deadpan with no reaction before the scene moves on, so it reads as a note rather than a joke.", "fix": "one line and one reply", "confidence": "medium", "rests_on": "P3, P4"},
+  {"ids": ["c2_0040", "c2_0044"], "quote": "What about the taiyaki stand by the north exit?", "kind": "term", "problem": "Taiyaki is used with no gloss here; he doesn't know the word and wants a little more wherever it appears.", "fix": "gloss it", "confidence": "medium", "rests_on": "P6a"},
+  {"ids": ["c2_0042", "c2_0043"], "quote": "Head first or tail first? / Don't start.", "kind": "joke", "problem": "Leans on Ryosuke's Ch1 argument without restating it, so 'Don't start' has nothing to land on for a cold reader.", "fix": "restate the context", "confidence": "medium", "rests_on": "P5, P4"},
+  {"ids": ["c2_0311", "c2_0312"], "quote": "You work in the dish pit. / She has a point. The dishwasher only makes the one noise.", "kind": "joke", "problem": "Premise is muddy (he also does drinks and register), and the narration explains the joke after it.", "fix": "cut", "confidence": "medium", "rests_on": "P3, P4, P1"},
+  {"ids": ["c2_0164", "c2_0166"], "quote": "That was debana-kote (a wrist strike as the attack starts). ... I have never once been there first.", "kind": "overplayed", "problem": "She read him: shown in the panels (c2_0144), then named, then explained by Takatsuki, then told again in her texts. Clue-heavy.", "fix": "one line", "confidence": "medium", "rests_on": "A55, P1, P2"},
+  {"ids": ["c2_0277"], "quote": "She didn't know how she'd known where he would move, either.", "kind": "overplayed", "problem": "Her text already said 'i knew what he was going to do before he did it'; narration restates the clue a third time.", "fix": "cut", "confidence": "medium", "rests_on": "A55, A11"}
+ ],
+ "jokes": [
+  {"ids": ["c2_0005", "c2_0007", "c2_0008", "c2_0048", "c2_0049", "c2_0050", "c2_0051", "c2_0052", "c2_0053"], "lines": 9, "reaction": true, "verdict": "lands", "why": "Lifesaver count with 'Do you work here?' / 'I'm new.' payoff; spread out, escalates, and Kohei visibly cracks up."},
+  {"ids": ["c2_0018", "c2_0019", "c2_0020"], "lines": 3, "reaction": true, "verdict": "lands", "why": "Her tease and his glance down; short."},
+  {"ids": ["c2_0023", "c2_0024", "c2_0025", "c2_0026", "c2_0027", "c2_0028", "c2_0029"], "lines": 7, "reaction": true, "verdict": "lands", "why": "Kids' plate: classmate groans, he laughs; escalates and shows her."},
+  {"ids": ["c2_0042", "c2_0043"], "lines": 2, "reaction": true, "verdict": "too dry", "why": "Depends on Ch1's taiyaki argument that isn't restated."},
+  {"ids": ["c2_0079", "c2_0080", "c2_0081", "c2_0082"], "lines": 4, "reaction": false, "verdict": "too dry", "why": "Has to announce itself and nobody reacts."},
+  {"ids": ["c2_0064", "c2_0065", "c2_0066"], "lines": 3, "reaction": false, "verdict": "too dry", "why": "Deadpan nitpick with no one on screen reacting; echoes the apron knot."},
+  {"ids": ["c2_0084", "c2_0085", "c2_0086"], "lines": 3, "reaction": true, "verdict": "lands", "why": "Rika's run-on questions and Kirishima's 'Shoes off.'"},
+  {"ids": ["c2_0098", "c2_0099", "c2_0100"], "lines": 3, "reaction": true, "verdict": "lands", "why": "'Until high school' / 'We're in high school!' / 'So be afraid.'"},
+  {"ids": ["c2_0094", "c2_0325"], "lines": 2, "reaction": false, "verdict": "lands", "why": "Stick figure with a huge head and 'deep concern'; works as the full-screen illustration."},
+  {"ids": ["c2_0103", "c2_0105"], "lines": 2, "reaction": true, "verdict": "lands", "why": "Rika's misread, Kohei cut off mid-protest."},
+  {"ids": ["c2_0108", "c2_0296", "c2_0297", "c2_0109"], "lines": 4, "reaction": true, "verdict": "lands", "why": "'Ow!' / 'There was a head.' with Rika's incredulous echo as the reaction."},
+  {"ids": ["c2_0116", "c2_0117", "c2_0119", "c2_0120", "c2_0121", "c2_0122", "c2_0123", "c2_0124", "c2_0125", "c2_0126", "c2_0127", "c2_0128"], "lines": 12, "reaction": true, "verdict": "lands", "why": "Long, but it escalates (model, counterexample, 'before picture', 'visual aid') and Kohei, Rika and Takatsuki all react."},
+  {"ids": ["c2_0132", "c2_0133", "c2_0134", "c2_0135"], "lines": 4, "reaction": true, "verdict": "lands", "why": "Payoff of the wiped schedule; 'From memory.' echo."},
+  {"ids": ["c2_0130", "c2_0300"], "lines": 2, "reaction": false, "verdict": "too dry", "why": "Setup and punchline are far apart and the punchline gets no reply."},
+  {"ids": ["c2_0167", "c2_0168", "c2_0169"], "lines": 3, "reaction": true, "verdict": "lands", "why": "'Luck is not a technique.' and she laughs."},
+  {"ids": ["c2_0170", "c2_0171", "c2_0172"], "lines": 3, "reaction": true, "verdict": "lands", "why": "'It scored.' / 'Yes.' shows both characters."},
+  {"ids": ["c2_0176", "c2_0177", "c2_0178"], "lines": 3, "reaction": true, "verdict": "lands", "why": "'Spiritual first-year.'"},
+  {"ids": ["c2_0199", "c2_0200", "c2_0201"], "lines": 3, "reaction": true, "verdict": "lands", "why": "Cedar pollen / 'It's April.' / 'Late bloomers.' and it hides her reaction to the tear."},
+  {"ids": ["c2_0205", "c2_0206", "c2_0207", "c2_0298"], "lines": 4, "reaction": true, "verdict": "lands", "why": "Flustered 'You too. I mean-' and the red ears."},
+  {"ids": ["c2_0213"], "lines": 1, "reaction": false, "verdict": "flat", "why": "Quippy narration aside about a crow; no job and no reaction."},
+  {"ids": ["c2_0218"], "lines": 1, "reaction": false, "verdict": "lands", "why": "Short, wry and tells us about her; no setup needed."},
+  {"ids": ["c2_0237", "c2_0238", "c2_0239", "c2_0240"], "lines": 4, "reaction": true, "verdict": "lands", "why": "Trash bags as 'fun'; she waits for the rest of the joke, which reveals him."},
+  {"ids": ["c2_0311", "c2_0312"], "lines": 2, "reaction": true, "verdict": "flat", "why": "Muddy premise and the narration explains the tease."},
+  {"ids": ["c2_0316", "c2_0317", "c2_0318", "c2_0319", "c2_0320"], "lines": 5, "reaction": true, "verdict": "lands", "why": "'I'll have to give it a number' is a clean Nanoha bit and he plays along."},
+  {"ids": ["c2_0268", "c2_0269", "c2_0272", "c2_0273", "c2_0274"], "lines": 5, "reaction": true, "verdict": "lands", "why": "Chie's reactions and 'it's april' running back to the dojo."}
+ ],
+ "keep": [
+  {"ids": ["c2_0046", "c2_0047"], "why": "Shows what Natsuki offers (no careful handling) in one beat, with action instead of explanation."},
+  {"ids": ["c2_0049", "c2_0050", "c2_0051", "c2_0052"], "why": "'I'm new.' is a quick, clear joke with the laugh reaction on screen."},
+  {"ids": ["c2_0198", "c2_0199", "c2_0200", "c2_0201"], "why": "Allergies deflection: funny and does the job of showing she's hiding the tear."},
+  {"ids": ["c2_0257"], "why": "Her rootlessness in four short clauses; no explanation needed."},
+  {"ids": ["c2_0290", "c2_0291"], "why": "'The other ten she kept.' lands the interlude quietly."}
+ ]
+}

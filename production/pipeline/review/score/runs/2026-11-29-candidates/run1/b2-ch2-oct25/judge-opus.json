@@ -1,0 +1,610 @@
+{
+ "findings": [
+  {
+   "ids": [
+    "c2_0009"
+   ],
+   "quote": "A minute later she sends a second one, closer up, in case I had questions.",
+   "kind": "joke",
+   "problem": "He has already flagged this: the proof-photo joke reads as Kōhei checking up on Akane, not as her teasing him.",
+   "fix": "other: cut the second photo and 'in case I had questions'; if a beat is wanted, make it Akane teasing his hovering in her own words",
+   "confidence": "high",
+   "rests_on": "A54, P4"
+  },
+  {
+   "ids": [
+    "c2_0042"
+   ],
+   "quote": "\"Head first or tail first?\" / \"Don't start.\"",
+   "kind": "joke",
+   "problem": "Leans on Tokiwa's Ch1 taiyaki argument without restating it; cold, 'Don't start.' has nothing to refer to and nobody reacts.",
+   "fix": "restate the context: e.g. \"Don't start. Tokiwa needed a diagram for that one.\"",
+   "confidence": "high",
+   "rests_on": "P5 (c3_0336), P4",
+   "ids_as_written": [
+    "c2_0037",
+    "c2_0038"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0054"
+   ],
+   "quote": "\"See you tomorrow, Fujisawa. Wednesday.\"",
+   "kind": "callback",
+   "problem": "'Wednesday.' only means practice if you remember the 水 on her wrist from Ch1; cold it's a redundant day name.",
+   "fix": "restate the context: \"See you at practice tomorrow, Fujisawa.\"",
+   "confidence": "medium",
+   "rests_on": "P5",
+   "ids_as_written": [
+    "c2_0048"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0299"
+   ],
+   "quote": "There's a plastic container on the kitchen table when I get in, with a sticky note on the lid in Nanoha's handwriting. It says \"Again.\"",
+   "kind": "callback",
+   "problem": "Leans on Ch1's kinpira 'Again.' without saying what's in it; right after Akane's empty-container photos a reader can't tell whose container this is or what 'Again' means.",
+   "fix": "restate the context: say it's Emi's kinpira, e.g. the note says \"Mom made too much again.\"",
+   "confidence": "high",
+   "rests_on": "P5, A62",
+   "ids_as_written": [
+    "c2_0052"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0064",
+    "c2_0065",
+    "c2_0066"
+   ],
+   "quote": "\"Your hakama is tied off center.\" / \"It's the same knot as always.\" / \"Yes. It has been off center for a year.\"",
+   "kind": "joke",
+   "problem": "Deadpan with no reaction, and the second remark about his knot in two scenes; the suburi line already shows Takatsuki's exactness.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "P4, P2, A12",
+   "ids_as_written": [
+    "c2_0058",
+    "c2_0059",
+    "c2_0060"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0076"
+   ],
+   "quote": "\"Warm-ups and suburi. Bogu after the break.\"",
+   "kind": "term",
+   "problem": "First use of 'bogu' with no gloss; the gloss doesn't come until the armor goes on, sixty lines later.",
+   "fix": "gloss it: \"Bogu (armor) after the break.\"",
+   "confidence": "high",
+   "rests_on": "P6a",
+   "ids_as_written": [
+    "c2_0068"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0079",
+    "c2_0081",
+    "c2_0082"
+   ],
+   "quote": "\"They'll need someone with patience.\" / \"…\" / \"That was a joke.\" / Nobody laughs. He seems satisfied anyway.",
+   "kind": "joke",
+   "problem": "Five lines for a joke whose point a reader can't find (nothing has shown Takatsuki impatient); a joke about a flat joke is still flat.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "P3, P4, A21",
+   "ids_as_written": [
+    "c2_0070",
+    "c2_0071",
+    "c2_0072",
+    "c2_0073",
+    "c2_0074"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0090"
+   ],
+   "quote": "Two minutes later she's wiped the practice schedule off the whiteboard by the door, borrowed a pair of glasses from the lost-and-found box, and picked up a shinai",
+   "kind": "unclear",
+   "problem": "'She' comes right after two Rika lines, so a reader pictures Rika at the board; it's Natsuki.",
+   "fix": "other: name her: \"Two minutes later Mizuno has wiped the practice schedule…\"",
+   "confidence": "high",
+   "rests_on": "A62; principle 2 (a pronoun a reader can't follow)",
+   "ids_as_written": [
+    "c2_0081"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0300"
+   ],
+   "quote": "\"Also, you laughed inside your men after the point. That was the part of zanshin you left out.\"",
+   "kind": "joke",
+   "problem": "She did explain it ('No celebrating'), so 'incomplete' and 'the part you left out' don't follow; the gotcha is too dry to read and nobody reacts.",
+   "fix": "other: point back to her own words (\"You laughed inside your men after the point. No celebrating, you said.\") and cut the 'incomplete' setup",
+   "confidence": "medium",
+   "rests_on": "P4, A64",
+   "ids_as_written": [
+    "c2_0123",
+    "c2_0124",
+    "c2_0163"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0140"
+   ],
+   "quote": "I show her men. She doesn't even blink.",
+   "kind": "unclear",
+   "problem": "'Show her men' reads as the English word and the feint can't be pictured from the words; the panel has to do all the work.",
+   "fix": "say it plainly: \"I fake a strike at her head. She doesn't even blink.\"",
+   "confidence": "medium",
+   "rests_on": "A62, P6a",
+   "ids_as_written": [
+    "c2_0134"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0163"
+   ],
+   "quote": "Pure, clean joy at having hit someone on the wrist with a stick. I understand it completely.",
+   "kind": "explains",
+   "problem": "Names the feeling she just said out loud ('That's why I'm so happy'), and 'hit someone on the wrist with a stick' is the narrator winking.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "A11, A56, A07",
+   "ids_as_written": [
+    "c2_0157"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0199"
+   ],
+   "quote": "\"Cedar pollen. Kanagawa's full of cedar, right?\" / \"…It's April.\"",
+   "kind": "joke",
+   "problem": "The rebuttal only works if you know Japan's cedar season is over by April; to an American reader April is allergy season, so 'It's April' (and Chie's echo) doesn't read.",
+   "fix": "gloss it: e.g. \"…Cedar's done by April.\" (the exchange is in the approved outline, so gloss it rather than cut it)",
+   "confidence": "medium",
+   "rests_on": "P6a, P4",
+   "ids_as_written": [
+    "c2_0190",
+    "c2_0191",
+    "c2_0192"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0227"
+   ],
+   "quote": "It wasn't. She's been carrying it since the dojo, like a cup filled too full.",
+   "kind": "explains",
+   "problem": "Explains a beat the scene already showed ('She's looking hard at the river', 'it was a random thought').",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "A11, A56, P1",
+   "ids_as_written": [
+    "c2_0218"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0250"
+   ],
+   "quote": "Halfway up the hill, it occurs to me that something's been decided, and I wasn't the one who decided it.",
+   "kind": "explains",
+   "problem": "Narration summing up the bridge scene; 'That's my project, then' / 'What is?' already did it.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "A11, P1",
+   "ids_as_written": [
+    "c2_0241"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0251"
+   ],
+   "quote": "It's only trash bags.",
+   "kind": "callback",
+   "problem": "The guilt only lands if you remember that Saturday at the shrine is Nanoha's sweeping (Ch1); cold it's a cryptic button, and he lost this same running bit in Ch3.",
+   "fix": "restate the context: e.g. \"Saturday's Nanoha's sweeping. It's only trash bags.\"",
+   "confidence": "medium",
+   "rests_on": "P5 (c3_0336)",
+   "ids_as_written": [
+    "c2_0242",
+    "c2_0243"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0282"
+   ],
+   "quote": "And there was Nanoha, who said \"I'm working up to it\" and meant it",
+   "kind": "callback",
+   "problem": "Quotes a Ch1 line without saying what she was working up to (calling Natsuki by her first name).",
+   "fix": "restate the context: \"who was still working up to calling her Natsuki, and meant it\"",
+   "confidence": "medium",
+   "rests_on": "P5 (c3_0343–c3_0345)",
+   "ids_as_written": [
+    "c2_0260"
+   ]
+  }
+ ],
+ "jokes": [
+  {
+   "ids": [
+    "c2_0007",
+    "c2_0008",
+    "c2_0042",
+    "c2_0043",
+    "c2_0044",
+    "c2_0045",
+    "c2_0046",
+    "c2_0047"
+   ],
+   "lines": 8,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "The count is dry, but the payoff is situation (the manager takes the customer for staff), 'I'm new.' is a quick comeback, and Kōhei's laugh shows it was a joke."
+  },
+  {
+   "ids": [
+    "c2_0009"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "too dry",
+   "why": "'In case I had questions' has no delivery and nobody reacts; it reads as him checking up on her (A54)."
+  },
+  {
+   "ids": [
+    "c2_0016",
+    "c2_0017",
+    "c2_0018"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "She pokes, he looks down and gives a short comeback; one line and one reply, and it shows her noticing like a kendo player."
+  },
+  {
+   "ids": [
+    "c2_0020",
+    "c2_0021",
+    "c2_0022",
+    "c2_0023",
+    "c2_0024",
+    "c2_0025",
+    "c2_0026"
+   ],
+   "lines": 7,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "It escalates (the ID check, the flag, the classmate's protest, 'He said they don't check') and ends on his laugh."
+  },
+  {
+   "ids": [
+    "c2_0029",
+    "c2_0030"
+   ],
+   "lines": 2,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "Small and in character; it's her charm more than a gag, so it doesn't need a laugh."
+  },
+  {
+   "ids": [
+    "c2_0037",
+    "c2_0038"
+   ],
+   "lines": 2,
+   "reaction": false,
+   "verdict": "too dry",
+   "why": "Only funny if you remember Tokiwa's Ch1 taiyaki argument; cold, 'Don't start.' has nothing to refer to."
+  },
+  {
+   "ids": [
+    "c2_0058",
+    "c2_0059",
+    "c2_0060"
+   ],
+   "lines": 3,
+   "reaction": false,
+   "verdict": "too dry",
+   "why": "Pure deadpan with nobody reacting, so a reader can't tell it's a joke; the second knot remark in two scenes."
+  },
+  {
+   "ids": [
+    "c2_0064",
+    "c2_0065",
+    "c2_0066"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "The third-years laugh and Kirishima's 'Good.' caps it; it shows her in one line."
+  },
+  {
+   "ids": [
+    "c2_0070",
+    "c2_0071",
+    "c2_0072",
+    "c2_0073",
+    "c2_0074"
+   ],
+   "lines": 5,
+   "reaction": true,
+   "verdict": "flat",
+   "why": "'Nobody laughs' signals the gag, but the joke inside it (Takatsuki needs patience?) has nothing behind it, and it spends five lines."
+  },
+  {
+   "ids": [
+    "c2_0076",
+    "c2_0077",
+    "c2_0078"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Rika's babble, Kirishima's two-word answer, her 'Yes, sir!': quick, and it shows both of them."
+  },
+  {
+   "ids": [
+    "c2_0080",
+    "c2_0097",
+    "c2_0098"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "'All I know is you guys yell' pays off in her misreading, and Kōhei's cut-off correction is the reaction."
+  },
+  {
+   "ids": [
+    "c2_0086"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "A visual gag on the whiteboard; it works if the art shows the drawing."
+  },
+  {
+   "ids": [
+    "c2_0090",
+    "c2_0091",
+    "c2_0092"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Rika's alarm is the reaction, and 'So be afraid.' is a quick tease."
+  },
+  {
+   "ids": [
+    "c2_0101",
+    "c2_0102",
+    "c2_0103",
+    "c2_0104"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Two quick jokes ('Ow!', the literal 'There was a head') with Rika's disbelief as the reaction; it also teaches the call."
+  },
+  {
+   "ids": [
+    "c2_0110",
+    "c2_0111"
+   ],
+   "lines": 2,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "Takatsuki's stiff 'If it's educational' is character, readable without a laugh."
+  },
+  {
+   "ids": [
+    "c2_0113",
+    "c2_0114",
+    "c2_0115",
+    "c2_0116",
+    "c2_0117",
+    "c2_0118",
+    "c2_0119",
+    "c2_0120",
+    "c2_0121",
+    "c2_0122"
+   ],
+   "lines": 10,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Long, but it escalates (refusal, chant, museum-guide circle, 'before' picture, 'visual aid') and shows her not being careful with him; his 'No.' and 'Don't draw that.' are the reactions."
+  },
+  {
+   "ids": [
+    "c2_0123",
+    "c2_0124",
+    "c2_0163"
+   ],
+   "lines": 3,
+   "reaction": false,
+   "verdict": "too dry",
+   "why": "She did say 'No celebrating', so the gotcha doesn't follow, and nobody reacts to it."
+  },
+  {
+   "ids": [
+    "c2_0125",
+    "c2_0126",
+    "c2_0127",
+    "c2_0128"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Comeuppance for wiping the board; her '…I'll put it back.' and the echo show her chagrin."
+  },
+  {
+   "ids": [
+    "c2_0160",
+    "c2_0161",
+    "c2_0162"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Her deflection, his literal reply, her laugh; it also shows she's rattled."
+  },
+  {
+   "ids": [
+    "c2_0164",
+    "c2_0165",
+    "c2_0166"
+   ],
+   "lines": 3,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "Dry, but the content carries it (he can't argue with a point), and it plants the instinctive fighting that Ch4 pays off."
+  },
+  {
+   "ids": [
+    "c2_0169",
+    "c2_0170",
+    "c2_0171"
+   ],
+   "lines": 3,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "'Spiritual first-year' is a quick comeback in her voice."
+  },
+  {
+   "ids": [
+    "c2_0173",
+    "c2_0174",
+    "c2_0175",
+    "c2_0176"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Situation: she's gone before he finishes objecting, and he chases her."
+  },
+  {
+   "ids": [
+    "c2_0190",
+    "c2_0191",
+    "c2_0192"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "too dry",
+   "why": "Kōhei's '…It's April.' is the reaction, but the reader doesn't know cedar season is over by April (an American April is allergy season), so the rebuttal doesn't read."
+  },
+  {
+   "ids": [
+    "c2_0196",
+    "c2_0197",
+    "c2_0198",
+    "c2_0199"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "His flustered 'You too. I mean—', her tease about his ears, his '…No.': humor from reaction, exactly the kind he likes."
+  },
+  {
+   "ids": [
+    "c2_0204"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "A small light touch inside a line doing a job (her photo habit)."
+  },
+  {
+   "ids": [
+    "c2_0207",
+    "c2_0208",
+    "c2_0209"
+   ],
+   "lines": 3,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "She undercuts her own sincere line; the deflection is the character."
+  },
+  {
+   "ids": [
+    "c2_0228",
+    "c2_0229",
+    "c2_0230",
+    "c2_0231"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Her waiting for the rest of the joke is the reaction, and the reader knows more than she does about why that's all he has."
+  },
+  {
+   "ids": [
+    "c2_0253"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Texts after c2_0253 (they carry no line IDs in this file): Chie's 'ok that's actually kind of hot' and Natsuki's 'CHIE'."
+  },
+  {
+   "ids": [
+    "c2_0253"
+   ],
+   "lines": 5,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Texts after c2_0253: 'also i cried on him' / 'NATSUKI' / 'pollen!!!!!' / 'it's april' / 'why does everyone keep saying that'; a good runner on the dojo exchange once that exchange tells the reader why April matters."
+  }
+ ],
+ "keep": [
+  {
+   "ids": [
+    "c2_0044",
+    "c2_0045",
+    "c2_0046",
+    "c2_0047"
+   ],
+   "why": "'Do you work here?' / 'I'm new.': a situation joke with a clear reaction that pays off the count and gives the second laugh the outline asks for."
+  },
+  {
+   "ids": [
+    "c2_0051"
+   ],
+   "why": "Shows him talking more than he has in months, and noticing only afterward, through his rough throat, without naming a feeling."
+  },
+  {
+   "ids": [
+    "c2_0138"
+   ],
+   "why": "'She was there before I moved.': the match's key beat in six plain words, with no explanation."
+  },
+  {
+   "ids": [
+    "c2_0196",
+    "c2_0197",
+    "c2_0198",
+    "c2_0199"
+   ],
+   "why": "Flustered reply and teasing comeback; it lets her recover from the tear and shows the pull without naming it."
+  },
+  {
+   "ids": [
+    "c2_0249"
+   ],
+   "why": "Her loneliness as a list of habits ('You laughed first… You didn't buy anything that wouldn't fit in a box'), shown, not stated."
+  }
+ ]
+}

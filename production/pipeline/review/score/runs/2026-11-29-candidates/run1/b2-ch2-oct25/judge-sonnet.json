@@ -1,0 +1,513 @@
+{
+ "findings": [
+  {
+   "ids": [
+    "c2_0008"
+   ],
+   "quote": "That's one. The manager says it about nine times a night. ... That's nine.",
+   "kind": "joke",
+   "problem": "The Lifesaver count is a dry running bit with nobody reacting, so a reader can't tell a joke was meant; 'That's nine' just sits there.",
+   "fix": "other: cut the count, or have Natsuki or Kōhei react to it once (she notices the pattern, he groans)",
+   "confidence": "medium",
+   "rests_on": "P3, P4, A21",
+   "ids_as_written": [
+    "ch02:L0011",
+    "ch02:L0012",
+    "ch02:L0052",
+    "ch02:L0053"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0009"
+   ],
+   "quote": "At seven she sends me a photo of the empty container. A minute later she sends a second one, closer up, in case I had questions.",
+   "kind": "unclear",
+   "problem": "Akane photographing the empty container on demand reads as Kōhei checking up on her; this is the same detail he already flagged.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "A54",
+   "ids_as_written": [
+    "ch02:L0013"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0299"
+   ],
+   "quote": "a sticky note on the lid in Nanoha's handwriting. It says \"Again.\"",
+   "kind": "callback",
+   "problem": "'Again.' leans on Ch1's kinpira exchange without restating it, and as a closing note it's a bare, dry beat a cold reader can't place.",
+   "fix": "restate the context",
+   "confidence": "medium",
+   "rests_on": "P5",
+   "ids_as_written": [
+    "ch02:L0062"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0064",
+    "c2_0066"
+   ],
+   "quote": "Takatsuki: \"Your hakama is tied off center.\" ... \"It has been off center for a year.\"",
+   "kind": "joke",
+   "problem": "A deadpan with no reaction, on the same knot-tying trait Natsuki just used in the restaurant scene; no delivery in text, so it reads as stiff rather than funny.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "P3, P4, A12",
+   "ids_as_written": [
+    "ch02:L0073",
+    "ch02:L0074",
+    "ch02:L0075"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0074"
+   ],
+   "quote": "Old equipment. Well loved.",
+   "kind": "no-job",
+   "problem": "An observed detail about her faded gear that does no visible job; nothing later picks it up.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "P2, A19",
+   "ids_as_written": [
+    "ch02:L0084"
+   ]
+  },
+  {
+   "ids": [
+    "ch02:L0102"
+   ],
+   "quote": "Two minutes later she's wiped the practice schedule off the whiteboard, borrowed a pair of glasses from the lost-and-found box, and picked up a shinai",
+   "kind": "unclear",
+   "problem": "'She' reads as Rika, but Natsuki is the one wearing the glasses and teaching at the board a line later.",
+   "fix": "say it plainly",
+   "confidence": "high",
+   "rests_on": "P2 (pronoun a reader can't follow)"
+  },
+  {
+   "ids": [
+    "c2_0300"
+   ],
+   "quote": "you laughed inside your men after the point. That was the part of zanshin you left out.",
+   "kind": "unclear",
+   "problem": "Natsuki did say 'No celebrating' in her zanshin explanation, so 'the part you left out' doesn't match what was said, and the setup (L0150) was dropped 60 lines earlier.",
+   "fix": "restate the context",
+   "confidence": "medium",
+   "rests_on": "P5, P2",
+   "ids_as_written": [
+    "ch02:L0215"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0163"
+   ],
+   "quote": "Pure, clean joy at having hit someone on the wrist with a stick. I understand it completely.",
+   "kind": "explains",
+   "problem": "Narration explains her joy and his reaction right after she said it herself; the stick line is a quip.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "P1, A11, A07",
+   "ids_as_written": [
+    "ch02:L0208"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0178"
+   ],
+   "quote": "Then I'm a spiritual first-year. Hand me a rag.",
+   "kind": "joke",
+   "problem": "A quip with no reaction; the scene moves straight on, so it doesn't read as a joke and adds nothing.",
+   "fix": "one line and one reply",
+   "confidence": "medium",
+   "rests_on": "P3, P4",
+   "ids_as_written": [
+    "ch02:L0224",
+    "ch02:L0225",
+    "ch02:L0226"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0179",
+    "c2_0183"
+   ],
+   "quote": "She's also, I notice, trying to beat me to the far wall. ... I go after her. Of course I go after her.",
+   "kind": "explains",
+   "problem": "Narration announces the race before she shouts 'Race you!', and 'Of course I go after her' names what the scene already shows.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "P1, A11",
+   "ids_as_written": [
+    "ch02:L0227",
+    "ch02:L0232"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0194"
+   ],
+   "quote": "Her eyes are wide and confused, like she doesn't know where it came from either.",
+   "kind": "explains",
+   "problem": "Explains the tear the illustration shows and she says out loud next line ('That's so weird').",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "P1, A56",
+   "ids_as_written": [
+    "ch02:L0243"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0057"
+   ],
+   "quote": "it takes me most of the way home to work out why. I've been talking. For an hour, about taiyaki and herons, to someone I met yesterday.",
+   "kind": "explains",
+   "problem": "The rough throat already shows it; the narration then spells out the realization.",
+   "fix": "say it plainly",
+   "confidence": "medium",
+   "rests_on": "P1, A11",
+   "ids_as_written": [
+    "ch02:L0061"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0213",
+    "c2_0219"
+   ],
+   "quote": "one of a crow on a lamppost, which looks offended. ... a bright little chain of windows.",
+   "kind": "no-job",
+   "problem": "Cute observed details (the offended crow, the train) with no job; the crow is a quippy narrator wink.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "P2, A19, A07",
+   "ids_as_written": [
+    "ch02:L0267",
+    "ch02:L0273"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0218"
+   ],
+   "quote": "It's mostly vending machines.",
+   "kind": "joke",
+   "problem": "One dry line with no reaction after a sincere moment; a reader can't tell if it's a joke or a deflection.",
+   "fix": "other: cut, or let Kōhei react with one line",
+   "confidence": "medium",
+   "rests_on": "P3, P4",
+   "ids_as_written": [
+    "ch02:L0272"
+   ]
+  },
+  {
+   "ids": [
+    "ch02:L0281",
+    "ch02:L0282"
+   ],
+   "quote": "It wasn't. She's been carrying it since the dojo, like a cup filled too full. So I say the only thing I've got.",
+   "kind": "explains",
+   "problem": "Narration explains the beat she just showed by looking hard at the river and covering ('Forget it').",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "P1, A11, A56"
+  },
+  {
+   "ids": [
+    "c2_0250",
+    "c2_0251"
+   ],
+   "quote": "it occurs to me that something's been decided, and I wasn't the one who decided it. ... It's only trash bags.",
+   "kind": "explains",
+   "problem": "Names the beat the 'That's my project' exchange already landed, then ends on a quippy button.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "P1, A07, A11",
+   "ids_as_written": [
+    "ch02:L0304",
+    "ch02:L0306"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0260"
+   ],
+   "quote": "It still worked. It always got a laugh. It just didn't get one from her.",
+   "kind": "explains",
+   "problem": "Names the feeling the six-schools lines and the practiced joke already showed.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "A11, A56",
+   "ids_as_written": [
+    "ch02:L0318"
+   ]
+  },
+  {
+   "ids": [
+    "c2_0279"
+   ],
+   "quote": "It didn't feel like it covered it, and she didn't like that.",
+   "kind": "explains",
+   "problem": "Spells out her unease right after the paragraph that shows it.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "P1, A11",
+   "ids_as_written": [
+    "ch02:L0338"
+   ]
+  }
+ ],
+ "jokes": [
+  {
+   "ids": [
+    "ch02:L0011",
+    "ch02:L0012",
+    "ch02:L0052",
+    "ch02:L0053"
+   ],
+   "lines": 4,
+   "reaction": false,
+   "verdict": "too dry",
+   "why": "Running count with no reaction on screen; a reader has to notice it is a count."
+  },
+  {
+   "ids": [
+    "ch02:L0021",
+    "ch02:L0022",
+    "ch02:L0024"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Apron tied like a hakama, he looks down and defends the knot."
+  },
+  {
+   "ids": [
+    "ch02:L0027",
+    "ch02:L0034"
+   ],
+   "lines": 8,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Kids' plate bit, classmate protests and he laughs on the floor."
+  },
+  {
+   "ids": [
+    "ch02:L0045",
+    "ch02:L0048"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Kōhei's 'Don't start' is the reaction; the taiyaki argument is glossed."
+  },
+  {
+   "ids": [
+    "ch02:L0054",
+    "ch02:L0057"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "'I'm new', the manager accepts it, Kōhei cracks up."
+  },
+  {
+   "ids": [
+    "ch02:L0073",
+    "ch02:L0074",
+    "ch02:L0075"
+   ],
+   "lines": 4,
+   "reaction": false,
+   "verdict": "too dry",
+   "why": "Takatsuki deadpan with no delivery in text and no reaction."
+  },
+  {
+   "ids": [
+    "ch02:L0090",
+    "ch02:L0093"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Kirishima: 'That was a joke.' and 'Nobody laughs' tells the reader it was one."
+  },
+  {
+   "ids": [
+    "ch02:L0101",
+    "ch02:L0122"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Rika's 'the yelling is you telling them where' and Kōhei's quick correction."
+  },
+  {
+   "ids": [
+    "ch02:L0113",
+    "ch02:L0115"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Tsuki rule, Rika's 'We're in high school!', 'So be afraid.'"
+  },
+  {
+   "ids": [
+    "ch02:L0126",
+    "ch02:L0129"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Rika's 'Ow!' and her repeat of 'There was a head.'"
+  },
+  {
+   "ids": [
+    "ch02:L0140",
+    "ch02:L0149"
+   ],
+   "lines": 10,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Visual-aid bit escalates with Rika's chant, 'before picture' and Kōhei's 'Don't draw that.' Long but it keeps moving."
+  },
+  {
+   "ids": [
+    "ch02:L0152",
+    "ch02:L0155"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Whiteboard 'From memory.' echo, Natsuki flinches."
+  },
+  {
+   "ids": [
+    "ch02:L0212",
+    "ch02:L0213"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "'Luck is not a technique', she laughs and fusses with her hakama."
+  },
+  {
+   "ids": [
+    "ch02:L0217",
+    "ch02:L0218"
+   ],
+   "lines": 2,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "'It scored.' / 'Yes.' is short, and the reader knows the wrong foot."
+  },
+  {
+   "ids": [
+    "ch02:L0224",
+    "ch02:L0226"
+   ],
+   "lines": 3,
+   "reaction": false,
+   "verdict": "flat",
+   "why": "Spiritual first-year quip, scene just moves on."
+  },
+  {
+   "ids": [
+    "ch02:L0249",
+    "ch02:L0252"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Cedar pollen / 'It's April.' / 'Late bloomers. Look it up.'"
+  },
+  {
+   "ids": [
+    "ch02:L0258",
+    "ch02:L0259"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "'Are your ears always that red?' 'No.' flustered, quick."
+  },
+  {
+   "ids": [
+    "ch02:L0272"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "too dry",
+   "why": "One line, no reply."
+  },
+  {
+   "ids": [
+    "ch02:L0289",
+    "ch02:L0295"
+   ],
+   "lines": 8,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Trash bags for fun; she waits for the rest of the joke, and the callback restates itself."
+  },
+  {
+   "ids": [
+    "ch02:L0331",
+    "ch02:L0333"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Pollen, 'it's april', 'why does everyone keep saying that' pays off the dojo joke."
+  }
+ ],
+ "keep": [
+  {
+   "ids": [
+    "ch02:L0054",
+    "ch02:L0057"
+   ],
+   "why": "'I'm new' and the manager's nod; short, earns Kōhei's second laugh."
+  },
+  {
+   "ids": [
+    "ch02:L0249",
+    "ch02:L0250",
+    "ch02:L0251",
+    "ch02:L0252"
+   ],
+   "why": "Cedar pollen cover-up: funny and shows she can't account for the tear."
+  },
+  {
+   "ids": [
+    "ch02:L0152",
+    "ch02:L0153",
+    "ch02:L0154",
+    "ch02:L0155"
+   ],
+   "why": "Kirishima's 'From memory.' lands the whiteboard gag in four lines."
+  },
+  {
+   "ids": [
+    "ch02:L0291",
+    "ch02:L0292",
+    "ch02:L0293",
+    "ch02:L0295"
+   ],
+   "why": "Trash bags and 'That's my project, then': does the scene's job, restates its callback."
+  },
+  {
+   "ids": [
+    "ch02:L0350",
+    "ch02:L0351"
+   ],
+   "why": "'The other ten she kept.' says the chapter's loneliness with no explaining."
+  }
+ ]
+}

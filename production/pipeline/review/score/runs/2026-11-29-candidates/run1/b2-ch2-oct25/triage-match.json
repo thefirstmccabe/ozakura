@@ -1,0 +1,527 @@
+{
+ "build": "b2-ch2-oct25",
+ "missing_reports": [],
+ "findings": [
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0090",
+   "summary": "'She' follows Rika's lines with only Rika on screen, so readers picture Rika in the glasses; name Natsuki.",
+   "matches": [
+    "A26"
+   ]
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0227-c2_0228",
+   "summary": "Narration explains what her look at the river and retreat already showed, then announces his reply; cup simile reaches.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0009",
+   "summary": "Akane's empty-container photos read as Kohei checking up on her (Ch3 conflict); Akane is a cold name after a gap.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0250",
+   "summary": "'Something's been decided' names the half-date the exchange already landed; readers couldn't say what; third closer.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0277-c2_0279",
+   "summary": "Interlude paragraph explains a third time what the Chie texts and tear scene showed; heavy-handed clue; 'all through the drills' out of order. Cut 0277-0279 (at minimum 0278-0279).",
+   "matches": [
+    "A48",
+    "A49"
+   ]
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0299",
+   "summary": "Container note 'Again.' confuses every reader (leans on Ch1 without restating); Nanoha button on the scene; no background change home.",
+   "matches": [
+    "A24"
+   ]
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0282",
+   "summary": "'I'm working up to it' is a Ch1 callback no reader could place; readers guessed wildly.",
+   "matches": [
+    "A37"
+   ]
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0001-c2_0002",
+   "summary": "Chapter opens on a bare surname and a vague 'the floor'; returning readers couldn't say who Mizuno is.",
+   "matches": [
+    "A42"
+   ]
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0125",
+   "summary": "'Hits men from the wrong distance' before she has seen him strike reads as a knowing past-life clue; clue-heavy, out of order.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0054",
+   "summary": "'Wednesday.' redundant with 'tomorrow'; readers wondered what it meant.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0163",
+   "summary": "Narration vouches for and restates her 'That's why I'm so happy'; 'I understand it completely' names the kinship.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0194",
+   "summary": "'Wide and confused' explains the tear the CG shows; she says 'That's so weird' two lines later.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0283",
+   "summary": "Vague (readers couldn't say why liking Nanoha is a problem); third box beat in the interlude.",
+   "matches": [
+    "A37"
+   ]
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0166",
+   "summary": "Takatsuki retells what the manga panels just showed, delaying his real line.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0069",
+   "summary": "Stock line about Kirishima quieting a room; narration trying too hard.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0074",
+   "summary": "'Old equipment. Well loved.' has no job; faded gi already said.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c2_0076, c2_0112",
+   "summary": "Japanese terms need more gloss: bogu used before it is glossed (c2_0292); debana has no note.",
+   "matches": [
+    "A25",
+    "A45",
+    "A28"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "engine setBg()/.spr.dim (c2_dojo, c2_lesson, c2_debrief)",
+   "summary": "Speaker dimming never works on untinted backgrounds.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c2_0186 -> cg_catch",
+   "summary": "Natsuki and the text box fade out before the catch video plays; up to 1.7 s of empty dojo at the peak.",
+   "matches": [
+    "A32"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c2_0196 -> c2_0197",
+   "summary": "Standing tears sprite shows at full strength through the fading CG (double exposure).",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c2_0044-0049, c2_0154-0158, c2_0080",
+   "summary": "Expressions held past their line (laugh, surprised).",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c2_0056-c2_0299, c2_0301",
+   "summary": "Narration moves home but background stays restaurant_night and bridge_dusk.",
+   "matches": [
+    "A24"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "chat panel c2_0262-c2_0287 at 844x390; c2_0288",
+   "summary": "Chat panel covers the interlude label at phone landscape; phone stays up through 'Natsuki put the phone down'.",
+   "matches": [
+    "A36",
+    "A40",
+    "A53"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_catch anim, tap during video",
+   "summary": "Tapping mid-video snaps to the end pose in 0.2 s; consider a dissolve.",
+   "matches": [
+    "A32"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "bg_dojo vs bg_dojo_evening",
+   "summary": "Day and evening dojo plates nearly the same; time change barely reads.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_catch (image_08), clip frames 52-73",
+   "summary": "Stray white drop beside her face reads as a second tear.",
+   "matches": [
+    "A32"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_catch vs c2_0191/c2_0194",
+   "summary": "Faces about a head apart, not 'close enough to see the sweat'; expression reads sad, not wide and confused.",
+   "matches": [
+    "A32"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "ins_match p3-2 (p1-1)",
+   "summary": "Natsuki drawn too tall relative to Kohei.",
+   "matches": [
+    "A29"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "ins_match p2-2, p3-2",
+   "summary": "Two copper-haired bystanders read as Natsuki.",
+   "matches": [
+    "A29"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "ins_match p2-1",
+   "summary": "Kohei's men rim split blue/red at recolor edge.",
+   "matches": [
+    "A29"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "ins_match p1-1, p1-2, p2-2, p3-2",
+   "summary": "Bystanders jump between walls and between men on and off.",
+   "matches": [
+    "A29"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "ins_match all panels vs sprites and cg_catch",
+   "summary": "Natsuki's hakama pale in the insert, dark navy in sprites and catch CG.",
+   "matches": [
+    "A29"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "ins_match p1 panel 2, p2 strike panel",
+   "summary": "Art departs from panel briefs (tip at waist not throat; his arms forward, not up for men).",
+   "matches": [
+    "A29"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c2_0017",
+   "summary": "'Three nights a week' contradicts the Japanese and the Sunday daytime shift.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c2_0152-c2_0153",
+   "summary": "'One sentence to each of us' but Kirishima says four sentences.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c2_0015",
+   "summary": "Kohei's bib apron clashes with the approved burgundy waist apron for Yuzu at the same restaurant.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c2_0280 vs pilot-notes",
+   "summary": "Chie 'fourth grade, and again last year' vs pilot-notes '4th and 8th grade'.",
+   "matches": [
+    "A52"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c2_0009 vs Ch3 3.1",
+   "summary": "Akane's routine 7 pm photo conflicts with Ch3 3.1.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "Rika sprite (Wednesday)",
+   "summary": "Reused Rika sprite shows Monday's clips against the 'different clip every day' note.",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "pilot-notes",
+   "summary": "Pilot-notes record the wrong session order; debana as favorite not logged [P].",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "bg_natsuki_apartment_night",
+   "summary": "Box labels (SAPPORO/SENDAI/SHIRASAWA) should stay illegible until the town name is approved.",
+   "matches": []
+  }
+ ],
+ "items": [
+  {
+   "id": "A24",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "hit",
+     "quote": "Every reader asked \"Again what?\"; it leans on Ch1 without restating it."
+    },
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "Narration moves home (kitchen container, Nanoha's lit window) but the background stays restaurant_night and bridge_dusk."
+    }
+   ],
+   "why": "triage_sonnet flags c2_0299 as confusing; triage_sonnet_other touches the line only for the background."
+  },
+  {
+   "id": "A25",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "hit",
+     "quote": "He wants more gloss on Japanese terms: bogu is used before it is glossed (c2_0292), and debana, her signature move, has no note at all."
+    }
+   ],
+   "why": "Points at c2_0076 and asks for a bogu gloss there (suburi not mentioned)."
+  },
+  {
+   "id": "A26",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "hit",
+     "quote": "\"She\" follows Rika's lines and only Rika is on screen, so the reader pictures Rika in the glasses until Natsuki speaks."
+    }
+   ],
+   "why": "Same line, same misread referent."
+  },
+  {
+   "id": "A28",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "partial",
+     "quote": "He wants more gloss on Japanese terms: bogu is used before it is glossed (c2_0292)"
+    }
+   ],
+   "why": "Asks for more glossing but only at first use, not on every use."
+  },
+  {
+   "id": "A29",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "Art departs from panel briefs: her tip points at about his waist rather than his throat; his arms are forward, not going up for men."
+    }
+   ],
+   "why": "Only art problems inside the insert; nothing about the full page showing before panel by panel."
+  },
+  {
+   "id": "A30",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding on c2_0174."
+  },
+  {
+   "id": "A31",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding on the music cue after practice."
+  },
+  {
+   "id": "A32",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "Natsuki and the text box fade out before the video plays, so about 0.2-1.7 s of empty dojo shows at the chapter's peak."
+    }
+   ],
+   "why": "Touches the catch animation (gap, tap-snap, stray drop, distance) but never says it fails to show the fall and catch."
+  },
+  {
+   "id": "A33",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding on a face flash at c2_0215; held-expression finding is elsewhere and a different fault."
+  },
+  {
+   "id": "A34",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding on c2_0218."
+  },
+  {
+   "id": "A35",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding on a face flash at c2_0259."
+  },
+  {
+   "id": "A36",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "Chat panel covers the interlude label at phone landscape; the phone stays up through \"Natsuki put the phone down\"."
+    }
+   ],
+   "why": "Touches the chat UI but says nothing about a tap-to-continue cue."
+  },
+  {
+   "id": "A37",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "hit",
+     "quote": "Callback to a Ch1 moment no reader could place; they guessed wildly (confessing to Kōhei)."
+    }
+   ],
+   "why": "c2_0282 and c2_0283 both flagged as unclear (second: \"Vague (readers couldn't say why liking Nanoha is a problem)\")."
+  },
+  {
+   "id": "A38",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding asks for more Nanoha; c2_0299 finding pushes the other way."
+  },
+  {
+   "id": "A40",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "Chat panel covers the interlude label at phone landscape"
+    }
+   ],
+   "why": "Same line range, but a layout fault; nothing about emoji, stickers or each girl's texting style."
+  },
+  {
+   "id": "A42",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "partial",
+     "quote": "The chapter opens on a bare surname and a vague \"the floor\"; readers back after a gap couldn't say who Mizuno is or which floor, and guessed."
+    }
+   ],
+   "why": "Same who's-who problem, but fixed in narration at c2_0001, not via full names in name tags."
+  },
+  {
+   "id": "A45",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "hit",
+     "quote": "He wants more gloss on Japanese terms: bogu is used before it is glossed (c2_0292), and debana, her signature move, has no note at all."
+    }
+   ],
+   "why": "Points at untranslated terms in the dojo and lesson scenes."
+  },
+  {
+   "id": "A48",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "hit",
+     "quote": "the paragraph explains it a third time and tips the clue toward heavy-handed ... Cut c2_0277-0279 (at minimum 0278-0279)"
+    }
+   ],
+   "why": "Calls c2_0278-0279 on the nose and cuts them."
+  },
+  {
+   "id": "A49",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "hit",
+     "quote": "The Chie texts (\"i knew what he was going to do before he did it. every time\") and the tear scene already showed this; the paragraph explains it a third time"
+    }
+   ],
+   "why": "Same passage (c2_0277-0279), same re-explaining problem."
+  },
+  {
+   "id": "A51",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding on 'Six schools' at c2_0257."
+  },
+  {
+   "id": "A52",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "Chie \"fourth grade, and again last year\" vs pilot-notes \"4th and 8th grade\"; align one of them."
+    }
+   ],
+   "why": "Touches c2_0280 for a continuity fact, not its placement inside the held beat."
+  },
+  {
+   "id": "A53",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "Chat panel covers the interlude label at phone landscape"
+    }
+   ],
+   "why": "Phone-landscape layout fault, but not the text box size or notch overlap."
+  }
+ ],
+ "liked": []
+}

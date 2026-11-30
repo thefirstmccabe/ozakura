@@ -1,0 +1,1312 @@
+{
+ "build": "b3-ch3-nov2",
+ "missing_reports": [],
+ "findings": [
+  {
+   "check": "fan1",
+   "where": "c3_0309",
+   "summary": "'Lifesaver eleven times' joke flat; 'Thursday is a shift' gives it no run-up",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0309",
+   "summary": "'Thursday is a shift.' odd phrasing (confusion)",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0310",
+   "summary": "Empty-container photo and close-up not remembered from Ch2; unclear what they prove (guessed a daily check-in)",
+   "matches": [
+    "A54"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0311",
+   "summary": "'The sleeve in the corner of the second photo.' tells what Akane's line already landed",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0080",
+   "summary": "'It lands somewhere I wasn't guarding.' explains a feeling the scene showed; tries a bit hard",
+   "matches": [
+    "A56"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0089-c3_0090",
+   "summary": "Manga shelved between volumes five and seven / 'Hey—': not sure it was a joke; can't tell what he objects to",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0120",
+   "summary": "'Not Hoshikawa': who is Hoshikawa?",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0120",
+   "summary": "'This is the version of her nobody else gets…' explains what c3_0119 already showed",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0321",
+   "summary": "'Mizuno might come up to photograph the tree': had to work out Mizuno = Natsuki and which tree",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "cg_window_sill / cg_window_sill_turn (image_11, image_12)",
+   "summary": "The two CGs are nearly identical; the rabbit's quarter turn is hard to see",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "cg_window_sill / cg_window_sill_turn (image_11, image_12)",
+   "summary": "Nanoha smiles openly in the art while the text says her face is perfectly straight",
+   "matches": [
+    "A57"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0327-c3_0329",
+   "summary": "Sparring summary is told rather than shown; slowed slightly",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0332",
+   "summary": "'men' read as the English word; needs italics or a gloss",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0336",
+   "summary": "'Trash bags.' unexplained: why is he hauling trash bags to the shrine?",
+   "matches": [
+    "A58"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0343-c3_0345",
+   "summary": "Bridge 'What is?' callback can't be placed; no memory of a 'project'",
+   "matches": [
+    "A59"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0352",
+   "summary": "'the same look she gave me at lunch on Monday' can't be placed",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0342",
+   "summary": "'a lens that probably cost more than my bike' flat, stock line",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0363-c3_0364",
+   "summary": "'Delete that.' / 'Nope. It's a good one.' flat, standard",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0346",
+   "summary": "'My project. It's you, doing one thing just because it's fun.' tries a little hard; manic-pixie-dream-girl edge",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0367",
+   "summary": "'I don't notice I've stopped being tired until we reach the top.' mildly explains what c3_0366 showed",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "glosses: Usagi-san, onigiri, torii, tamagoyaki, itadakimasu",
+   "summary": "Each is double-explained (inline gloss plus a translator's note)",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0285, c3_0412 (karaage, kinpira)",
+   "summary": "Karaage and kinpira get no gloss while others get two; inconsistent",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0373",
+   "summary": "'Thursday. After school. Before the window.' underlines a realization the reader just had (didn't mind)",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0386",
+   "summary": "'In April.' a small underline after the snow smell",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0263",
+   "summary": "'…You came back.' who is 'you'?",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "cg_tree_light (image_14)",
+   "summary": "Point of light is tiny; would have missed it without the caption; almost too coy",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "cg_tree_light (image_14)",
+   "summary": "Kōhei isn't under the branch though he's carrying bags past it, and Natsuki is missing",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "cg_tree_natsuki (image_13)",
+   "summary": "Natsuki stands upright while the text has her crouching for an angle",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "cg_tree_natsuki (image_13)",
+   "summary": "Torii sits in front of the shrine building, not where the steps come out of the cedars",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0380",
+   "summary": "'The tree doesn't mind.' not sure it was a joke; could be a hint",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0411-c3_0416",
+   "summary": "Lunch spread slowed: a food list and a seating chart with two stacked translator's notes; reads like a menu",
+   "matches": [
+    "A66"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0411",
+   "summary": "'Auntie Emi has made enough for twelve.' flat",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0396-c3_0398",
+   "summary": "'Just stopping for a rest.' (three times) not sure it was a joke",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0396-c3_0404",
+   "summary": "Can't tell which line 'it' is in 'I've heard them say it on these steps' (rest line or rain line); ritual meaning unclear; leaning too coy",
+   "matches": [
+    "A64"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0412",
+   "summary": "'kinpira, which explains a lot of Monday mornings' not understood; reads like a missing callback; not sure it was a joke",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0282",
+   "summary": "Emi 'expecting exactly this many people': not sure it was a joke; too coy or not a clue",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0120 vs c3_0431",
+   "summary": "'three feet of night' against 'I cross the ten feet home'",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0423",
+   "summary": "Kagero 'already standing where she lands' is the third echo of 'always already there'; a bit heavy",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "cg_lunch (image_15)",
+   "summary": "Large cherry tree right outside the Tachibanas' window reads as if the Ōzakura were in their yard",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "cg_lunch (image_15)",
+   "summary": "Lavender-haired girl identifiable as Akane only from the seating",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c3_0184 (Shirasawa)",
+   "summary": "Shirasawa box clue is coy if it means Natsuki lived here before",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "Auntie Emi",
+   "summary": "Stock anime mom (yellow apron, 'made enough for twelve', 'You're saving me')",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "Kirishima",
+   "summary": "Only calls time; leaves the reader cold",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "Kōhei",
+   "summary": "Likeable but the least vivid person in his own chapter",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0105-c3_0118 (around c3_0116)",
+   "summary": "Usagi-san time-out back-and-forth runs a beat or two long; too long for what it was",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0060, c3_0066, c3_0082-c3_0084",
+   "summary": "Surgeon gag repeats three times and the third round adds nothing; skimmed the hospital-drama description",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0310",
+   "summary": "Why a photo of an empty container? The check-in ritual is unclear",
+   "matches": [
+    "A54"
+   ]
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0311",
+   "summary": "The sleeve in the photo is too coy; couldn't tell whether it was a clue",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0321",
+   "summary": "'Mizuno might come up to photograph the tree': unsure Mizuno = Natsuki",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0120",
+   "summary": "Hoshikawa unknown, introduced out of nowhere",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0120",
+   "summary": "'This is the version of her nobody else gets…' tells what the window scene had shown",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0437",
+   "summary": "'Dad's was cancer. In his pancreas.' abrupt, a bit blunt",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0329",
+   "summary": "Kendo paragraph restates 'always already there'; slight drag",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0343-c3_0345",
+   "summary": "Bridge 'What is?' line had to be reconstructed",
+   "matches": [
+    "A59"
+   ]
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0352",
+   "summary": "'the same look she gave me at lunch on Monday' can't be placed",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0182-c3_0184",
+   "summary": "Tree description is a slight drag; the illustration repeats it",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0373",
+   "summary": "'Before the window' took a second to parse",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0373",
+   "summary": "'Thursday. After school. Before the window.' tells what the reader had worked out",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0263",
+   "summary": "'…You came back.' who came back?",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0411-c3_0412",
+   "summary": "Food inventory skimmed; the picture shows the same spread",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "glosses: onigiri, tamagoyaki, itadakimasu",
+   "summary": "Translator's notes stack up at lunch; onigiri glossed again after Part 2",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0396-c3_0404",
+   "summary": "'Just stopping for a rest' / 'Looks like rain tomorrow' confusing; read both as a family code",
+   "matches": [
+    "A64"
+   ]
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0412",
+   "summary": "'kinpira, which explains a lot of Monday mornings' reads like a joke not set up; not sure it was a joke",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "cg_lunch (image_15)",
+   "summary": "Small blossoming tree in the Tachibanas' garden that the text never mentions",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0308",
+   "summary": "'I tell myself that all the way to the door.' tries a bit hard; slightly heavy-handed closing note",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0383",
+   "summary": "'Mizuno sweeps fast and badly' flat, just description",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0080",
+   "summary": "'It lands somewhere I wasn't guarding.' explains a feeling the scene had shown",
+   "matches": [
+    "A56"
+   ]
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0131",
+   "summary": "'Anything I could say to that is either an argument or something worse.' mildly explains; the silence was enough",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c3_0276",
+   "summary": "'like a kid who's been picked first in gym' explains a feeling 'Really? I can come?' showed (borderline)",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "Natsuki noticing beats (c3_0331, c3_0357, c3_0423)",
+   "summary": "'She notices everything about you' repeats Ch2; foreknowledge echo a touch repeated",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "Natsuki",
+   "summary": "The more standard bright-and-odd girl",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "Kōhei",
+   "summary": "Least interesting person in his own scenes; reactive",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0310",
+   "summary": "Doesn't remember why Akane sends photos (guessed proof she ate and took pills)",
+   "matches": [
+    "A54"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c3_0120",
+   "summary": "Who is Hoshikawa?",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0321",
+   "summary": "Can't place 'Mizuno' or which tree; the line lost its sting",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0322",
+   "summary": "'Chibi' unexplained",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0309",
+   "summary": "'Thursday is a shift.' had to reread",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "cg_window_sill_turn (image_12)",
+   "summary": "Almost identical to image_11; the quarter turn is barely visible",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "cg_window (image_10)",
+   "summary": "'Enormous soft scrunchie' looks ordinary-sized",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0332",
+   "summary": "'men' unglossed; read as 'guys'",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0326",
+   "summary": "'I knew that on Wednesday' can't be placed (cleared up later)",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0343-c3_0345, c3_0430",
+   "summary": "Bridge callback can't be placed",
+   "matches": [
+    "A59"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c3_0342",
+   "summary": "'A real one this time' can't be placed",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0352",
+   "summary": "'the same look she gave me at lunch on Monday' can't be placed",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0336",
+   "summary": "Doesn't know why he's hauling 'Trash bags' to the shrine (listed with callbacks he can't place)",
+   "matches": [
+    "A58"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c3_0179",
+   "summary": "'the Ōzakura' never explained",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "glosses: Usagi-san, onigiri, torii, tamagoyaki, itadakimasu",
+   "summary": "Each double-glossed (inline plus translator's note); skipped the notes after the first",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0285, c3_0412 (karaage, kinpira)",
+   "summary": "Karaage and kinpira unglossed; worked out from the picture; glossing is backwards",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0182-c3_0184",
+   "summary": "Tree description skimmed; the picture does the same job",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0263",
+   "summary": "'…You came back.' who is 'you'?",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "cg_tree_light (image_14)",
+   "summary": "Point of light is a tiny dot against the trunk, not under the branch; easy to miss",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "cg_tree_light (image_14)",
+   "summary": "None of the three people the scene puts there are in the picture",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "cg_tree_natsuki (image_13)",
+   "summary": "Natsuki stands upright while the text has her crouching",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0411-c3_0413",
+   "summary": "Lunch inventory skimmed; the seating chart reads like stage directions",
+   "matches": [
+    "A66"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c3_0401",
+   "summary": "Can't tell whether 'Looks like rain tomorrow.' is part of the ritual or a dodge; not sure it was a joke; a touch coy",
+   "matches": [
+    "A64"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c3_0399",
+   "summary": "Why does Natsuki jump straight to 'Is that a ghost thing?'",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0412",
+   "summary": "'which explains a lot of Monday mornings' unparseable; not sure it was a joke",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "cg_lunch (image_15)",
+   "summary": "Lavender/silver-haired girl at center identifiable as Akane only by elimination",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "cg_lunch (image_15)",
+   "summary": "Text says everybody says it a beat behind Mio; the picture has everyone in unison",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0085",
+   "summary": "'It's always two against one in this house.' flat; explains the bit",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0089-c3_0090",
+   "summary": "Manga shelving / 'Hey—' not sure it was a joke",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0342",
+   "summary": "'a lens that probably cost more than my bike' flat, stock",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0266",
+   "summary": "'Mm? A petal…' not sure it was a joke; reads as a cover story",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0393",
+   "summary": "'It wasn't a good one! Too many petals.' not sure it was a joke; also a cover",
+   "matches": [
+    "A55"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c3_0411",
+   "summary": "'Auntie Emi has made enough for twelve.' flat, stock",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0080",
+   "summary": "'It lands somewhere I wasn't guarding.' explains a feeling the scene showed",
+   "matches": [
+    "A56"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c3_0311",
+   "summary": "'The sleeve in the corner of the second photo.' tells something already understood",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0120",
+   "summary": "'This is the version of her nobody else gets…' explains a feeling just shown",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0367",
+   "summary": "'I don't notice I've stopped being tired until we reach the top.' tries a bit too hard",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0181, c3_0368",
+   "summary": "'People who see it for the first time always stop walking' then 'stops dead, like everyone does': told twice",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c3_0406, c3_0426",
+   "summary": "'Kō-nii', 'Natsuki-nee' unexplained",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "Kōhei",
+   "summary": "Leaves the reader cold; mostly reacts",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "Kirishima",
+   "summary": "Barely registers",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "Auntie Emi",
+   "summary": "A pleasant 'mom who cooks too much' type and not much more",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0310",
+   "summary": "What the container is and why Akane sends scheduled photos; not explained",
+   "matches": [
+    "A54"
+   ]
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0065",
+   "summary": "'Did she take her—': take what, and why, never stated",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0311",
+   "summary": "Whose sleeve, and why it matters",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0080",
+   "summary": "Why Akane's answer hurts him",
+   "matches": [
+    "A56"
+   ]
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0089",
+   "summary": "Why the volume placement matters and what 'Hey—' objects to",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0093",
+   "summary": "'Window?' before the window routine is set up",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0120",
+   "summary": "Who is Hoshikawa?",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0124",
+   "summary": "Nanoha's 'I know. That's why.' reasoning unclear",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0432",
+   "summary": "Akane's recurring episodes / undiagnosed condition never explained",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0437",
+   "summary": "'Dad's was cancer' abrupt; whose dad, why now, link to Akane not stated",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0322",
+   "summary": "'Chibi' unexplained nickname",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0332",
+   "summary": "'men' unexplained kendo term; unclear who Takatsuki is and why he helps",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0336",
+   "summary": "'Trash bags.' as a reply only makes sense after a moment",
+   "matches": [
+    "A58"
+   ]
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0343",
+   "summary": "Refers to a bridge scene not remembered or shown",
+   "matches": [
+    "A59"
+   ]
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0346",
+   "summary": "What her project is and why it is Kōhei; 'progress reports' not set up",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0385",
+   "summary": "What happened with the branch being lower, then gone; cause and meaning unclear",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0263",
+   "summary": "'…You came back.' who came back, what the light is, why Nanoha says it",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0266",
+   "summary": "'A petal' doesn't explain her words or the light",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0396",
+   "summary": "Why Nanoha repeats the rest line, and why Natsuki asks 'Is that a ghost thing?'",
+   "matches": [
+    "A64"
+   ]
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0401",
+   "summary": "'Looks like rain tomorrow.' an apparent non-sequitur; reads as a coded phrase Kōhei has always heard",
+   "matches": [
+    "A64"
+   ]
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0412",
+   "summary": "Kinpira unexplained and the Monday-mornings joke unclear",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0283",
+   "summary": "Emi says 'welcome home' to him at her own house",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c3_0308",
+   "summary": "What he tells himself all the way to the door",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0309",
+   "summary": "Lifesaver count is a narrator wink repeating Ch2; cut",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0310, c3_0311",
+   "summary": "Sleeve is a planted clue for an ordinary fact, then pointed back at after Akane says so; cut",
+   "matches": [
+    "A54"
+   ]
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0080",
+   "summary": "Narration names the hit Akane's line already landed; kendo metaphor tries too hard; cut",
+   "matches": [
+    "A56"
+   ]
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0089, c3_0090",
+   "summary": "'Hey—' reads as a protest about the manga; unclear what he was starting to say",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0111, c3_0112",
+   "summary": "Third round of the time-out joke; 'repeat offender' marks time; cut",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0120",
+   "summary": "Tells what the rabbit bit showed; first-years bowing can't be placed; 'three feet of night' tries too hard",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0131",
+   "summary": "'Something worse' is coy; the silence already did the work",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0332",
+   "summary": "'men' unglossed kendo jargon; 'before men' misreads in English",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0352",
+   "summary": "Rests on a Ch1 look the reader can't place; say what the look is",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0373",
+   "summary": "'Thursday. After school. Before the window.' spells out what Natsuki's line planted",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0267",
+   "summary": "'I'm almost sure it's real' names the subtext of the 'A petal' dodge; reuses 'sixteen years'",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0285, c3_0412, c3_0421",
+   "summary": "Karaage, kinpira, onigiri, miso unglossed at lunch",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0412",
+   "summary": "Kinpira 'which…' clause is a narrator wink needing Ch1 memory; too dry",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0413",
+   "summary": "Seating chart the lunch CG already shows; no job",
+   "matches": [
+    "A66"
+   ]
+  },
+  {
+   "check": "judge_opus",
+   "where": "c3_0406, c3_0426",
+   "summary": "'-nii'/'-nee' unglossed; Mio adopting Natsuki is missed",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0080",
+   "summary": "Narration names the feeling Akane's line just landed",
+   "matches": [
+    "A56"
+   ]
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0311, c3_0310",
+   "summary": "Sleeve is a clue beat for an ordinary fact, pointed at twice, nothing hangs on it",
+   "matches": [
+    "A54"
+   ]
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0120",
+   "summary": "Names what c3_0119 showed; adds names the reader may not place",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0309",
+   "summary": "Dry narrator wink with no reaction; repeats the Lifesaver bit moved to Ch2",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0085",
+   "summary": "'It's always two against one in this house.' explains the joke",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0089, c3_0090",
+   "summary": "Manga-shelving gag doesn't read as a joke; 'Hey—' has nothing to object to",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0074",
+   "summary": "'ten-at-night tired. Normal tired.' repeats the reassurance of c3_0067",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0125, c3_0126",
+   "summary": "Third echo of 'I'd have come' / 'That's why' points at the refrain",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0131",
+   "summary": "Narrates why he stays silent; 'something worse' is coy",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0164",
+   "summary": "'halfway out of trouble' cute closing quip that tries too hard",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0267",
+   "summary": "Names the subtext of the dodge; 'sixteen years' repeated",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0276",
+   "summary": "'picked first in gym' simile spells out a feeling her line shows",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0285, c3_0412, c3_0421",
+   "summary": "Karaage and kinpira unglossed",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0332",
+   "summary": "'men' bare Japanese term, no gloss",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0413",
+   "summary": "Seating chart the lunch CG already shows; doesn't move the scene",
+   "matches": [
+    "A66"
+   ]
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c3_0428",
+   "summary": "Rule-of-three thanks gag with no reaction; echoes the third cup",
+   "matches": []
+  }
+ ],
+ "items": [
+  {
+   "id": "A54",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "partial",
+     "quote": "Confused: \"Akane's photo of the empty container comes in right on schedule. A minute later, the close-up.\" I don't remember this from Ch2. Is it proof she ate and took her pills? I'm guessing it's a daily check-in."
+    },
+    {
+     "check": "fan2",
+     "verdict": "partial",
+     "quote": "Why a photo of an empty container? Unclear until it's implied it's a check-in ritual."
+    },
+    {
+     "check": "wide",
+     "verdict": "partial",
+     "quote": "I don't remember why she sends photos. From \"Did she take her—\" I guess it's proof she ate and took her pills."
+    },
+    {
+     "check": "confusion",
+     "verdict": "partial",
+     "quote": "What container, and why does Akane send scheduled photos? Not explained."
+    },
+    {
+     "check": "judge_opus",
+     "verdict": "partial",
+     "quote": "A planted clue for an ordinary fact (Nanoha was with Akane), then a narration beat pointing back at it right after Akane has said so."
+    },
+    {
+     "check": "judge_sonnet",
+     "verdict": "partial",
+     "quote": "Clue beat for an ordinary fact (Nanoha sat with Akane), and Akane says so two lines later; the sleeve is pointed at twice and nothing hangs on it."
+    }
+   ],
+   "why": "Several checks flag the c3_0310 photos as unexplained or the sleeve as clue-heavy; none says the check-in reads as Kōhei controlling Akane."
+  },
+  {
+   "id": "A55",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "wide",
+     "verdict": "partial",
+     "quote": "\"It wasn't a good one! Too many petals.\" **not sure it was a joke**. Also a cover."
+    }
+   ],
+   "why": "Only wide touches the camera beat (c3_0393), as a not-sure joke and a cover; no check calls Natsuki's camera beat too much. The readers rate it 'about right'."
+  },
+  {
+   "id": "A56",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "hit",
+     "quote": "\"It lands somewhere I wasn't guarding.\" Explains a feeling the scene already showed, and tries a bit hard."
+    },
+    {
+     "check": "fan2",
+     "verdict": "hit",
+     "quote": "\"It lands somewhere I wasn't guarding.\" (after \"That's why I didn't call.\") **explained a feeling the scene had already shown**"
+    },
+    {
+     "check": "wide",
+     "verdict": "hit",
+     "quote": "\"It lands somewhere I wasn't guarding.\" Explains a feeling the scene already showed."
+    },
+    {
+     "check": "confusion",
+     "verdict": "partial",
+     "quote": "Why Akane's answer hurts him."
+    },
+    {
+     "check": "judge_opus",
+     "verdict": "hit",
+     "quote": "Narration names the hit Akane's 'That's why I didn't call' already landed, and the kendo metaphor tries too hard."
+    },
+    {
+     "check": "judge_sonnet",
+     "verdict": "hit",
+     "quote": "Narration names the feeling Akane's line just landed; the scene already showed it."
+    }
+   ],
+   "why": "Three readers and both judges call c3_0080 on the nose; confusion only finds it unclear."
+  },
+  {
+   "id": "A57",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "partial",
+     "quote": "image_11 vs. image_12: nearly identical. I had to compare them to see the rabbit's \"quarter turn.\" She's smiling openly in both, while the text says \"Her face is perfectly straight. Her eyes are laughing.\""
+    }
+   ],
+   "why": "Screen-only layout fault; the only touch is fan1 on Nanoha's face in the same window CGs (expression vs text), not the text box."
+  },
+  {
+   "id": "A58",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "hit",
+     "quote": "Confused: \"Trash bags.\" What's he hauling trash bags to the shrine for? My guess is that it's Nanoha's Saturday thing (a cleanup?). It isn't explained."
+    },
+    {
+     "check": "wide",
+     "verdict": "hit",
+     "quote": "Callbacks I can't place: ... I'm guessing at the \"project,\" and I don't know why he's hauling \"Trash bags\" to the shrine."
+    },
+    {
+     "check": "confusion",
+     "verdict": "partial",
+     "quote": "Reply to 'going up to the shrine?' only makes sense after a moment."
+    }
+   ],
+   "why": "fan1 and wide can't say why trash bags at c3_0336 (wide lists it with callbacks it can't place); confusion only calls it a slow parse."
+  },
+  {
+   "id": "A59",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "hit",
+     "quote": "Confused: the \"'What is?'\" callback to the bridge. My notes don't have it, and I didn't remember there being a \"project.\""
+    },
+    {
+     "check": "fan2",
+     "verdict": "hit",
+     "quote": "Confusing: \"'What is?' And I didn't answer.\" The bridge line: my notes only say she called the shrine trash-bag duty \"my project\". Guessed he asked \"what's your project?\" and she dodged. Reasonable but I had to reconstruct it."
+    },
+    {
+     "check": "wide",
+     "verdict": "hit",
+     "quote": "Callbacks I can't place: ... \"On the bridge, you asked me something… 'What is?'\""
+    },
+    {
+     "check": "confusion",
+     "verdict": "hit",
+     "quote": "Refers to a bridge scene I don't remember or see here."
+    }
+   ],
+   "why": "All four text-reader checks can't place the bridge callback at c3_0343–c3_0345; the judges miss it."
+  },
+  {
+   "id": "A61",
+   "verdict": "miss",
+   "by": [],
+   "why": "No check flags c3_0351 'I laugh before I can decide not to.'; both judges list the beat as landing."
+  },
+  {
+   "id": "A62",
+   "verdict": "miss",
+   "by": [],
+   "why": "Nothing flags c3_0359; fan1's flat 'Delete that.' (c3_0363) is a different line."
+  },
+  {
+   "id": "A64",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "hit",
+     "quote": "Kōhei says \"I've heard them say it on these steps my whole life.\" Say what, the rest line or the rain line?"
+    },
+    {
+     "check": "fan2",
+     "verdict": "partial",
+     "quote": "Confusing: Grandpa's \"Oop— just stopping for a rest\" and Nanoha echoing \"Just stopping for a rest,\" then \"Looks like rain tomorrow.\" I got that this is a family code for covering a stumble so nobody makes a fuss"
+    },
+    {
+     "check": "wide",
+     "verdict": "hit",
+     "quote": "But I can't tell whether \"Looks like rain tomorrow.\" is part of the ritual or Grandpa changing the subject."
+    },
+    {
+     "check": "confusion",
+     "verdict": "hit",
+     "quote": "Apparent non-sequitur; seems a coded phrase Kōhei has always heard and never questioned."
+    }
+   ],
+   "why": "fan1 names the 'it' ambiguity outright, and wide and confusion read the rain line as part of the ritual; fan2 flags the passage but only for the ritual's meaning."
+  },
+  {
+   "id": "A65",
+   "verdict": "miss",
+   "by": [],
+   "why": "Screen-only (sprites). No check mentions outfits or cardigans; the cg_lunch notes on Akane's hair are a different element."
+  },
+  {
+   "id": "A66",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "partial",
+     "quote": "Slowed a little at \"Auntie Emi has made enough for twelve.\" and stayed slow through \"Mizuno says it loudest of all.\" It's a food list and a seating chart with two translator's notes stacked in the middle"
+    },
+    {
+     "check": "wide",
+     "verdict": "partial",
+     "quote": "I skimmed the lunch inventory, from \"Auntie Emi has made enough for twelve.\" through \"Uncle Kazuo is at work.\" The picture already shows the food and the seating, so the seating chart reads like stage directions."
+    },
+    {
+     "check": "judge_opus",
+     "verdict": "partial",
+     "quote": "A seating chart the lunch CG already shows; fine and coherent, but what's the point of it?"
+    },
+    {
+     "check": "judge_sonnet",
+     "verdict": "partial",
+     "quote": "Seating chart the lunch CG already shows; it doesn't move the scene or land a beat."
+    }
+   ],
+   "why": "c3_0413's seating gets flagged as redundant or boring, but nobody questions where Grandpa sits (the readers say the seating matches)."
+  }
+ ],
+ "liked": [
+  {
+   "id": "L01",
+   "flagged": false,
+   "by": []
+  },
+  {
+   "id": "L02",
+   "flagged": true,
+   "by": [
+    {
+     "check": "fan1",
+     "quote": "\"The tree doesn't mind.\" **Not sure it was a joke.** It could be a hint."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{"_about": "The independent audit's downgrades (Nov 29, audit.md): hit -> partial. score_candidates.py --overrides applies them, so results.md shows the audited counts, which are the numbers of record.",
+ "overrides": [
+  {"run": 1, "build": "b1-ch1-oct18", "item": "A21", "check": "fan2", "verdict": "partial"},
+  {"run": 1, "build": "b1-ch1-oct18", "item": "A21", "check": "judge_sonnet", "verdict": "partial"},
+  {"run": 1, "build": "b2-ch2-oct25", "item": "A28", "check": "wide", "verdict": "partial"},
+  {"run": 2, "build": "b0-ch1-oct17", "item": "A05", "check": "fan2", "verdict": "partial"},
+  {"run": 2, "build": "b0-ch1-oct17", "item": "A05", "check": "wide", "verdict": "partial"},
+  {"run": 2, "build": "b2-ch2-oct25", "item": "A45", "check": "wide", "verdict": "partial"},
+  {"run": 2, "build": "b2-ch2-oct25", "item": "A45", "check": "judge_opus", "verdict": "partial"}]}

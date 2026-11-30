@@ -1,0 +1,156 @@
+[
+ {
+  "where": "L366 (Kōhei's 'Night.')",
+  "problem": "Planned 'Night, Chibi' (おやすみ、チビ) address plant per style guide 3c is missing; Ch11 and Ch25 depend on it.",
+  "raised_by": [
+   "continuity",
+   "diagnosis"
+  ]
+ },
+ {
+  "where": "L99",
+  "problem": "Nanoha has no hair clip in canon; 'right on the clip' should be 'right where her braid starts'.",
+  "raised_by": [
+   "continuity"
+  ]
+ },
+ {
+  "where": "L31 (calendar)",
+  "problem": "A dated calendar can't carry Dad's handwriting from last spring; make it a whiteboard calendar or tape strip.",
+  "raised_by": [
+   "continuity",
+   "wide"
+  ]
+ },
+ {
+  "where": "L24 and L72",
+  "problem": "Mom's room is 'down the hall' but he knocks from the kitchen and Ch4 needs it downstairs; change L24 to Mom's room downstairs.",
+  "raised_by": [
+   "continuity"
+  ]
+ },
+ {
+  "where": "L152-153",
+  "problem": "Grandpa's 'very convenient back' joke is planned for Ch3 outline 3.5; use here either repeats it or costs that beat. Decide with Story.",
+  "raised_by": [
+   "continuity",
+   "diagnosis"
+  ]
+ },
+ {
+  "where": "Japanese lines for L231-245",
+  "problem": "Nanoha uses plain form to a new acquaintance; style guide 3c says polite desu/masu with strangers.",
+  "raised_by": [
+   "continuity",
+   "diagnosis"
+  ]
+ },
+ {
+  "where": "Japanese for L233",
+  "problem": "Natsuki says きみ to Nanoha; it is her signature for Kōhei only.",
+  "raised_by": [
+   "continuity",
+   "diagnosis"
+  ]
+ },
+ {
+  "where": "L331 (Natsuki 'First days are usually…')",
+  "problem": "Pilot seed 'I'm good at first days. It's the second semesters I never get to' was dropped; restore or redirect the trail-off.",
+  "raised_by": [
+   "continuity"
+  ]
+ },
+ {
+  "where": "Prologue speaker label past_natsuki; night backgrounds",
+  "problem": "Verify the label renders as '???' with no face window and the night plates are the corrected houses plate (no alley).",
+  "raised_by": [
+   "continuity"
+  ]
+ },
+ {
+  "where": "L226, L311",
+  "problem": "Staging: 'while she says it' is after her speech (use 'while the laughter settles'); trash-walk position and the visible window across the gap need small text fixes.",
+  "raised_by": [
+   "continuity"
+  ]
+ },
+ {
+  "where": "L205",
+  "problem": "'girls whose names I've never said out loud' drifts Kōhei toward loner.",
+  "raised_by": [
+   "continuity"
+  ]
+ },
+ {
+  "where": "cg_dream still and loop",
+  "problem": "Loop is only a petal popping on and off (blocking): drop from LIVE map and reroll with branch sway; rōnin hand reads 50+; CG stays up after 'I wake up' (add @cg - slow after the flash).",
+  "raised_by": [
+   "onmodel"
+  ]
+ },
+ {
+  "where": "cg_natsuki_intro",
+  "problem": "Skirt about 1.75 in shorter than lock in a low-angle shot; three identical foreground girls; line L180 'counts on her fingers' plays over a wave (reword to 'lowers her hand and counts'). Hair also reads longer than shoulders to readers.",
+  "raised_by": [
+   "onmodel",
+   "fan1",
+   "wide"
+  ]
+ },
+ {
+  "where": "Intro CG cut to Natsuki sprite",
+  "problem": "Empty classroom flashes then she ghosts in; move @show above @cg - cut.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "@flash white and fades to black",
+  "problem": "Flash is a held white screen; text box stays over black at prologue end and chapter end; chapter-end fade hard-cuts after a Load.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "Speaker dimming",
+  "problem": "Dim filter is invalid on day backgrounds so it only works in evening and night scenes.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "Prologue voice p_0007, p_0010",
+  "problem": "Past-life voice lines are about 6 dB quieter than the rest.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "Sprite expressions L200 area, L226, L229, L89",
+  "problem": "Narration lines keep mismatched expressions (blush on 'both laugh', wistful needed for 'smaller smile').",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "Title screen",
+  "problem": "Menu covers Nanoha on cg_title; Chapters to Chapter 1 skips the title card.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "Akane sprite",
+  "problem": "Skirt mid-thigh versus below-knee in the design sheet.",
+  "raised_by": [
+   "build"
+  ]
+ },
+ {
+  "where": "Audio",
+  "problem": "night.mp3 loop is 34 s; extend per style guide 7. Manifest orientation is 'any' and there is no rotate screen.",
+  "raised_by": [
+   "build"
+  ]
+ }
+]

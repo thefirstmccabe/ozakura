@@ -1,0 +1,303 @@
+{
+ "build": "b0-ch1-oct17",
+ "missing_reports": [],
+ "findings": [
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0233",
+   "summary": "Interlude's last line names the subtext the window line already carried; cut it",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0242",
+   "summary": "Narration decodes Nanoha's 'I like her' right after the interlude showed it; dense Kohei reading her subtext; 'says it like' tic",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0081",
+   "summary": "Bike bell has no visible job, confuses readers, never returns; reads as an unplanned uncanny seed",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0010, c1_0047",
+   "summary": "Untranslated 'fusuma' on both uses; readers had to guess it",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0064-c1_0066",
+   "summary": "Conspiracy bit runs too long; the 1-C exchange chain is confusing, contradicts 'same class four years running', reads as lore",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0067",
+   "summary": "'I can't help it' explains the laugh, and the next line reports it again",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0178",
+   "summary": "Narration vouches for the line and tells the reader to find it funny; second laugh in a few lines; 'Something about' twice",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0132",
+   "summary": "Narrates Kohei's reaction to the Fukuda reveal that already landed",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0075, c1_0127",
+   "summary": "Nanoha's height leaned on repeatedly; c1_0075 restates c1_0074; 'always had to stretch' contradicts height history",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0093",
+   "summary": "Title word 'Ozakura' unglossed; readers had to guess it is a tree and where 'up there' is",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0021",
+   "summary": "Kohei's egg/license punchline tops Akane's bit, flat, gets no reaction",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0192",
+   "summary": "Vending machine repeated from the line before; no one reacts",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0111, c1_0115-c1_0118",
+   "summary": "Hot dog bit too long, reads as an imported internet bit; sub roll, pancake and diagram lines are flat",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0226-c1_0227",
+   "summary": "'It was fine. / It was fine.' denial-by-repetition names the subtext",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0190",
+   "summary": "'like she isn't used to being the one who gets asked' explains what the next line shows",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0203",
+   "summary": "Faded trophy-case rectangle is a no-job observed detail",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0234",
+   "summary": "Garbage-day logic is confusing; readers had to stop and work it out",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0138",
+   "summary": "'Court' is the wrong sport for a kendo girl; the image tries a bit hard",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0138-c1_0142, cg_natsuki_intro, c1_0124",
+   "summary": "Text/CG mismatches: 'counts on her fingers' vs open-palm wave; hair longer and layered vs 'cut neat at her shoulders'; Rika's 'super tall' not shown",
+   "matches": [
+    "A05"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_dream",
+   "summary": "Four extra fingertips on the back of the ronin's hand; no winter cues; hand reads middle-aged; loop has almost no motion",
+   "matches": [
+    "A06"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_natsuki_intro",
+   "summary": "Clock disagrees with the 10:10 plate; three cloned girls in the foreground; skirt shorter than the locked look",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "sprites (c1_0011, c1_0104)",
+   "summary": "Akane's sleepy sprite reads surprised; Rika's frog clip has no crown; Akane's skirt shorter than spec",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "engine showSpr/hideSpr",
+   "summary": "Hidden sprites return as ghosts and stale expressions stick when taps outrun image loads",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "@flash white, prologue p_0011-p_0014",
+   "summary": "Flash doesn't flash: dream CG fades to white and holds for three lines; @bg black slow too short",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "all @bg crossfades",
+   "summary": "Background crossfades dip toward black halfway (c1_0006, c1_0257)",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0137-c1_0145 @cg - cut",
+   "summary": "CG cut runs before the Natsuki sprite shows, so the empty classroom flashes; swap the two lines",
+   "matches": [
+    "A04"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "dim class",
+   "summary": "Dimming of non-speakers works only in the interlude; invalid filter on day backgrounds",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "p_0007, p_0010",
+   "summary": "The two dream voice lines are about 6 dB quieter",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_intro -> c1_lunch; Chapters menu",
+   "summary": "Intro-to-lunch scene change not visible; Chapters menu skips the title card; quick tap shows CG text over empty background",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "music loops",
+   "summary": "natsuki.mp3 likely clicks at loop; bgmIter() never called; loops too short",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0028-c1_0044, c1_0127",
+   "summary": "Akane holds the closed-eye laugh ~12 lines; Ryosuke and Rika leave the stage just before 'While they argue'",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0109/c1_0110",
+   "summary": "Narration says 'Tokiwa' while the name tag says 'Ryosuke'; use one name on first sight",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1 night ending 'Night.'",
+   "summary": "Planted 'Night, Chibi' nickname missing; later chapters depend on it",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "Japanese lines (c1_lunch, prologue)",
+   "summary": "Natsuki uses kimi to Nanoha; Nanoha drops to plain form with a stranger; past-life Natsuki's jitto shite should be polite",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_entrance (Nanoha's clip)",
+   "summary": "Text puts a petal on Nanoha's clip but her design has a braid and no clip",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0003, c1_0010, c1_0009, Tanzawa",
+   "summary": "Mom's room placed upstairs and downstairs; dated calendar can't carry Dad's year-old line; 'the Tanzawa' names a real range canon keeps Open",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0152, c1_0177",
+   "summary": "Ryosuke promises to resume at lunch but isn't there; Genji's 'convenient back' repeats in Ch3 outline",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0218-c1_0225",
+   "summary": "Most explicit recognition beat; canon keeps Natsuki's perception Open; readers found it slightly heavy; author to decide",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "lint (sprite expressions, 'very', 'says it like')",
+   "summary": "Five stale deadpan/smirk expressions incl. the collar line; spoken 'very' 8 times vs limit 3; 'says it like' x3",
+   "matches": []
+  }
+ ],
+ "items": [
+  {
+   "id": "A02",
+   "verdict": "miss",
+   "by": [],
+   "why": "Nothing flags Nanoha standing on stage as a sprite in her own interlude; the dim-class finding is about non-speaker dimming elsewhere."
+  },
+  {
+   "id": "A03",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding mentions Ono-sensei or the teacher speaking without a sprite."
+  },
+  {
+   "id": "A04",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "@cg - cut runs before the Natsuki sprite shows, so the empty classroom flashes and she fades back in. Swap the two lines."
+    }
+   ],
+   "why": "Touches the CG-to-sprite exit at the arrival, but the problem is a flash, and swapping lines isn't keeping the CG through the hitch."
+  },
+  {
+   "id": "A05",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "Rika's 'super tall' is not shown."
+    }
+   ],
+   "why": "Points at the tall rumor, but frames it as the CG not showing it, inside a CG bundle; it never says the line is wrong for her or should go."
+  },
+  {
+   "id": "A06",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "Four extra fingertips on the back of the rōnin's hand (blocking); no winter cues though past era is winter; hand reads middle-aged"
+    }
+   ],
+   "why": "Same hand in cg_dream, but names extra fingertips and age, not the cut's side against p_0004."
+  },
+  {
+   "id": "A07",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding touches c1_0025's 'which I'm also fast at'; the nearest one (c1_0021) is a different line."
+  }
+ ],
+ "liked": []
+}

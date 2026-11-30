@@ -1,0 +1,659 @@
+{
+ "findings": [
+  {
+   "ids": [
+    "c1_0233"
+   ],
+   "quote": "She did not let herself think about why it had needed deciding at all.",
+   "kind": "explains",
+   "problem": "Names the subtext the shut-window line already carries; the interlude should end on the window.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "A50, A37, P1"
+  },
+  {
+   "ids": [
+    "c1_0242"
+   ],
+   "quote": "She says it a little too clearly, the way you say something you'd like written down.",
+   "kind": "explains",
+   "problem": "Narration explains her \"I like her\" right after the interlude showed it, and has Kōhei, who misses everything else about her, suddenly read her subtext.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "A50, A49"
+  },
+  {
+   "ids": [
+    "c1_0214"
+   ],
+   "quote": "Nanoha said it as lightly as she knew how. She'd had practice.",
+   "kind": "explains",
+   "problem": "Her echoed \"Real childhood friends.\" already shows it; \"She'd had practice\" is coy subtext-naming.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "A50, A37"
+  },
+  {
+   "ids": [
+    "c1_0226",
+    "c1_0227"
+   ],
+   "quote": "and it was fine. / It was fine.",
+   "kind": "explains",
+   "problem": "The doubled \"It was fine\" winks that it wasn't: the third subtext-naming line in a short interlude.",
+   "fix": "other: cut c1_0227; end c1_0226 at \"and the moment closed up\"",
+   "confidence": "medium",
+   "rests_on": "A50, A37"
+  },
+  {
+   "ids": [
+    "c1_0081"
+   ],
+   "quote": "A bike bell rings somewhere behind us and doesn't pass.",
+   "kind": "no-job",
+   "problem": "What's the point? An observed detail that also reads like a hint someone is following them, and nothing pays it off.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "P2 (c3_0310), A54"
+  },
+  {
+   "ids": [
+    "c1_0054"
+   ],
+   "quote": "Nanoha walks on the river side. She always walks on the river side. I don't remember when we decided that.",
+   "kind": "no-job",
+   "problem": "One of her private oddities, which the outline cut from 1.2; it does nothing in the scene.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "P2; outline 1.2"
+  },
+  {
+   "ids": [
+    "c1_0075",
+    "c1_0127"
+   ],
+   "quote": "She has to stretch to reach. She's always had to stretch to reach.",
+   "kind": "overplayed",
+   "problem": "Her height gets leaned on in three scenes running (the kitchen joke, the collar, \"at elbow height\" at the board), and c1_0075 restates the \"up on her toes\" of c1_0074.",
+   "fix": "other: cut c1_0075 and \"at elbow height\" in c1_0127; keep the kitchen joke",
+   "confidence": "high",
+   "rests_on": "A51, A49"
+  },
+  {
+   "ids": [
+    "c1_0010",
+    "c1_0047",
+    "c1_0006",
+    "c1_0046"
+   ],
+   "quote": "The fusuma to Mom's room is closed. It usually is.",
+   "kind": "term",
+   "problem": "\"Fusuma\" is never glossed on either use, and the family situation hangs on that door; the same scene also stacks karaage and kinpira (\"burdock\" covers kinpira only once).",
+   "fix": "gloss it (e.g. \"the sliding door to Mom's room\"), and on each use of the food words",
+   "confidence": "high",
+   "rests_on": "P6b"
+  },
+  {
+   "ids": [
+    "c1_0093"
+   ],
+   "quote": "Grandpa says the Ōzakura's the best it's been in years. I'm helping him sweep up there Saturday.",
+   "kind": "term",
+   "problem": "First mention of the title tree with no gloss: a reader doesn't know it's a tree, or where \"up there\" is.",
+   "fix": "gloss it (e.g. \"the Ōzakura, the big cherry up at the shrine\")",
+   "confidence": "medium",
+   "rests_on": "P6b, P7"
+  },
+  {
+   "ids": [
+    "c1_0021"
+   ],
+   "quote": "I've got an egg with your name on it. That's basically a license.",
+   "kind": "joke",
+   "problem": "Flat: the comeback doesn't make sense, and Akane ignores it. Her lunch line follows on fine without it.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "P4, P3"
+  },
+  {
+   "ids": [
+    "c1_0192",
+    "c1_0189"
+   ],
+   "quote": "It's not a big tour. The vending machine part is the most important.",
+   "kind": "joke",
+   "problem": "Too dry: nobody reacts and Natsuki talks right over it. It's the same vending-machine bit that didn't work in Ch2.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "A34, P4"
+  },
+  {
+   "ids": [
+    "c1_0188"
+   ],
+   "quote": "I was the class representative's assistant last year, so I still own a clipboard.",
+   "kind": "joke",
+   "problem": "Too dry: a deadpan credential with no delivery in English and no reaction on screen.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "P4"
+  },
+  {
+   "ids": [
+    "c1_0176",
+    "c1_0177",
+    "c1_0178"
+   ],
+   "quote": "I will. I'm very decisive. Usually.",
+   "kind": "joke",
+   "problem": "Too dry: \"Usually\" doesn't carry, so the narration has to say he laughed at \"the way she says it\", a delivery the English reader never hears.",
+   "fix": "other: cut c1_0176 and c1_0177; c1_0178 becomes \"I laugh.\" right after \"really honest or really sad\"",
+   "confidence": "high",
+   "rests_on": "P4, A61"
+  },
+  {
+   "ids": [
+    "c1_0059",
+    "c1_0064",
+    "c1_0065",
+    "c1_0066"
+   ],
+   "quote": "Because last year they put you in 1-C for five days during the exchange program. You remember.",
+   "kind": "joke",
+   "problem": "Too long: the theory runs twelve lines before he laughs, and the 1-C detour is hard to follow (weren't they together four years running?).",
+   "fix": "other: cut the odds line and the 1-C exchange (c1_0059, c1_0064 to c1_0066) so \"The pool is green.\" goes straight to the laugh",
+   "confidence": "medium",
+   "rests_on": "P4, P3"
+  },
+  {
+   "ids": [
+    "c1_0119",
+    "c1_0120",
+    "c1_0121",
+    "c1_0133"
+   ],
+   "quote": "I chose it theoretically. Third row, by the window, out of the teacher's natural sightline but close enough to the heater for winter.",
+   "kind": "joke",
+   "problem": "Flat: a second Ryōsuke bit (and a second \"theory\" after Nanoha's) stacked right on the hot-dog entrance, which the outline says is his whole introduction.",
+   "fix": "other: cut c1_0119 to c1_0121 and \"Tokiwa gets his theoretical seat, which annoys me more than it should.\" in c1_0133",
+   "confidence": "medium",
+   "rests_on": "P4; outline 1.3"
+  },
+  {
+   "ids": [
+    "c1_0025"
+   ],
+   "quote": "I decide not to hear that, which I'm also fast at.",
+   "kind": "tone",
+   "problem": "Kōhei's narration names his own dodge with a quip. Her line to the rice cooker and the scarf already land it.",
+   "fix": "cut",
+   "confidence": "high",
+   "rests_on": "A50, A56, A61"
+  },
+  {
+   "ids": [
+    "c1_0109",
+    "c1_0110"
+   ],
+   "quote": "Tokiwa has arrived the way he usually does, in the middle of an argument nobody else knew had started.",
+   "kind": "explains",
+   "problem": "Explains the entrance gag the line just showed, and calls him \"Tokiwa\" while his label says Ryōsuke: two names for a stranger in one beat.",
+   "fix": "other: cut it, and make the name a reader sees first match his label (address sheet decides which)",
+   "confidence": "medium",
+   "rests_on": "A49, A26, outline 1.3"
+  },
+  {
+   "ids": [
+    "c1_0008",
+    "c1_0085"
+   ],
+   "quote": "Kendo: Monday, Wednesday, Friday and Saturday morning. Hoshino Kitchen: Tuesday, Thursday and Sunday.",
+   "kind": "overplayed",
+   "problem": "The full schedule is read out here and again almost word for word on the river walk, where it has a point (\"So you'd hear yourself say it\"). Here it just steals that beat.",
+   "fix": "other: drop the day-by-day list from the calendar (keep kendo, shifts, the clinic circle and Dad's line)",
+   "confidence": "medium",
+   "rests_on": "A51, P2"
+  },
+  {
+   "ids": [
+    "c1_0220",
+    "c1_0218",
+    "c1_0225"
+   ],
+   "quote": "Does he ever seem like… someone you've met before?",
+   "kind": "explains",
+   "problem": "Clue-heavy: on day one, right after the grin stutter and the callus, she says the mystery out loud. It's the kind of explicit past-life hint the outline keeps cutting (2.5, 3.5).",
+   "fix": "other: cut c1_0218 to c1_0225 (the jet-lag joke goes with it)",
+   "confidence": "medium",
+   "rests_on": "P1, A55, A48"
+  },
+  {
+   "ids": [
+    "c1_0131"
+   ],
+   "quote": "She went looking for mine before her own.",
+   "kind": "explains",
+   "problem": "The missing Fukuda is the reveal, and he already asked \"You found mine before yours?\". This spells it out.",
+   "fix": "cut",
+   "confidence": "medium",
+   "rests_on": "A49, P1"
+  }
+ ],
+ "jokes": [
+  {
+   "ids": [
+    "c1_0014",
+    "c1_0015",
+    "c1_0016"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Sister's teasing; his \"I look at her anyway\" is the reaction and shows the hovering."
+  },
+  {
+   "ids": [
+    "c1_0018",
+    "c1_0019",
+    "c1_0020"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "\"The doctor face\" teases him and plants her illness."
+  },
+  {
+   "ids": [
+    "c1_0021"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "flat",
+   "why": "Egg-as-license makes no sense, and Akane ignores it."
+  },
+  {
+   "ids": [
+    "c1_0027",
+    "c1_0028",
+    "c1_0029"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Quick retort and comeback; shows how at home she is."
+  },
+  {
+   "ids": [
+    "c1_0032",
+    "c1_0033",
+    "c1_0034"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "His \"Again.\" sees through the pretext; \"It's a sickness\" tops it."
+  },
+  {
+   "ids": [
+    "c1_0036",
+    "c1_0037"
+   ],
+   "lines": 2,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "One line and a teasing reply; plainly a tease."
+  },
+  {
+   "ids": [
+    "c1_0039",
+    "c1_0040",
+    "c1_0041",
+    "c1_0042",
+    "c1_0043",
+    "c1_0044",
+    "c1_0045",
+    "c1_0046"
+   ],
+   "lines": 8,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Escalates (Akane takes sides, \"She brought kinpira\"); reader knows more than Kōhei. The one height joke worth keeping."
+  },
+  {
+   "ids": [
+    "c1_0057",
+    "c1_0058",
+    "c1_0059",
+    "c1_0060",
+    "c1_0061",
+    "c1_0062",
+    "c1_0063",
+    "c1_0064",
+    "c1_0065",
+    "c1_0066",
+    "c1_0067",
+    "c1_0068",
+    "c1_0069",
+    "c1_0070"
+   ],
+   "lines": 14,
+   "reaction": true,
+   "verdict": "too long",
+   "why": "Good core (meetings, \"The pool is green.\"), but twelve lines before the laugh and a confusing 1-C detour."
+  },
+  {
+   "ids": [
+    "c1_0076",
+    "c1_0077"
+   ],
+   "lines": 2,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "Reader knows more than he does; genre-standard obliviousness."
+  },
+  {
+   "ids": [
+    "c1_0078",
+    "c1_0079",
+    "c1_0080"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "\"That's why I fix them\" shows her caretaking."
+  },
+  {
+   "ids": [
+    "c1_0094",
+    "c1_0095",
+    "c1_0096",
+    "c1_0097"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Convenient back plus a quick supervise comeback; sets up 3.5."
+  },
+  {
+   "ids": [
+    "c1_0100",
+    "c1_0101",
+    "c1_0102",
+    "c1_0103"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Rika's tackle against Nanoha's calm \"Good morning\"."
+  },
+  {
+   "ids": [
+    "c1_0105",
+    "c1_0106",
+    "c1_0107"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Shipping tease; he takes the bait."
+  },
+  {
+   "ids": [
+    "c1_0108",
+    "c1_0109",
+    "c1_0110",
+    "c1_0111",
+    "c1_0112",
+    "c1_0113",
+    "c1_0114",
+    "c1_0115",
+    "c1_0116",
+    "c1_0117",
+    "c1_0118"
+   ],
+   "lines": 11,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Long, but it's his whole introduction and it escalates to Rika's \"…Isn't it?\"."
+  },
+  {
+   "ids": [
+    "c1_0119",
+    "c1_0120",
+    "c1_0121",
+    "c1_0133"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "flat",
+   "why": "A second Ryōsuke bit and a second \"theory\", stacked on the first; mild payoff."
+  },
+  {
+   "ids": [
+    "c1_0124",
+    "c1_0125",
+    "c1_0126"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Clean logic joke with Rika's reaction."
+  },
+  {
+   "ids": [
+    "c1_0133"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "\"By the standards of the conspiracy\": a light in-chapter callback."
+  },
+  {
+   "ids": [
+    "c1_0134"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "\"Born in a cardigan\": a quick image of a minor character."
+  },
+  {
+   "ids": [
+    "c1_0135"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "Teacher sarcasm; reader knows Rika is the channel."
+  },
+  {
+   "ids": [
+    "c1_0141",
+    "c1_0142",
+    "c1_0143",
+    "c1_0144"
+   ],
+   "lines": 4,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "The class laughs; it shows her practiced charm."
+  },
+  {
+   "ids": [
+    "c1_0155",
+    "c1_0156"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "His hand \"betrayed\" him: reaction comedy."
+  },
+  {
+   "ids": [
+    "c1_0166",
+    "c1_0167",
+    "c1_0168"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Quick comeback, chopsticks down."
+  },
+  {
+   "ids": [
+    "c1_0175"
+   ],
+   "lines": 1,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "\"Really honest or really sad\": a tease with bite."
+  },
+  {
+   "ids": [
+    "c1_0176",
+    "c1_0177",
+    "c1_0178"
+   ],
+   "lines": 3,
+   "reaction": true,
+   "verdict": "too dry",
+   "why": "\"Usually\" needs delivery; the narration has to claim the laugh."
+  },
+  {
+   "ids": [
+    "c1_0180",
+    "c1_0181"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Rivalry banter; she reacts."
+  },
+  {
+   "ids": [
+    "c1_0188"
+   ],
+   "lines": 1,
+   "reaction": false,
+   "verdict": "too dry",
+   "why": "Deadpan clipboard credential; nobody reacts."
+  },
+  {
+   "ids": [
+    "c1_0189",
+    "c1_0192"
+   ],
+   "lines": 2,
+   "reaction": false,
+   "verdict": "too dry",
+   "why": "Natsuki talks over it; same bit failed in Ch2 (A34)."
+  },
+  {
+   "ids": [
+    "c1_0194",
+    "c1_0195",
+    "c1_0196",
+    "c1_0197",
+    "c1_0198",
+    "c1_0199",
+    "c1_0200"
+   ],
+   "lines": 7,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Honorific tug-of-war, Nanoha flustered, both laugh; manga readers get it."
+  },
+  {
+   "ids": [
+    "c1_0200",
+    "c1_0201"
+   ],
+   "lines": 2,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "Furniture and the rice he made himself: a wry scene button."
+  },
+  {
+   "ids": [
+    "c1_0205",
+    "c1_0206"
+   ],
+   "lines": 2,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Ghost heating meets the horror fan."
+  },
+  {
+   "ids": [
+    "c1_0222",
+    "c1_0223",
+    "c1_0224",
+    "c1_0225",
+    "c1_0226"
+   ],
+   "lines": 5,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Nanoha's \"Every day. For sixteen years.\" and the jet-lag cover; both laugh."
+  },
+  {
+   "ids": [
+    "c1_0236",
+    "c1_0237"
+   ],
+   "lines": 2,
+   "reaction": false,
+   "verdict": "lands",
+   "why": "A deflection that shows how he handles Dad's handwriting."
+  },
+  {
+   "ids": [
+    "c1_0247",
+    "c1_0248",
+    "c1_0249",
+    "c1_0250",
+    "c1_0251",
+    "c1_0252"
+   ],
+   "lines": 6,
+   "reaction": true,
+   "verdict": "lands",
+   "why": "Escalates and reveals her attention; \"Secret.\" is a good button."
+  }
+ ],
+ "keep": [
+  {
+   "ids": [
+    "c1_0150"
+   ],
+   "why": "The outline's physical-only reaction: the pen grip says it with no narrated certainty."
+  },
+  {
+   "ids": [
+    "c1_0035"
+   ],
+   "why": "One plain beat for a year of food and his giving up; it quietly dates the family trouble."
+  },
+  {
+   "ids": [
+    "c1_0009"
+   ],
+   "why": "Dad's handwriting, never written over: plants the grief and pays off in the trash walk."
+  },
+  {
+   "ids": [
+    "c1_0216",
+    "c1_0217"
+   ],
+   "why": "Reader knows more: Natsuki names the sticking drawer, and Nanoha says nothing."
+  },
+  {
+   "ids": [
+    "c1_0250",
+    "c1_0251",
+    "c1_0252"
+   ],
+   "why": "Face catalogue: humor from character, shows how closely she watches him, ends on \"Secret.\""
+  }
+ ]
+}

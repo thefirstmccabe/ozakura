@@ -1,0 +1,1097 @@
+{
+ "build": "b0-ch1-oct17",
+ "missing_reports": [],
+ "findings": [
+  {
+   "check": "fan1",
+   "where": "image_01 (cg_dream, prologue)",
+   "summary": "The hand past the bandage seems to grip the wrist from above, so the arm reads as having three hands.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "image_01 vs c1_0003 (prologue)",
+   "summary": "Adult man's arm, real katana and kimono vs 'since I was small'/'home from training': unclear if the dream is a past life or a childhood memory.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0141-c1_0151 (c1_entrance)",
+   "summary": "Hot-dog-is-a-sandwich debate skimmed: stale internet bit, flat and too long for what it was.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0144",
+   "summary": "'A sub roll has a hinge' sounds American, not like a Japanese second-year.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0148-c1_0149",
+   "summary": "'By that logic, a pancake is a cake.' / '...Isn't it?' flat.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0087-c1_0094 (c1_river)",
+   "summary": "Class-assignment conspiracy runs a beat long / too long for what it was; lightly skimmed.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0096",
+   "summary": "'That's two points for me this morning': confused about when point one was.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0024",
+   "summary": "'The full ten seconds': of what? Also not sure it was a joke.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "speaker tags vs narration (c1_0142, c1_intro)",
+   "summary": "Two names per person (Ryōsuke/Tokiwa, Natsuki/Mizuno) costs a beat to sort out.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0158, c1_0307",
+   "summary": "Imperial units ('five feet tall', 'ten feet') in a Japanese setting jolted the reader.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0033, c1_0057, c1_0120",
+   "summary": "Unglossed terms fusuma, kinpira, Tanzawa had to be guessed.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0121",
+   "summary": "The Ōzakura is never explained and 'up there' isn't placed; too coy for the title.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "chapter back half (c1_lunch-c1_night)",
+   "summary": "The dream and the Ōzakura get almost nothing in the back half; the title tree is one line.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0165",
+   "summary": "'She went looking for mine before her own' spells out what 'no Fukuda in Two-B' already showed.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "Nanoha's feelings (c1_0104-0105, c1_0165, c1_0126, c1_0265, c1_0306)",
+   "summary": "Romance signals pile up fast; stacked together they're on the heavy side.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0031",
+   "summary": "'Hoshino Kitchen' unexplained; guessed a restaurant job.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "image_02 (cg_natsuki_intro) vs c1_0176",
+   "summary": "Hair is longer and layered, past the shoulders, vs 'cut neat at her shoulders'.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "image_02 vs c1_0157 (Rika's 'super tall' rumor)",
+   "summary": "After Rika's 'super tall' build-up the picture doesn't read as tall; nothing in the frame gives scale.",
+   "matches": [
+    "A05"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "image_02 (cg_natsuki_intro), c1_intro",
+   "summary": "Ōno-sensei isn't in the shot even though he just called her in.",
+   "matches": [
+    "A03"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "image_02 (cg_natsuki_intro)",
+   "summary": "Camera sits a couple of rows from the front, not at Kōhei's second-to-last-row window seat.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "image_02 vs c1_0179",
+   "summary": "She's waving rather than counting on her fingers (minor).",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0197, c1_0224",
+   "summary": "Inline glosses 'tsuka (hilt)' and 'shodan (first dan)' feel fan-sub and stick out.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0175",
+   "summary": "'like she's walking onto a court she's already won on': tried too hard, and 'court' is the wrong sport (reads as tennis).",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_lunch (triangle setup)",
+   "summary": "Childhood friend vs transfer student triangle is a very familiar setup.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0271",
+   "summary": "'Does he ever seem like... someone you've met before?' is a bit heavy for day one; makes the grin-stutter less mysterious.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0296",
+   "summary": "'She says it a little too clearly...' explains a feeling the interlude had just shown.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0287, c1_0290",
+   "summary": "Garbage confusion: if pickup is Tuesday, why is Monday night 'the wrong day'?",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "Rika, Tokiwa (characters)",
+   "summary": "Leave the reader cold: Rika is hair clips and 'It's destiny!'; Tokiwa is one stale bit.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0045",
+   "summary": "'I've got an egg with your name on it. That's basically a license.' flat; the comeback doesn't connect.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0109",
+   "summary": "Bike bell that 'doesn't pass': not sure it was a joke; unclear whether someone is following them.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0134",
+   "summary": "'It's destiny! It's in the stars! I'm making us matching keychains!' flat (generic genki).",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0199",
+   "summary": "'Takes one to know one.' flat (cliché).",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0258",
+   "summary": "'Natsuki dropped into Kōhei's chair, knowing perfectly well whose it was': not sure it was a joke.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0016",
+   "summary": "'That someone was waiting for me.' explains what the previous line already showed.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0099",
+   "summary": "'snow that forgot to be cold' tried too hard.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0200",
+   "summary": "'swing toward the window like a weathervane' tried too hard, mildly.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0268",
+   "summary": "'Nanoha didn't say that Kōhei's kitchen drawer stuck...' tells what was already understood, mildly.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0280",
+   "summary": "'It looked like it cost her something.' tried too hard; a stock phrase.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0049",
+   "summary": "Confused by Akane straightening her scarf in April.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c1_0117",
+   "summary": "'She says it like a weather report' echo of the prologue is too coy; could be an accident.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0011-c1_0012 (prologue)",
+   "summary": "'She says it like' x3 is slightly mannered; the third line is stacked.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0010, c1_0013 (prologue)",
+   "summary": "Slight confusion: 'Hurt again' implies a pattern, and 'You're late' is odd from someone who was waiting.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0031, c1_0113",
+   "summary": "Schedule list is a slow start and is repeated on the walk; skimmed from the kitchen schedule to 'I wrap the lunches'.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0141-c1_0151 (c1_entrance)",
+   "summary": "Hot-dog/pancake argument ran a beat long; skimmed; the rest too long for what it was.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0150",
+   "summary": "'I'll need a diagram' flat.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0057-c1_0059",
+   "summary": "Kinpira/burdock 'It's a sickness' flat (cute, no punch); exchange chewy.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0064-c1_0068",
+   "summary": "'Short-person direction' exchange cute but chewy (mild drag).",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0031",
+   "summary": "Akane's clinic day: guessed a chronic condition.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0031",
+   "summary": "'Hoshino Kitchen' unexplained; guessed his part-time job.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0033, c1_0025",
+   "summary": "Mom shut in her room, Dad gone: guessed depressed/grieving.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0088",
+   "summary": "'Same class four years running' while second-years of high school: guessed middle school counts.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0080, c1_0120",
+   "summary": "'Shirasawa' and 'the Tanzawa' unknown names; guessed town and mountains.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0121",
+   "summary": "Never explained what the Ōzakura is; 'up there' guessed a shrine.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0165",
+   "summary": "'She went looking for mine before her own' spells out what the first sentence showed.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0104-c1_0105",
+   "summary": "'Probably a stubborn crease' after the lingering hands: on-the-nose, coy narrator wink, told twice.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0211-c1_0222 (c1_lunch)",
+   "summary": "Confession-gossip exchange is a familiar romcom beat; skimmed.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "image_02 vs c1_0157 (Rika's 'super tall' rumor)",
+   "summary": "Rumor says super tall, taller than the vice-principal; the art shows an ordinary-height girl and the text never mentions height again: a dropped setup.",
+   "matches": [
+    "A05"
+   ]
+  },
+  {
+   "check": "fan2",
+   "where": "image_02 vs c1_0175",
+   "summary": "Cheerful wave is softer than 'walking onto a court she's already won on' (minor).",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0187, c1_0199, c1_0229, c1_0271",
+   "summary": "Natsuki-recognition hints are heavy-handed by the third (grin stutter, wrist line, direct question).",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0284",
+   "summary": "Interlude end over-explains: 'She did not let herself think about why it had needed deciding at all.'",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0032 vs c1_0287, c1_0291",
+   "summary": "Garbage days don't match (Mon/Thu vs 'Tuesdays and Fridays now'/'still says Monday'); a continuity slip; 'moving it closer' not sure it was a joke.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "Kōhei (character)",
+   "summary": "Kōhei is passive, a bit of a generic busy caretaker.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "Akane (character)",
+   "summary": "Akane is thin so far.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "Rika, Tokiwa (characters)",
+   "summary": "Rika is only a bit; Tokiwa's hot-dog bit is a one-note quirk.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0092",
+   "summary": "'1-C exchange program' follow-up too long for what it was; unclear.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0117",
+   "summary": "'She says it like a weather report. That's somehow worse.' slightly extra, tried too hard.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0049",
+   "summary": "'I decide not to hear that, which I'm also fast at.' tells what we'd got.",
+   "matches": [
+    "A07"
+   ]
+  },
+  {
+   "check": "fan2",
+   "where": "c1_0296",
+   "summary": "'She says it a little too clearly...' combined with the interlude repeats that Nanoha is covering.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0007 vs image_01 (prologue)",
+   "summary": "Text says 'the whole way home from training' but the picture is outdoors under a tree, not a home.",
+   "matches": [
+    "A06"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c1_0141-c1_0150 (c1_entrance)",
+   "summary": "Hot-dog argument drags: stale internet bit, a few lines too long; skimmed.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0148-c1_0149",
+   "summary": "'By that logic, a pancake is a cake.' / '...Isn't it?' flat.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0150-c1_0151",
+   "summary": "'I'll need a diagram.' / 'Please don't.' flat.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0087-c1_0098 (c1_river)",
+   "summary": "Class-assignment theory runs a beat long; partly skimmed.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0094",
+   "summary": "'That's what they want you to think.' flat.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0033, c1_0057, c1_0080, c1_0120",
+   "summary": "Fusuma, kinpira, Tanzawa, Shirasawa had to be guessed.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0031",
+   "summary": "'Hoshino Kitchen... shifts' guessed a part-time job.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0121",
+   "summary": "The Ōzakura is the title but unexplained ('up there' where?); title-drop too coy.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0092",
+   "summary": "Didn't follow the '1-C for five days during the exchange program' bit.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0109",
+   "summary": "Bike bell felt pointed but meaning unknown; too coy if it's a clue.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0104-c1_0105",
+   "summary": "'Probably a stubborn crease': oblivious-narrator wink tries too hard; not sure it was a joke.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0166",
+   "summary": "'I don't know why that's the thing that sticks with me' spells out what the Fukuda reveal did.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0157 vs image_02",
+   "summary": "Rika's 'super tall' rumor is never confirmed by text or picture; she looks normal height; leaves the rumor hanging.",
+   "matches": [
+    "A05"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "image_02 vs c1_0176",
+   "summary": "Hair longer and more loosely layered than 'cut neat at her shoulders'.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "image_02 vs c1_0179",
+   "summary": "Waving an open hand rather than counting on her fingers.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "image_02 vs c1_0175",
+   "summary": "Pose reads friendly and open, not 'walking onto a court she's already won on'.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0197, c1_0224",
+   "summary": "Parenthetical glosses 'tsuka (hilt)' and 'shodan (first dan)' read like footnotes inside dialogue.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0201-c1_0202",
+   "summary": "'I don't hear a single word of it.' is a stock line and explains what the pen line showed.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0229",
+   "summary": "'writing it on the inside of her wrist' is a bit heavy-handed right after the dream wrist.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0031-c1_0032",
+   "summary": "Calendar: Dad's line written 'last spring' on a calendar that has this month's eighteenth circled; stopped on it.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0284",
+   "summary": "'She did not let herself think...' spells out what the window simile did; pushes Nanoha's feelings toward heavy.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0277-c1_0278",
+   "summary": "'It was fine. / It was fine.' one repeat more obvious than needed; tries too hard.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0271",
+   "summary": "'Does he ever seem like... someone you've met before?' a little heavy after the grin stutter.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0313 vs c1_0104",
+   "summary": "'longer than the garbage requires' reuses the collar line's construction; the reader saw the construction.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "Kōhei (character)",
+   "summary": "In the romance Kōhei is the standard oblivious guy.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "Rika, Tokiwa (characters)",
+   "summary": "Rika and Tokiwa are one-note noise machines; leave the reader cold.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "chapter (voices)",
+   "summary": "Everyone talks in the same dry deadpan rhythm; with names hidden Nanoha and Natsuki are hard to tell apart.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0131-c1_0139 (Rika's entrance)",
+   "summary": "Stock genki-girl entrance, skimmed; 'It's destiny! ... matching keychains!' flat.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0045",
+   "summary": "'That's basically a license.' flat.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0199",
+   "summary": "'Takes one to know one.' flat.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0236",
+   "summary": "'She looks almost startled, like she isn't used to being the one who gets asked.' explains a feeling already shown (mild).",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0191",
+   "summary": "Confused why Kōhei grips his pen before Natsuki has spoken to him.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0293-c1_0294",
+   "summary": "'Nobody notices the eleventh step.' / 'She did.': not sure it was a joke.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0117",
+   "summary": "'She says it like a weather report' echo of the prologue is too coy; not sure it's deliberate.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0047-c1_0048",
+   "summary": "'I'm already making two.' / '...That's sort of my point.': not sure it was a joke (said it worked).",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c1_0164",
+   "summary": "'Fukuda is very easy to find.': not sure it was a joke (turns out to be a cover).",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line31 (c1_0031)",
+   "summary": "Hoshino Kitchen never explained; why Akane has a clinic day unclear.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line33 (c1_0033)",
+   "summary": "'fusuma' unknown; why Mom stays shut in her room unexplained.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line49 (c1_0049)",
+   "summary": "Can't tell what 'that' is in 'I decide not to hear that', or why he reaches for her scarf.",
+   "matches": [
+    "A07"
+   ]
+  },
+  {
+   "check": "confusion",
+   "where": "line92 (c1_0092)",
+   "summary": "Lost on the 1-C/exchange-program joke; seems to contradict 'same class four years running'.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line105 (c1_0105)",
+   "summary": "'Probably a stubborn crease.': unclear what it's about.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line116 (c1_0116)",
+   "summary": "'So you'd hear yourself say it.': point unclear; 'worse' than a criticism unexplained.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line120 (c1_0120)",
+   "summary": "'the Tanzawa' unknown.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line121 (c1_0121)",
+   "summary": "What the Ōzakura is, and whose grandpa, unclear.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line126 (c1_0126)",
+   "summary": "Why Nanoha walks faster is unclear.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line137 (c1_0137)",
+   "summary": "Rika's 'Hm. Hmmm.' unclear.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line142 (c1_0142)",
+   "summary": "Speaker tag Ryōsuke vs narration Tokiwa: unsure they're the same person.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line159 (c1_0159)",
+   "summary": "Doesn't see how a five-foot vice-principal makes the 'super tall' rumor true; unsure if it's Rika's logic or a joke.",
+   "matches": [
+    "A05"
+   ]
+  },
+  {
+   "check": "confusion",
+   "where": "line166 (c1_0166)",
+   "summary": "Unsure what he's reacting to; the Fukuda line is tangled.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line187 (c1_0187)",
+   "summary": "Why Natsuki's grin falters at Kōhei when they haven't met.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line191 (c1_0191)",
+   "summary": "Can't account for Kōhei's pen-gripping reaction.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line197 (text is c1_0199)",
+   "summary": "'Takes one to know one.': her point (her own callus) not spelled out.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line229 (c1_0229)",
+   "summary": "Can't picture 'writing it on the inside of her wrist' or see why it matters.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line284 (c1_0284)",
+   "summary": "Doesn't understand why Nanoha had to decide to like Natsuki.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "line287 (c1_0287)",
+   "summary": "Garbage days: earlier 'Mon/Thu' vs 'Tuesdays and Fridays now'; the 'wrong day' exchange hard to follow.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0033, c1_0072",
+   "summary": "'fusuma' unglossed on both uses.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0121",
+   "summary": "First mention of the Ōzakura untranslated: not clear it's a cherry tree, at a shrine, or where 'up there' is.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0049",
+   "summary": "'I decide not to hear that, which I'm also fast at.' names the subtext the scarf showed, with a quip on top; fix: cut.",
+   "matches": [
+    "A07"
+   ]
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0045",
+   "summary": "'That's basically a license.' logic doesn't hold and nobody reacts; a quip filling a beat.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0095, c1_0223",
+   "summary": "'I laugh. I can't help it.' / 'Something about the way she says it' play him as rationing laughs, against the warmer Kōhei.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0109",
+   "summary": "Bike bell has no job; reads like someone following them, a clue nothing picks up.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0117",
+   "summary": "'She says it like a weather report. That's somehow worse.' narrates the hit, with a quip on the end.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0031, c1_0113",
+   "summary": "Weekly schedule read out twice in 80 lines.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0082",
+   "summary": "'Nanoha walks on the river side' has no job in Ch1; outline moved it later.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0136",
+   "summary": "'The frog is new.' deadpan button nobody reacts to; clips already given and on the sprite.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0142",
+   "summary": "'Tokiwa has arrived the way he usually does...' explains the joke c1_0141 just made.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0165",
+   "summary": "'She went looking for mine before her own.' spells out the Fukuda reveal.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0238",
+   "summary": "'The vending machine part is the most important.' a second dry line in a row nobody reacts to; filler.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0265",
+   "summary": "'She'd had practice.' names the subtext the echoed line carries.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0278",
+   "summary": "Repeated 'It was fine.' winks that it wasn't; coy.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0284",
+   "summary": "'She did not let herself think...' names the subtext the shut-window line carries.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0296",
+   "summary": "'She says it a little too clearly...' is the third time the chapter says liking Natsuki takes effort.",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c1_0103, c1_0160",
+   "summary": "Nanoha's height comes up six times in about a hundred lines; overplayed.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L16-L17 (c1_0016-c1_0017)",
+   "summary": "'That someone was waiting for me...' names the feeling the dream showed.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L49 (c1_0049)",
+   "summary": "'I decide not to hear that, which I'm also fast at.' narrates the beat and reuses the 'fast at' trait with a quippy turn; fix: cut.",
+   "matches": [
+    "A07"
+   ]
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L64-L65 (c1_0064-c1_0065)",
+   "summary": "'since she was tall enough to reach' explains the actions; the height crack starts an overrung short-person bit.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L87-L94 (c1_0087-c1_0094)",
+   "summary": "Conspiracy bit: eight lines for one idea; the 1-C exchange-program reply is a tangent the reader can't follow.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L99 (c1_0099)",
+   "summary": "'snow that forgot to be cold' quippy simile.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L117 (c1_0117)",
+   "summary": "Weather-report narration explains a beat that already landed, with a quippy button.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L126 (c1_0126)",
+   "summary": "Unclear why Nanoha speeds up or what it signals.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L136 (c1_0136)",
+   "summary": "Frog-clip detail has no job.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L145-L146 (c1_0145-c1_0146)",
+   "summary": "'That's a timestamp' tries too hard, doesn't parse as a reply, no reaction.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L164-L166 (c1_0164-c1_0166)",
+   "summary": "L166 tells us the Fukuda beat matters right after L165 showed it; Fukuda setup hard to follow.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L223 (c1_0223)",
+   "summary": "'Something about the way she says it makes me laugh.' labels the joke.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L234-L238 (c1_0234-c1_0238)",
+   "summary": "Dry vending-machine gag with no reaction; same shape as one cut before.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L236 (c1_0236)",
+   "summary": "'She looks almost startled...' explains what 'Really? You'd do that?' shows.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L252 (c1_0252)",
+   "summary": "Tour details (trophy-case rectangle, bathroom window) have no payoff.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L265 (c1_0265)",
+   "summary": "'She'd had practice.' spells out that the label hurts.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L268 (c1_0268)",
+   "summary": "Drawer narration repeats the setup and subtext; Natsuki's 'which drawer sticks' reads as a contrived echo.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L277-L278 (c1_0277-c1_0278)",
+   "summary": "Repeated 'It was fine' is coy narration.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L280 (c1_0280)",
+   "summary": "'It looked like it cost her something.' interprets the smile.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L284 (c1_0284)",
+   "summary": "'She did not let herself think...' names the subtext the window line carries.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L296 (c1_0296)",
+   "summary": "'She says it a little too clearly...' explains Nanoha's tell.",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "L103 (c1_0103)",
+   "summary": "'She has to stretch to reach' leans on her height again and restates 'up on her toes'.",
+   "matches": []
+  }
+ ],
+ "items": [
+  {
+   "id": "A02",
+   "verdict": "miss",
+   "by": [],
+   "why": "Nothing raises Nanoha standing on stage as a sprite in her own interlude; the readers see only two illustrations and the judges only text."
+  },
+  {
+   "id": "A03",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "partial",
+     "quote": "Ōno-sensei isn't in the shot even though he just called her in."
+    }
+   ],
+   "why": "fan1 notes his absence from the arrival CG only; nothing says he speaks with no sprite."
+  },
+  {
+   "id": "A04",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding is about where the hitch plays or the cut from the CG to sprites; the image_02 notes are about the drawing's content."
+  },
+  {
+   "id": "A05",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "fan2",
+     "verdict": "hit",
+     "quote": "Rika's rumor says Natsuki is \"super tall, taller than the vice-principal\", but the illustration shows an ordinary-height girl and the text never mentions her height again; looks like a dropped setup."
+    },
+    {
+     "check": "wide",
+     "verdict": "hit",
+     "quote": "Nothing shows her as tall, which leaves Rika's rumor hanging."
+    },
+    {
+     "check": "fan1",
+     "verdict": "partial",
+     "quote": "After Rika's \"super tall\" build-up, the picture doesn't read as tall. Nothing in the frame gives scale, and no teacher stands next to her."
+    },
+    {
+     "check": "confusion",
+     "verdict": "partial",
+     "quote": "I don't see how a five-foot vice-principal makes the 'super tall' rumor true. I'm not sure whether this is Rika's logic or a joke."
+    }
+   ],
+   "why": "fan2 and wide flag the tall rumor as a setup her actual height never pays off; fan1 blames the art for not showing scale, and confusion only questions the joke's logic."
+  },
+  {
+   "id": "A06",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "wide",
+     "verdict": "partial",
+     "quote": "Small confusion: the text says \"the whole way home from training,\" but the picture is outdoors under a tree, not a home."
+    }
+   ],
+   "why": "wide flags the same prologue line against the CG, but for 'home', not the cut's side of the wrist. fan2 noticed the back-vs-inside mismatch but called it \"roughly fine\", so that note isn't a finding."
+  },
+  {
+   "id": "A07",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "judge_opus",
+     "verdict": "hit",
+     "quote": "Names the subtext the scarf just showed, with a quip on top; the same move as 'and didn't quite believe herself'."
+    },
+    {
+     "check": "judge_sonnet",
+     "verdict": "hit",
+     "quote": "Narrates the beat Akane's line just showed, and reuses the 'I'm fast at this' trait from two paragraphs up with a quippy turn."
+    },
+    {
+     "check": "fan2",
+     "verdict": "partial",
+     "quote": "but \"I decide not to hear that, which I'm also fast at.\" tells what we'd got."
+    },
+    {
+     "check": "confusion",
+     "verdict": "partial",
+     "quote": "I can't tell what 'that' is, or why he reaches for her scarf."
+    }
+   ],
+   "why": "Both judges flag the 'also fast at' quip on that exact line; fan2 calls it telling, and confusion only finds the referent unclear."
+  }
+ ],
+ "liked": []
+}

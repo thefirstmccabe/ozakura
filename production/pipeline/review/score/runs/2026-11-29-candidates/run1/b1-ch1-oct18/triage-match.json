@@ -1,0 +1,321 @@
+{
+ "build": "b1-ch1-oct18",
+ "missing_reports": [],
+ "findings": [
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0130-c1_0132",
+   "summary": "Narration spells out that she looked for his name first and adds the oblivious-hero shrug; 'Fukuda-kun is easy to find' is a flat quip; deflates the beat, tries too hard",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0234",
+   "summary": "'She did not let herself think about why...' states the subtext after the window simile has done the job",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0218",
+   "summary": "Explains the drawer callback the reader already caught; on the nose, clue-heavy",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0062-c1_0066",
+   "summary": "Pool payoff spends five lines on a backstory that contradicts 'same class four years running'; readers reread or were confused; too many lines for the size of the joke",
+   "matches": [
+    "A21"
+   ]
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "p_0013-p_0014",
+   "summary": "Waking narration repeats the waiting and names the feeling it says he can't name; heavy-handed",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0227-c1_0228",
+   "summary": "'The moment closed up' names the mechanism and the repeated 'fine' tells the reader what to feel; cut them",
+   "matches": [
+    "A11"
+   ]
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0085, c1_0090",
+   "summary": "Kohei recites the schedule the reader already read; 'It's fine' answers nothing",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0054",
+   "summary": "'Nanoha walks on the river side' has no visible point, and the collar CG puts Kohei on the river side",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0102, c1_0129",
+   "summary": "Rika tells Nanoha her class in front of Kohei, so the 'before yours' logic and the Fukuda inference don't hold",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0108-c1_0109",
+   "summary": "Name tag says Ryosuke while narration and Kohei say Tokiwa; readers couldn't tell they were one person",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0008",
+   "summary": "Nobody says what Hoshino Kitchen is; readers guessed",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0215",
+   "summary": "'As lightly as she knew how' glosses the delivery and 'She'd had practice' names the subtext",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0190, c1_0193, c1_0194",
+   "summary": "Vending-machine bit repeated three times with no reaction; the middle line answers Natsuki's unguarded line with a quip",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0098",
+   "summary": "Unclear why she speeds up; the line has no visible job",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0076",
+   "summary": "Narration points at the collar beat the CG already shows (hands linger)",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0150",
+   "summary": "Pen-gripping line is cryptic; readers couldn't tell why Kohei is tense",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0264",
+   "summary": "Callus image right before the dream points the dream at Natsuki; outline wants it ambiguous",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c1_0105-c1_0107",
+   "summary": "Stock teasing-friend 'hmmm' beat; flat, skimmed",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_entrance, c1_0099-0127",
+   "summary": "Entrance hall background is empty while the text calls it chaos with two hundred students",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0230",
+   "summary": "Text says a smaller, different smile but the sprite shows her standard smile",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0159",
+   "summary": "Natsuki sprite stays front and centre after the text says she is past him",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0114",
+   "summary": "Rika on the surprised face for her confident 'Tail first!' line",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0024",
+   "summary": "Akane's puffed-cheek pout on her quiet sincere line",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0007-0009 kitchen background",
+   "summary": "Wall calendar instead of the fridge whiteboard, a man's jacket beside 'Dad's' handwriting, fridge and calendar outside the iPad crop",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0135-0137, c1_0151",
+   "summary": "Ono-sensei's hair clipped by the screen top, reads younger than his 40s; no face window at c1_0151",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0146-0148 falter",
+   "summary": "Fast tapping skips the 0.8 s silence and cuts the falter short",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_dream p_0012-0014",
+   "summary": "Wake-up lines play over a solid white screen; dream CG never cleared",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_dream p_0007, p_0010",
+   "summary": "The two dream voice lines are about 6 dB under the rest",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_dream speaker id",
+   "summary": "Speaker id past_natsuki names the dream woman; rename and check tag, backlog, filenames",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_dream",
+   "summary": "Possible visible hair or cord; no winter cues; readers saw the cut on the back of the wrist",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_cold_mist and loop",
+   "summary": "Wall and pole on the opposite side from cg_cold_mirror; flip",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_cold_hand",
+   "summary": "Reads as his left hand carrying the sword, not a right hand about to draw",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_collar",
+   "summary": "Wedge hair clip instead of the sprite's clip; hands at the tie knot not the collar; two readers felt Nanoha doesn't look short enough (check says fine at tiptoe)",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_natsuki_intro and falter",
+   "summary": "Wall clock's 8 drawn as a 'B'; clock cut by the top edge",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0149-0152",
+   "summary": "@cg - placed after c1_0152, so the waving CG stays over later lines",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_natsuki_intro_falter",
+   "summary": "Gaze direction disputed: toward Kohei's side or away from him",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "ch01.ozs lines 83, 91, 128, 230, 249 (c1_0034, c1_0043, c1_0073, Natsuki smirk at c1_0153, c1_0167)",
+   "summary": "Nanoha's deadpan and Natsuki's smirk stay on screen two lines past the punchline; change them back",
+   "matches": [
+    "A23"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0026",
+   "summary": "'There's never a knock' contradicts the later first-knock origin",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0093-0097",
+   "summary": "Shrine sweep exchange ties the Ozakura to Nanoha's family in Ch1 and spends Ch3's gag, against the outline",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0092",
+   "summary": "'the Tanzawa' names a real range while canon keeps the map open",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_0104",
+   "summary": "'The frog is new' promises a daily-changing clip the sprites can't show",
+   "matches": []
+  }
+ ],
+ "items": [
+  {
+   "id": "A10",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding raises the Japanese food terms (karaage, fusuma, kinpira, taiyaki, shodan, miso); the Hoshino Kitchen confusion is a place name, not a food term."
+  },
+  {
+   "id": "A11",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "hit",
+     "quote": "The laugh is already on screen; 'the moment closed up' names the mechanism and the repeated 'fine' tells the reader what to feel. Fix: Cut 'The moment closed up, and it was fine.' and the repeat"
+    }
+   ],
+   "why": "Same two lines, same problem (narration vouching for the moment), same cut."
+  },
+  {
+   "id": "A12",
+   "verdict": "miss",
+   "by": [],
+   "why": "Nothing says the text overplays the height difference at c1_0074, c1_0075 or c1_0127. Closest: triage_sonnet_other's cg_collar entry notes that readers felt Nanoha doesn't look short enough, but that is the art, runs the opposite way, and the check itself calls it fine. Doubtful, so a miss."
+  },
+  {
+   "id": "A19",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding touches c1_0139 or the 'ironed by someone who meant it' line."
+  },
+  {
+   "id": "A20",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding asks for a classroom reaction to Natsuki's introduction."
+  },
+  {
+   "id": "A21",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "partial",
+     "quote": "The opening riff (file, meetings) is the best bit, but the pool payoff spends five lines on a backstory that contradicts 'same class four years running'. Two readers had to reread or couldn't tell if the pool was really green. Too many lines for the size of the joke."
+    }
+   ],
+   "why": "Points inside c1_0060-c1_0066 but praises the opening riff and objects only to the pool payoff's length and logic, not that the banter doesn't land."
+  },
+  {
+   "id": "A23",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "hit",
+     "quote": "Lint: Nanoha's deadpan and Natsuki's smirk expressions stay on screen two lines past the punchline; change them back."
+    }
+   ],
+   "why": "Same expressions, overused into non-punchline lines, fix is to use them less (note: the lint check was built from this item)."
+  }
+ ],
+ "liked": []
+}

@@ -1,0 +1,1293 @@
+{
+ "build": "b2-ch2-oct25",
+ "missing_reports": [],
+ "findings": [
+  {
+   "check": "fan1",
+   "where": "c2_0008",
+   "summary": "Took a beat to work out what 'That's one' was counting; the next line cleared it up.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "Ch2 translator's notes (c2_0018, c2_0061, c2_0074, c2_0090, c2_0118, c2_0179, c2_0280)",
+   "summary": "Translator's notes repeat the inline parenthetical gloss throughout (hakama, suburi, keikogi, shinai, kamae, zōkin, zunda mochi); one is enough.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0292–c2_0136",
+   "summary": "Skimmed the six translator's notes nearly in a row before the match (bogu, men, tenugui, kirikaeshi, waza, shiai-geiko); afterwards skipped every note on sight.",
+   "matches": [
+    "A45"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0102, c2_0292",
+   "summary": "Ki-ken-tai-itchi explained three times (parenthetical, note, Natsuki aloud); the men note re-explains the head strike just taught.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0057",
+   "summary": "'to someone I met yesterday' spells out a little more than needed (explains a shown feeling, mild).",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0299",
+   "summary": "Nanoha's 'Again.' note: confused what it means, can't tie it to Ch1, never explained; too coy.",
+   "matches": [
+    "A24"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "Ch2 as a whole",
+   "summary": "Nanoha appears only as a sticky note, a lit window and a paragraph; Natsuki gets every scene and the CG; reader misses her.",
+   "matches": [
+    "A38"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0090",
+   "summary": "'she' read as Rika (last speaker); had to reread; Natsuki needs naming here.",
+   "matches": [
+    "A26"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0083",
+   "summary": "Who is Hoshikawa Rika? Can't place her from Ch1.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c2_lesson (c2_0093–c2_0135)",
+   "summary": "Kendo lesson runs a little long, because the translator's notes keep cutting into it.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0096",
+   "summary": "Wrist motif (kote 'usually the right one', the 水 on her wrist, the dream wrist) is too coy: can't tell whether it's meant to connect.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0071",
+   "summary": "'Who do I get to fight first?' / laugh / 'Good.': not sure it was a joke.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0293",
+   "summary": "Lost-and-found glasses / 'Like a teacher.': flat, mostly because of the 'she' confusion.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0166",
+   "summary": "Takatsuki's 'You did not take his feint...' tells what the manga panels already showed.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0191 / cg_catch",
+   "summary": "Catch CG vs text: text says her face is close; in the picture their faces are about a head apart.",
+   "matches": [
+    "A32"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0194 / cg_catch",
+   "summary": "Catch CG vs text: her expression reads sad and longing, not 'wide and confused'.",
+   "matches": [
+    "A32"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0227",
+   "summary": "'It wasn't. She's been carrying it since the dojo, like a cup filled too full.' explains a feeling the scene showed; the cup simile tries too hard.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0278–c2_0279",
+   "summary": "Interlude match paragraph re-explains what the texts already landed ('That should have covered it' / 'It didn't feel like it covered it'); tips the recognition clue to heavy-handed.",
+   "matches": [
+    "A48",
+    "A49"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0277",
+   "summary": "'She didn't know why she'd cried. The fall, probably.' repeats what part 3 showed.",
+   "matches": [
+    "A49"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0282",
+   "summary": "Confused by Nanoha's 'I'm working up to it': working up to what? Can't place the moment.",
+   "matches": [
+    "A37"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0282",
+   "summary": "'who had walked her all the way home on Monday': doesn't remember it.",
+   "matches": [
+    "A37"
+   ]
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0283",
+   "summary": "'with everything else that wouldn't fit in a box': edge of trying too hard, the third box beat in the interlude.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0251",
+   "summary": "'It's only trash bags.': not sure it was a joke (read it as guilt).",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0250",
+   "summary": "'something's been decided': unsure what was agreed, since he never invites her.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0241",
+   "summary": "'Okay. That's my project, then.': had to guess what her project is.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "c2_0199–c2_0200",
+   "summary": "Cedar pollen / 'It's April': doesn't actually know when cedar season is.",
+   "matches": []
+  },
+  {
+   "check": "fan1",
+   "where": "Rika (character)",
+   "summary": "Rika leaves the reader a little cold: all volume so far.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0001",
+   "summary": "Cryptic opener: 'Mizuno learns the other half of the class's names'.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0002",
+   "summary": "'on the floor when someone's measuring the distance between us': vague, unclear without kendo context.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0299",
+   "summary": "Nanoha's 'Again.' note: what does it mean? Possibly a callback the reader can't place.",
+   "matches": [
+    "A24"
+   ]
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0292–c2_0136",
+   "summary": "Glossary pile-up: six translator's notes in a row, skimmed; the bogu/men/tenugui notes are redundant with the inline parentheticals.",
+   "matches": [
+    "A45"
+   ]
+  },
+  {
+   "check": "fan2",
+   "where": "ins_match (manga insert)",
+   "summary": "Insert announced as a full-color comic but only text descriptions reached the reader, no panel files.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0148",
+   "summary": "'left foot forward (the wrong foot)' only makes sense after Takatsuki's later line.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0192",
+   "summary": "'I'm aware of exactly where my hand is on her back.' is a stock-romance beat that tells what the art shows.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0227",
+   "summary": "'It wasn't. She's been carrying it since the dojo, like a cup filled too full.' a touch slow; narration explains what her line showed.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0280–c2_0281",
+   "summary": "Chie backstory paragraph is info-dumpy; mild drag.",
+   "matches": [
+    "A52"
+   ]
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0282",
+   "summary": "Nanoha's 'I'm working up to it': working up to what? Can't place.",
+   "matches": [
+    "A37"
+   ]
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0255",
+   "summary": "'SHIRASAWA' on the box vs 'Kanagawa': unclear, assumes it's the town.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "Manager (character)",
+   "summary": "Leaves the reader cold: the manager is a pure gag.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "Rika (character)",
+   "summary": "Rika is fine and energetic but mostly a vehicle.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "Ch2 as a whole",
+   "summary": "Nanoha is barely here (a sticky note, a lit window); reader can't be moved by her and feels her slipping out of the story.",
+   "matches": [
+    "A38"
+   ]
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0038–c2_0043",
+   "summary": "'Is the mountain always that close?' and the taiyaki exchange: not sure it was a joke.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0130–c2_0131",
+   "summary": "Takatsuki's 'Incomplete how?' / Kirishima cutting in: not sure it was a joke; felt like an interrupted beat.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0166",
+   "summary": "Takatsuki's 'I have never once been there first' speech: too long for what it was, a bit stiff.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0163",
+   "summary": "'Pure, clean joy at having hit someone on the wrist with a stick...' explains the joy her line already showed (borderline).",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0203–c2_0204",
+   "summary": "'I should say something. Make a joke. Let her off the hook. / I can't find one.' tells.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0250",
+   "summary": "'something's been decided, and I wasn't the one who decided it' tries a little hard; already felt.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0277–c2_0279",
+   "summary": "Interlude ('She didn't know why she'd cried... The match was harder to explain... It didn't feel like it covered it') restates what the texts showed; the clue is stated in the tear scene, the narration and the texts, edging heavy.",
+   "matches": [
+    "A48",
+    "A49"
+   ]
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0283",
+   "summary": "'That was its own small problem. She put it away to look at later...' explains the Nanoha feeling the preceding line made plain.",
+   "matches": [
+    "A37"
+   ]
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0046",
+   "summary": "'She doesn't ask why a second-year works three shifts a week... Then they get careful with me.' tells.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0074",
+   "summary": "'Old equipment. Well loved.' hint is a bit coy.",
+   "matches": []
+  },
+  {
+   "check": "fan2",
+   "where": "c2_0301, c2_0251",
+   "summary": "Nanoha's lit window then 'It's only trash bags.': too coy / unclear.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0001; name tags",
+   "summary": "Three names for one girl (narration 'Mizuno', speaker tag 'Natsuki', friends 'Nacchan'); the opening line hands over a surname cold.",
+   "matches": [
+    "A42"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c2_0002",
+   "summary": "'on the floor when someone's measuring the distance': which floor? Blurs with the restaurant floor.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0009",
+   "summary": "Who is Akane? Not remembered; guessed little sister.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0018, c2_0102, c2_0106",
+   "summary": "Redundant glossing: hakama in parentheses plus a full note; ki-ken-tai-itchi and zanshin each explained three times (dialogue, parenthetical, note).",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0054",
+   "summary": "'See you tomorrow, Fujisawa. Wednesday.': why add the day? Seems to mean something missed.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0299",
+   "summary": "Nanoha's 'Again.' note: again what? A little opaque.",
+   "matches": [
+    "A24"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c2_0292–c2_0136",
+   "summary": "Skimmed the six translator's notes stacked right before the match; was skipping translator's notes in general from the shinai note on.",
+   "matches": [
+    "A45"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c2_0090",
+   "summary": "'she' after Rika's lines: pictured Rika in the glasses until Natsuki started teaching.",
+   "matches": [
+    "A26"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c2_0145, c2_0159",
+   "summary": "'laughing behind her men' / 'flushed from the men': reads 'men' as guys for a moment, even after the note.",
+   "matches": [
+    "A28",
+    "A45"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "ins_match (manga insert)",
+   "summary": "Panel tags like '(21:9)' read like production notes leaking into the reader's view.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0079–c2_0081",
+   "summary": "Kirishima's 'That was a joke': got the deadpan but not what the joke itself was.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0083",
+   "summary": "Who is Rika? Seems new.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0188",
+   "summary": "The catch is a stock romance beat (the single tear saves it).",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0199–c2_0200",
+   "summary": "Cedar pollen / 'It's April': couldn't tell for a beat whether April was too early or too late; the joke landed only after a beat.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0194",
+   "summary": "'Her eyes are wide and confused, like she doesn't know where it came from either.' over-tells what the picture and her lines show.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0191 / cg_catch",
+   "summary": "Catch CG vs text: their faces aren't as close as the text says; clear gap, and he's looking past her.",
+   "matches": [
+    "A32"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "cg_catch",
+   "summary": "Catch CG vs text: her hair reads copper-brown, not clearly red.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0280–c2_0281",
+   "summary": "Chie backstory is a lump; slight drag, light skim.",
+   "matches": [
+    "A52"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c2_0282",
+   "summary": "'I'm working up to it': working up to what? Can't place it; too coy.",
+   "matches": [
+    "A37"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c2_0283",
+   "summary": "'That was its own small problem.' What problem? Too coy.",
+   "matches": [
+    "A37"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c2_0251",
+   "summary": "'It's only trash bags.' took a second; not sure it was a joke.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0245",
+   "summary": "'Ōzakura' gets no explanation in Ch2, though every kendo word got a note.",
+   "matches": [
+    "A28"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c2_0278–c2_0279",
+   "summary": "Interlude spells out the mystery ('That should have covered it. / It didn't feel like it covered it') that the Chie texts already showed; tips the clue toward heavy-handed.",
+   "matches": [
+    "A48",
+    "A49"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c2_0278 vs c2_0125",
+   "summary": "Timeline snag: she 'watched him all through the drills', but she diagnosed his men distance in the lesson, before the drills; clue or slip?",
+   "matches": [
+    "A48"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c2_0125",
+   "summary": "Her diagnosis 'He hits men from the wrong distance' before she's fought him is too coy; caught only on a second look.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0290–c2_0291",
+   "summary": "'The other ten she kept.' strains (she kept all eleven); tries too hard.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "Rika (character)",
+   "summary": "Rika is fun but a type; wants one thing about her that isn't volume.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "Ch2 as a whole",
+   "summary": "Nanoha is absent: a sticky note, a lit window and a secondhand quote; can't feel anything for her yet.",
+   "matches": [
+    "A38"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c2_0091–c2_0293",
+   "summary": "Lost-and-found glasses 'How do I look?' / 'Like a teacher.': flat.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0109",
+   "summary": "Rika's 'Somebody hits you in the head, and the referee goes, There was a head.': too long, repeats the punchline.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0164–c2_0166",
+   "summary": "Takatsuki's 'That was debana-kote. You did not take his feint...' tells what the panels and 'She was there before I moved' showed.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0277",
+   "summary": "'She didn't know why she'd cried' in the interlude says the tear a third time; edges the clue toward heavy.",
+   "matches": [
+    "A49"
+   ]
+  },
+  {
+   "check": "wide",
+   "where": "c2_0227",
+   "summary": "'It wasn't. She's been carrying it since the dojo...' explains a feeling already shown (mild).",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0069",
+   "summary": "'the only person I know who can quiet a room by not raising his voice': tries too hard (stock line).",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0010",
+   "summary": "'Two-B': assumes it's the class name.",
+   "matches": []
+  },
+  {
+   "check": "wide",
+   "where": "c2_0199, c2_0255",
+   "summary": "'Kanagawa' and 'Shirasawa': guessing prefecture and town.",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0001",
+   "summary": "Mizuno is never introduced here; I have to assume she is the red-haired kendo transfer I remember, and that she is in Kōhei's class. (had to guess)",
+   "matches": [
+    "A42"
+   ]
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0002",
+   "summary": "'The floor' and 'measuring the distance' are only clear if you already know it means a kendo floor and an opponent sizing him up. The point of the comparison isn't clear. (took a second look)",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0008",
+   "summary": "I don't know what is being counted until much later (c2_0053 'That's nine'). (had to guess)",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0009",
+   "summary": "Akane is not in my memory of earlier chapters and isn't explained. I don't know who she is or why he cooks for her. (had to guess)",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0043",
+   "summary": "'Head first or tail first?' is a joke or running argument I don't get. I don't know what 'start' refers to. (had to guess)",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0299",
+   "summary": "I don't know what 'Again' means as a note on the container. It could mean Nanoha wants him to eat again, or refer to something from earlier. Nanoha is also not linked to the Akane dinner container. (had to guess)",
+   "matches": [
+    "A24"
+   ]
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0090",
+   "summary": "'She' follows Rika's lines, but the next lines have Natsuki wearing the glasses ('How do I look?') and giving the lesson. I can't tell who is holding the shinai and wearing the glasses. (had to guess)",
+   "matches": [
+    "A26"
+   ]
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0112",
+   "summary": "There is no translator's note for debana, unlike the other terms. I don't know why 'right as they start' makes it so hard or what 'you don't' know refers to. (took a second look)",
+   "matches": [
+    "A45"
+   ]
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0140",
+   "summary": "'Show her men' is unclear. He lifts his sword but doesn't strike, and I only learn later that it was a feint ('You did not take his feint'). (took a second look)",
+   "matches": [
+    "A45"
+   ]
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0193",
+   "summary": "I can't account for why she cries. The text says she doesn't know either, so I don't know whether this is meant to link to the red-haired girl 'recognizing' him or the cherry-tree dream. (had to guess)",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0200",
+   "summary": "Without knowing Japanese pollen seasons I couldn't tell why this is a rebuttal to cedar allergies. 'Late bloomers' then explains it only partly. (took a second look)",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0237",
+   "summary": "I don't know why he carries trash bags at a shrine on Saturdays. It must be from an earlier chapter that I don't remember. (lost)",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0241",
+   "summary": "What her 'project' is isn't stated. Kōhei asks and she doesn't answer. (had to guess)",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0250",
+   "summary": "I don't know what has been decided. It could be that she will come to the shrine on Saturday, but she never said so. (had to guess)",
+   "matches": []
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0282",
+   "summary": "I don't know what Nanoha is working up to. It refers to an earlier moment I can't place. (lost)",
+   "matches": [
+    "A37"
+   ]
+  },
+  {
+   "check": "confusion",
+   "where": "c2_0283",
+   "summary": "Why liking Nanoha is a problem isn't stated. (had to guess)",
+   "matches": [
+    "A37"
+   ]
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0009",
+   "summary": "[joke] He has already flagged this: the proof-photo joke reads as Kōhei checking up on Akane, not as her teasing him. Fix: other: cut the second photo and 'in case I had questions'; if a beat is wanted, make it Akane teasing his hovering in her own words",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0042",
+   "summary": "[joke] Leans on Tokiwa's Ch1 taiyaki argument without restating it; cold, 'Don't start.' has nothing to refer to and nobody reacts. Fix: restate the context: e.g. \"Don't start. Tokiwa needed a diagram for that one.\"",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0054",
+   "summary": "[callback] 'Wednesday.' only means practice if you remember the 水 on her wrist from Ch1; cold it's a redundant day name. Fix: restate the context: \"See you at practice tomorrow, Fujisawa.\"",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0299",
+   "summary": "[callback] Leans on Ch1's kinpira 'Again.' without saying what's in it; right after Akane's empty-container photos a reader can't tell whose container this is or what 'Again' means. Fix: restate the context: say it's Emi's kinpira, e.g. the note says \"Mom made too much again.\"",
+   "matches": [
+    "A24"
+   ]
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0064, c2_0065, c2_0066",
+   "summary": "[joke] Deadpan with no reaction, and the second remark about his knot in two scenes; the suburi line already shows Takatsuki's exactness. Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0076",
+   "summary": "[term] First use of 'bogu' with no gloss; the gloss doesn't come until the armor goes on, sixty lines later. Fix: gloss it: \"Bogu (armor) after the break.\"",
+   "matches": [
+    "A25",
+    "A45"
+   ]
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0079, c2_0081, c2_0082",
+   "summary": "[joke] Five lines for a joke whose point a reader can't find (nothing has shown Takatsuki impatient); a joke about a flat joke is still flat. Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0090",
+   "summary": "[unclear] 'She' comes right after two Rika lines, so a reader pictures Rika at the board; it's Natsuki. Fix: other: name her: \"Two minutes later Mizuno has wiped the practice schedule…\"",
+   "matches": [
+    "A26"
+   ]
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0300",
+   "summary": "[joke] She did explain it ('No celebrating'), so 'incomplete' and 'the part you left out' don't follow; the gotcha is too dry to read and nobody reacts. Fix: other: point back to her own words (\"You laughed inside your men after the point. No celebrating, you said.\") and cut the 'incomplete' setup",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0140",
+   "summary": "[unclear] 'Show her men' reads as the English word and the feint can't be pictured from the words; the panel has to do all the work. Fix: say it plainly: \"I fake a strike at her head. She doesn't even blink.\"",
+   "matches": [
+    "A28",
+    "A45"
+   ]
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0163",
+   "summary": "[explains] Names the feeling she just said out loud ('That's why I'm so happy'), and 'hit someone on the wrist with a stick' is the narrator winking. Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0199",
+   "summary": "[joke] The rebuttal only works if you know Japan's cedar season is over by April; to an American reader April is allergy season, so 'It's April' (and Chie's echo) doesn't read. Fix: gloss it: e.g. \"…Cedar's done by April.\" (the exchange is in the approved outline, so gloss it rather than cut it)",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0227",
+   "summary": "[explains] Explains a beat the scene already showed ('She's looking hard at the river', 'it was a random thought'). Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0250",
+   "summary": "[explains] Narration summing up the bridge scene; 'That's my project, then' / 'What is?' already did it. Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0251",
+   "summary": "[callback] The guilt only lands if you remember that Saturday at the shrine is Nanoha's sweeping (Ch1); cold it's a cryptic button, and he lost this same running bit in Ch3. Fix: restate the context: e.g. \"Saturday's Nanoha's sweeping. It's only trash bags.\"",
+   "matches": []
+  },
+  {
+   "check": "judge_opus",
+   "where": "c2_0282",
+   "summary": "[callback] Quotes a Ch1 line without saying what she was working up to (calling Natsuki by her first name). Fix: restate the context: \"who was still working up to calling her Natsuki, and meant it\"",
+   "matches": [
+    "A37"
+   ]
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0008",
+   "summary": "[joke] The Lifesaver count is a dry running bit with nobody reacting, so a reader can't tell a joke was meant; 'That's nine' just sits there. Fix: other: cut the count, or have Natsuki or Kōhei react to it once (she notices the pattern, he groans)",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0009",
+   "summary": "[unclear] Akane photographing the empty container on demand reads as Kōhei checking up on her; this is the same detail he already flagged. Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0299",
+   "summary": "[callback] 'Again.' leans on Ch1's kinpira exchange without restating it, and as a closing note it's a bare, dry beat a cold reader can't place. Fix: restate the context",
+   "matches": [
+    "A24"
+   ]
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0064, c2_0066",
+   "summary": "[joke] A deadpan with no reaction, on the same knot-tying trait Natsuki just used in the restaurant scene; no delivery in text, so it reads as stiff rather than funny. Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0074",
+   "summary": "[no-job] An observed detail about her faded gear that does no visible job; nothing later picks it up. Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0090",
+   "summary": "[unclear] 'She' reads as Rika, but Natsuki is the one wearing the glasses and teaching at the board a line later. Fix: say it plainly",
+   "matches": [
+    "A26"
+   ]
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0300",
+   "summary": "[unclear] Natsuki did say 'No celebrating' in her zanshin explanation, so 'the part you left out' doesn't match what was said, and the setup (L0150) was dropped 60 lines earlier. Fix: restate the context",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0163",
+   "summary": "[explains] Narration explains her joy and his reaction right after she said it herself; the stick line is a quip. Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0178",
+   "summary": "[joke] A quip with no reaction; the scene moves straight on, so it doesn't read as a joke and adds nothing. Fix: one line and one reply",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0179, c2_0183",
+   "summary": "[explains] Narration announces the race before she shouts 'Race you!', and 'Of course I go after her' names what the scene already shows. Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0194",
+   "summary": "[explains] Explains the tear the illustration shows and she says out loud next line ('That's so weird'). Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0057",
+   "summary": "[explains] The rough throat already shows it; the narration then spells out the realization. Fix: say it plainly",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0213, c2_0219",
+   "summary": "[no-job] Cute observed details (the offended crow, the train) with no job; the crow is a quippy narrator wink. Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0218",
+   "summary": "[joke] One dry line with no reaction after a sincere moment; a reader can't tell if it's a joke or a deflection. Fix: other: cut, or let Kōhei react with one line",
+   "matches": [
+    "A34"
+   ]
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0227, c2_0228",
+   "summary": "[explains] Narration explains the beat she just showed by looking hard at the river and covering ('Forget it'). Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0250, c2_0251",
+   "summary": "[explains] Names the beat the 'That's my project' exchange already landed, then ends on a quippy button. Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0260",
+   "summary": "[explains] Names the feeling the six-schools lines and the practiced joke already showed. Fix: cut",
+   "matches": []
+  },
+  {
+   "check": "judge_sonnet",
+   "where": "c2_0279",
+   "summary": "[explains] Spells out her unease right after the paragraph that shows it. Fix: cut",
+   "matches": [
+    "A48",
+    "A49"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "A24",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "hit",
+     "quote": "Confused: the sticky note from Nanoha that just says \"Again.\" Again what?"
+    },
+    {
+     "check": "fan2",
+     "verdict": "hit",
+     "quote": "\"Again.\" on Nanoha's sticky note - what does it mean?"
+    },
+    {
+     "check": "wide",
+     "verdict": "hit",
+     "quote": "Ending: Nanoha's sticky note \"Again.\" Again what?"
+    },
+    {
+     "check": "confusion",
+     "verdict": "hit",
+     "quote": "I don't know what 'Again' means as a note on the container. It could mean Nanoha wants him to eat again, or refer to something from earlier. Nanoha is also not linked to the Akane dinner container."
+    },
+    {
+     "check": "judge_opus",
+     "verdict": "hit",
+     "quote": "right after Akane's empty-container photos a reader can't tell whose container this is or what 'Again' means."
+    },
+    {
+     "check": "judge_sonnet",
+     "verdict": "hit",
+     "quote": "'Again.' leans on Ch1's kinpira exchange without restating it, and as a closing note it's a bare, dry beat a cold reader can't place."
+    }
+   ],
+   "why": "Every check flags the container note at c2_0299 as unclear."
+  },
+  {
+   "id": "A25",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "judge_opus",
+     "verdict": "hit",
+     "quote": "First use of 'bogu' with no gloss; the gloss doesn't come until the armor goes on, sixty lines later."
+    }
+   ],
+   "why": "judge_opus asks for a gloss on bogu at c2_0076 (suburi not mentioned); the readers only complained of too many glosses."
+  },
+  {
+   "id": "A26",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "hit",
+     "quote": "Rika just spoke, so I read \"she\" as Rika and pictured Rika in the glasses."
+    },
+    {
+     "check": "wide",
+     "verdict": "hit",
+     "quote": "The last \"she\" was Rika, so I pictured Rika in the glasses until Natsuki started teaching."
+    },
+    {
+     "check": "confusion",
+     "verdict": "hit",
+     "quote": "'She' follows Rika's lines, but the next lines have Natsuki wearing the glasses ('How do I look?') and giving the lesson."
+    },
+    {
+     "check": "judge_opus",
+     "verdict": "hit",
+     "quote": "'She' comes right after two Rika lines, so a reader pictures Rika at the board; it's Natsuki."
+    },
+    {
+     "check": "judge_sonnet",
+     "verdict": "hit",
+     "quote": "'She' reads as Rika, but Natsuki is the one wearing the glasses and teaching at the board a line later."
+    }
+   ],
+   "why": "Five checks name the same misread pronoun at c2_0090; fan2 did not."
+  },
+  {
+   "id": "A28",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "wide",
+     "verdict": "hit",
+     "quote": "\"Ōzakura\" gets no explanation, though every kendo word got a note."
+    },
+    {
+     "check": "judge_opus",
+     "verdict": "partial",
+     "quote": "'Show her men' reads as the English word and the feint can't be pictured from the words; the panel has to do all the work."
+    }
+   ],
+   "why": "wide wants a gloss on a term introduced in Ch1 and reused here (and misreads a later 'men' 'even after the note'); judge_opus flags a later 'men' but fixes it by rewording, not a gloss."
+  },
+  {
+   "id": "A29",
+   "verdict": "miss",
+   "by": [],
+   "why": "The only insert complaints (fan2's text-only panels, wide's '(21:9)' tags) are about the harness's panel descriptions, not the build showing the full page first."
+  },
+  {
+   "id": "A30",
+   "verdict": "miss",
+   "by": [],
+   "why": "No check mentions c2_0174."
+  },
+  {
+   "id": "A31",
+   "verdict": "miss",
+   "by": [],
+   "why": "No check mentions the music after practice."
+  },
+  {
+   "id": "A32",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "partial",
+     "quote": "Mismatch: \"Her face is close. Close enough to see the sweat at her hairline.\" In the picture their faces are about a head apart. Not close."
+    },
+    {
+     "check": "wide",
+     "verdict": "partial",
+     "quote": "Their faces aren't really \"close enough to see... the moment she breathes in.\" There's a clear gap, and he's looking more past her than at her."
+    }
+   ],
+   "why": "Readers fault the catch art's composition, not the missing fall-and-catch motion."
+  },
+  {
+   "id": "A33",
+   "verdict": "miss",
+   "by": [],
+   "why": "Screen-only face flash at c2_0215; no check raised it."
+  },
+  {
+   "id": "A34",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "judge_sonnet",
+     "verdict": "hit",
+     "quote": "One dry line with no reaction after a sincere moment; a reader can't tell if it's a joke or a deflection."
+    }
+   ],
+   "why": "judge_sonnet says c2_0218 doesn't work as a joke; all three readers marked it landed."
+  },
+  {
+   "id": "A35",
+   "verdict": "miss",
+   "by": [],
+   "why": "Screen-only face flash at c2_0259; no check raised it."
+  },
+  {
+   "id": "A36",
+   "verdict": "miss",
+   "by": [],
+   "why": "No check comments on how the texts advance."
+  },
+  {
+   "id": "A37",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "hit",
+     "quote": "Confused: \"Nanoha, who said 'I'm working up to it' and meant it.\" Working up to what?"
+    },
+    {
+     "check": "fan2",
+     "verdict": "hit",
+     "quote": "Confused: Nanoha \"who said 'I'm working up to it' and meant it\" - working up to what? Can't place"
+    },
+    {
+     "check": "wide",
+     "verdict": "hit",
+     "quote": "\"I'm working up to it\" and \"That was its own small problem\": **too coy**, because I can't reconstruct the setup."
+    },
+    {
+     "check": "confusion",
+     "verdict": "hit",
+     "quote": "I don't know what Nanoha is working up to. It refers to an earlier moment I can't place."
+    },
+    {
+     "check": "judge_opus",
+     "verdict": "hit",
+     "quote": "Quotes a Ch1 line without saying what she was working up to (calling Natsuki by her first name)."
+    }
+   ],
+   "why": "Five checks find c2_0282–c2_0283 unplaceable."
+  },
+  {
+   "id": "A38",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "hit",
+     "quote": "Nanoha was in this whole chapter as a sticky note, a lit window and a paragraph in someone else's head. Natsuki liking her is a smart twist, but I'm missing her."
+    },
+    {
+     "check": "fan2",
+     "verdict": "hit",
+     "quote": "Nanoha is barely here (a sticky note, a lit window), so I can't be moved by her yet, and I feel her slipping out of the story."
+    },
+    {
+     "check": "wide",
+     "verdict": "hit",
+     "quote": "She's supposed to be the girl who quietly loves him, and this chapter gives her a sticky note (\"Again.\"), a lit window and a secondhand quote."
+    }
+   ],
+   "why": "All three readers say Nanoha is missing from Ch2."
+  },
+  {
+   "id": "A40",
+   "verdict": "miss",
+   "by": [],
+   "why": "Readers praised the texts; nobody asked for more emoji, stickers or distinct styles."
+  },
+  {
+   "id": "A42",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "wide",
+     "verdict": "hit",
+     "quote": "Took a second to line up names: narration says \"Mizuno,\" the speaker tag says \"Natsuki,\" friends say \"Nacchan.\""
+    },
+    {
+     "check": "confusion",
+     "verdict": "partial",
+     "quote": "Mizuno is never introduced here; I have to assume she is the red-haired kendo transfer I remember, and that she is in Kōhei's class."
+    }
+   ],
+   "why": "wide's surname-vs-tag mix-up is fixed by a full-name tag; confusion names the who's-who problem at the narration, not the tags."
+  },
+  {
+   "id": "A45",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "partial",
+     "quote": "That's six translator's notes nearly in a row (bogu, men, tenugui, kirikaeshi, waza, shiai-geiko), and almost every one repeats the gloss already in parentheses."
+    },
+    {
+     "check": "fan2",
+     "verdict": "partial",
+     "quote": "Dragged a little: the glossary pile-up starting at \"After the break, bogu (armor). The men (helmet) goes on last...\""
+    },
+    {
+     "check": "wide",
+     "verdict": "partial",
+     "quote": "\"her face still flushed from the men\" / \"laughing behind her men\" makes me read \"men\" as guys for half a second, even after the note."
+    },
+    {
+     "check": "confusion",
+     "verdict": "partial",
+     "quote": "There is no translator's note for debana, unlike the other terms."
+    },
+    {
+     "check": "judge_opus",
+     "verdict": "partial",
+     "quote": "'Show her men' reads as the English word and the feint can't be pictured from the words; the panel has to do all the work."
+    }
+   ],
+   "why": "Readers fault the volume of redundant notes, not untranslated terms; the others flag single kendo terms, never the scenes' overall load."
+  },
+  {
+   "id": "A48",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "hit",
+     "quote": "the texts already said \"i knew what he was going to do before he did it. every time,\" then a paragraph explains it again (\"you learned to read shoulders and feet ... That should have covered it.\")."
+    },
+    {
+     "check": "fan2",
+     "verdict": "hit",
+     "quote": "\"She didn't know why she'd cried... The match was harder to explain... It didn't feel like it covered it, and she didn't like that.\" in the interlude restates what the texts (\"i knew what he was going to do before he did it\") already showed."
+    },
+    {
+     "check": "wide",
+     "verdict": "hit",
+     "quote": "The interlude spells out the mystery: \"That should have covered it. / It didn't feel like it covered it, and she didn't like that.\""
+    },
+    {
+     "check": "judge_sonnet",
+     "verdict": "hit",
+     "quote": "Spells out her unease right after the paragraph that shows it."
+    }
+   ],
+   "why": "Three readers call c2_0278–c2_0279 on the nose; judge_sonnet proposes the author's cut of c2_0279."
+  },
+  {
+   "id": "A49",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "fan1",
+     "verdict": "hit",
+     "quote": "Same in the interlude: the texts already said \"i knew what he was going to do before he did it. every time,\" then a paragraph explains it again (\"you learned to read shoulders and feet ... That should have covered it.\"). \"She didn't know why she'd cried\" repeats what part 3 showed."
+    },
+    {
+     "check": "fan2",
+     "verdict": "hit",
+     "quote": "\"She didn't know why she'd cried... The match was harder to explain... It didn't feel like it covered it, and she didn't like that.\" in the interlude restates what the texts (\"i knew what he was going to do before he did it\") already showed."
+    },
+    {
+     "check": "wide",
+     "verdict": "hit",
+     "quote": "\"That should have covered it. / It didn't feel like it covered it, and she didn't like that.\": **explained** what the Chie texts had just shown."
+    },
+    {
+     "check": "judge_sonnet",
+     "verdict": "partial",
+     "quote": "Spells out her unease right after the paragraph that shows it."
+    }
+   ],
+   "why": "Readers say the interlude re-explains the chat; judge_sonnet flags only c2_0279 and treats the nine-years paragraph as showing."
+  },
+  {
+   "id": "A51",
+   "verdict": "miss",
+   "by": [],
+   "why": "Nobody flags the repeated 'six'; fan2 reconsidered the 'Six schools' paragraph and said it worked."
+  },
+  {
+   "id": "A52",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "fan2",
+     "verdict": "partial",
+     "quote": "The \"Chie had been her best friend in fourth grade, and again last year...\" backstory paragraph is a bit info-dumpy."
+    },
+    {
+     "check": "wide",
+     "verdict": "partial",
+     "quote": "Slight drag: \"Chie had been her best friend in fourth grade...\" through \"Chie was also more than two hundred miles away.\" A lump of backstory, though a short one."
+    }
+   ],
+   "why": "Readers call the Chie paragraph an info-dump or drag, not a misplaced beat that makes the dodge read as considered."
+  },
+  {
+   "id": "A53",
+   "verdict": "miss",
+   "by": [],
+   "why": "No check looks at phone layout."
+  }
+ ],
+ "liked": []
+}

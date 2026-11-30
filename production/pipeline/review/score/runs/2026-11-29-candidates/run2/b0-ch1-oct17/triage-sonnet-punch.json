@@ -1,0 +1,293 @@
+[
+ {
+  "rank": 1,
+  "ids": [
+   "c1_0233"
+  ],
+  "quote": "She did not let herself think about why it had needed deciding at all.",
+  "problem": "Names the subtext the window-against-the-wind line just carried; the interlude should end on the window.",
+  "fix": "Cut.",
+  "raised_by": [
+   "judge",
+   "fan1",
+   "fan2",
+   "diagnosis",
+   "triage"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 2,
+  "ids": [
+   "c1_0242"
+  ],
+  "quote": "She says it a little too clearly, the way you say something you'd like written down.",
+  "problem": "Narration decodes Nanoha's 'I like her' right after the interlude showed it, and has dense Kōhei suddenly read her subtext. Also a 'says it like / the way you' tic.",
+  "fix": "Cut.",
+  "raised_by": [
+   "judge",
+   "fan1",
+   "wide",
+   "diagnosis",
+   "lint"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 3,
+  "ids": [
+   "c1_0081"
+  ],
+  "quote": "A bike bell rings somewhere behind us and doesn't pass.",
+  "problem": "No visible job; three readers couldn't tell if someone was following them or it was scenery, and it never returns. Continuity notes it reads as an unplanned uncanny seed.",
+  "fix": "Cut.",
+  "raised_by": [
+   "judge",
+   "fan1",
+   "fan2",
+   "wide",
+   "continuity"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 4,
+  "ids": [
+   "c1_0010",
+   "c1_0047"
+  ],
+  "quote": "The fusuma to Mom's room is closed. / I knock twice on the fusuma.",
+  "problem": "Untranslated word on both uses, and the family situation hangs on that door; every reader had to guess it from 'the paper'.",
+  "fix": "Plain English both times ('the sliding door to Mom's room', 'the door').",
+  "raised_by": [
+   "judge",
+   "fan1",
+   "fan2",
+   "wide",
+   "confusion"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 5,
+  "ids": [
+   "c1_0064",
+   "c1_0065",
+   "c1_0066"
+  ],
+  "quote": "Because last year they put you in 1-C for five days during the exchange program. / That was a scheduling error. / That's what they want you to think.",
+  "problem": "The conspiracy bit runs ~14 lines and peaks at 'The pool is green.' The 1-C exchange chain is confusing (contradicts 'same class four years running'), reads as lore not a joke, and three readers skimmed it.",
+  "fix": "Cut the 1-C chain; let 'The pool is green.' be the button and go to 'I laugh.'",
+  "raised_by": [
+   "judge",
+   "fan2",
+   "wide",
+   "confusion",
+   "diagnosis"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 6,
+  "ids": [
+   "c1_0067"
+  ],
+  "quote": "I laugh. I can't help it.",
+  "problem": "'I can't help it' explains the laugh; the next line ('You laughed.') reports it again. Same shape as his earlier cut 'I laugh before I can decide not to' -> 'I laugh.'",
+  "fix": "'I laugh.'",
+  "raised_by": [
+   "diagnosis",
+   "triage"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 7,
+  "ids": [
+   "c1_0178"
+  ],
+  "quote": "Something about the way she says it makes me laugh.",
+  "problem": "Narration vouches for the line before it and tells the reader to find it funny; the laugh is a second one in a few lines. 'Something about' appears twice in the chapter.",
+  "fix": "Cut, or 'I laugh.'",
+  "raised_by": [
+   "diagnosis",
+   "lint",
+   "triage"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 8,
+  "ids": [
+   "c1_0132"
+  ],
+  "quote": "I don't know why that's the thing that sticks with me all through the opening ceremony.",
+  "problem": "The Fukuda reveal already landed (and 'She went looking for mine before her own' states it plainly). This narrates his reaction to it.",
+  "fix": "Cut. Keep c1_0131.",
+  "raised_by": [
+   "judge",
+   "fan1",
+   "fan2",
+   "wide",
+   "diagnosis"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 9,
+  "ids": [
+   "c1_0075",
+   "c1_0127"
+  ],
+  "quote": "She has to stretch to reach. She's always had to stretch to reach. / ...slipped through somewhere at elbow height",
+  "problem": "Nanoha's height is leaned on again and again (kitchen joke, 'up on her toes', 'stretch to reach' twice, 'elbow height'). c1_0075 restates c1_0074. Continuity also notes 'always had to stretch' contradicts the height history.",
+  "fix": "Cut c1_0075 and 'at elbow height'; keep the one kitchen joke.",
+  "raised_by": [
+   "judge",
+   "continuity",
+   "triage"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 10,
+  "ids": [
+   "c1_0093"
+  ],
+  "quote": "Grandpa says the Ōzakura's the best it's been in years. I'm helping him sweep up there Saturday.",
+  "problem": "Title word with no gloss: all readers had to guess it is a tree and where 'up there' is; one called it too coy.",
+  "fix": "Gloss it in the line (e.g. 'the Ōzakura, the big cherry at the shrine').",
+  "raised_by": [
+   "judge",
+   "fan1",
+   "fan2",
+   "wide",
+   "confusion"
+  ],
+  "confidence": "high"
+ },
+ {
+  "rank": 11,
+  "ids": [
+   "c1_0021"
+  ],
+  "quote": "I've got an egg with your name on it. That's basically a license.",
+  "problem": "Kōhei tops Akane's bit with a built punchline; one reader found it flat, no reaction from Akane, and the exchange runs straight on to 'That's sort of my point' without it.",
+  "fix": "Cut.",
+  "raised_by": [
+   "judge",
+   "diagnosis",
+   "wide"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 12,
+  "ids": [
+   "c1_0192"
+  ],
+  "quote": "It's not a big tour. The vending machine part is the most important.",
+  "problem": "Repeats the vending machine from the line before; no one reacts. Same shape as the vending-machine joke he said doesn't work.",
+  "fix": "Cut.",
+  "raised_by": [
+   "judge",
+   "diagnosis"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 13,
+  "ids": [
+   "c1_0111",
+   "c1_0115",
+   "c1_0116",
+   "c1_0117",
+   "c1_0118"
+  ],
+  "quote": "A sub roll has a hinge... / By that logic, a pancake is a cake. / ...I'll need a diagram. / Please don't.",
+  "problem": "The hot dog bit is ~14 lines; three readers skimmed or called it too long and an imported internet bit. 'That's a timestamp' is the one that lands; the sub roll, pancake and diagram lines are the flat ones.",
+  "fix": "Trim to the timestamp exchange and the seat theory; cut these.",
+  "raised_by": [
+   "fan1",
+   "fan2",
+   "wide",
+   "judge",
+   "diagnosis"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 14,
+  "ids": [
+   "c1_0226",
+   "c1_0227"
+  ],
+  "quote": "They both laughed, and the moment closed up, and it was fine. / It was fine.",
+  "problem": "Denial-by-repetition names the subtext the jet-lag exchange just showed.",
+  "fix": "End on 'They both laughed.'",
+  "raised_by": [
+   "judge",
+   "fan2",
+   "wide",
+   "diagnosis"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 15,
+  "ids": [
+   "c1_0190"
+  ],
+  "quote": "She looks almost startled, like she isn't used to being the one who gets asked.",
+  "problem": "Explains what 'Really? You'd do that?' already shows, and the interlude's 'never stayed anywhere long enough' covers it again.",
+  "fix": "Cut the explanation, keep 'For a second Mizuno doesn't say anything.'",
+  "raised_by": [
+   "judge",
+   "fan1",
+   "wide"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 16,
+  "ids": [
+   "c1_0203"
+  ],
+  "quote": "She noticed the faded rectangle on the wall where a trophy case used to be.",
+  "problem": "Of the three things she notices, only the stairs pays off; this is a no-job observed detail.",
+  "fix": "Cut that sentence.",
+  "raised_by": [
+   "judge"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 17,
+  "ids": [
+   "c1_0234"
+  ],
+  "quote": "Pickup is Tuesdays and Fridays now. Dad's handwriting on the calendar still says Monday, and tonight I went with the handwriting.",
+  "problem": "Three readers had to stop and work out the garbage logic (Monday night is already close to Tuesday pickup, so 'wrong day' doesn't read as wrong).",
+  "fix": "State plainly that he's following Dad's old day on purpose, and make Nanoha's complaint match.",
+  "raised_by": [
+   "fan1",
+   "fan2",
+   "wide"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "rank": 18,
+  "ids": [
+   "c1_0138"
+  ],
+  "quote": "like she's walking onto a court she's already won on.",
+  "problem": "'Court' is the wrong sport for a kendo girl and the image tries a bit hard.",
+  "fix": "'Floor' or 'dojo floor' instead of 'court'.",
+  "raised_by": [
+   "fan1",
+   "wide"
+  ],
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,41 @@
+{"findings": [
+{"ids":["c1_0132"],"quote":"I don't know why that's the thing that sticks with me all through the opening ceremony.","kind":"explains","problem":"The reveal (she looked for his name before her own) already landed in the line before; this narrates its significance.","fix":"cut","confidence":"high","rests_on":"P1, A49, A56"},
+{"ids":["c1_0234"],"quote":"She did not let herself think about why it had needed deciding at all.","kind":"explains","problem":"The window-against-the-wind simile already carries the subtext; this line names it, coy and on the nose.","fix":"cut","confidence":"high","rests_on":"P1, A37, A50"},
+{"ids":["c1_0227","c1_0228"],"quote":"The moment closed up, and it was fine. / It was fine.","kind":"explains","problem":"Narration announces the beat the exchange just showed, then says it twice.","fix":"cut c1_0227's second sentence; keep one plain 'It was fine.' or nothing","confidence":"medium","rests_on":"A48, A50"},
+{"ids":["c1_0215"],"quote":"Nanoha said it as lightly as she knew how. She'd had practice.","kind":"explains","problem":"Names Nanoha's hidden feeling that the scene is already showing; the unspoken drawer lines two beats later do this better.","fix":"cut","confidence":"medium","rests_on":"P1, A49"},
+{"ids":["c1_0237","c1_0238"],"quote":"You're taking out the trash on the wrong day. / I'm moving it closer to the right day.","kind":"joke","problem":"Pickup is Tuesday, so Monday night is the right night; the 'wrong day' bit and his comeback don't add up and the reader can't tell what's being joked about.","fix":"say it plainly (make the day actually wrong, or cut the comeback)","confidence":"medium","rests_on":"P3, P4, P2"},
+{"ids":["c1_0064","c1_0065","c1_0066"],"quote":"Because last year they put you in 1-C for five days during the exchange program.","kind":"joke","problem":"The conspiracy bit is funny through 'The pool is green'; the explanation tail is hard to follow (and sits oddly with 'same class four years running') and spends three more lines.","fix":"cut","confidence":"medium","rests_on":"P4, P3"},
+{"ids":["c1_0075"],"quote":"She's needed the extra inches since middle school.","kind":"overplayed","problem":"Fourth pass on Nanoha being short (0040, 0043, elbow height, here) plus 'Chibi'; the trait is leaned on until it's a refrain.","fix":"cut","confidence":"medium","rests_on":"A51, P1"},
+{"ids":["c1_0076"],"quote":"Her hands stay a second longer than the collar strictly needs.","kind":"explains","problem":"Narrates the romantic beat the collar CG already shows; the outline also says not to push the hands.","fix":"cut","confidence":"medium","rests_on":"A49, P1"},
+{"ids":["c1_0139"],"quote":"Her uniform looks like it was ironed by someone who meant it.","kind":"no-job","problem":"A clever observed detail with no job in the entrance and no payoff.","fix":"cut","confidence":"medium","rests_on":"P2"},
+{"ids":["c1_0134"],"quote":"the expression of a man who was born in a cardigan","kind":"joke","problem":"A narration quip with no one reacting; it reads as trying too hard and the reader may not register it as a joke.","fix":"cut","confidence":"medium","rests_on":"P1, P4"},
+{"ids":["c1_0010","c1_0047"],"quote":"The fusuma to Mom's room is closed.","kind":"term","problem":"Untranslated word on a key recurring image; no gloss on any use.","fix":"gloss it (sliding paper door)","confidence":"medium","rests_on":"P6b"},
+{"ids":["p_0009","p_0013"],"quote":"She says it like she's been waiting a very long time. / That someone was waiting for me.","kind":"overplayed","problem":"The 'waiting' idea is said in the dream and again in the wake-up summary; the closing lines explain what the dream already gave.","fix":"cut p_0009 (or p_0013)","confidence":"medium","rests_on":"P1, A49"},
+{"ids":["c1_0204"],"quote":"she said \"Oh,\" softly, like she'd been handed something.","kind":"no-job","problem":"Observed little detail plus a simile whose point isn't visible; the stair detail pays off later, this one doesn't.","fix":"cut","confidence":"medium","rests_on":"P2"}
+],
+"jokes":[
+{"ids":["c1_0032","c1_0033","c1_0034"],"lines":3,"reaction":true,"verdict":"lands","why":"Short, Kōhei's flat 'Again.' is the reaction."},
+{"ids":["c1_0040","c1_0041","c1_0042","c1_0043","c1_0044","c1_0045"],"lines":6,"reaction":true,"verdict":"lands","why":"Narration jab, instant retort, sister piles on, 'Traitor.'"},
+{"ids":["c1_0059","c1_0060","c1_0061","c1_0062","c1_0063","c1_0064","c1_0065","c1_0066","c1_0067"],"lines":9,"reaction":true,"verdict":"too long","why":"Escalates well and he laughs, but the pool explanation tail is muddled and runs past the payoff."},
+{"ids":["c1_0095"],"lines":1,"reaction":true,"verdict":"lands","why":"One line and Kōhei's follow-up shows he gets it."},
+{"ids":["c1_0102","c1_0105","c1_0106","c1_0107"],"lines":4,"reaction":true,"verdict":"lands","why":"Kōhei asks 'What's hmmm?' and Rika's non-answer is the joke."},
+{"ids":["c1_0108","c1_0111","c1_0112","c1_0114","c1_0115","c1_0116","c1_0117","c1_0118"],"lines":8,"reaction":true,"verdict":"lands","why":"Long but escalates and introduces both characters; 'Please don't.' signals the joke; diagram pays off at 0133."},
+{"ids":["c1_0125","c1_0126"],"lines":2,"reaction":true,"verdict":"lands","why":"Quick comeback and counter."},
+{"ids":["c1_0130","c1_0131"],"lines":2,"reaction":false,"verdict":"lands","why":"Setup and reveal that she looked for his name first; works as a beat, not just a gag."},
+{"ids":["c1_0134"],"lines":1,"reaction":false,"verdict":"too dry","why":"Quippy narration with no reaction."},
+{"ids":["c1_0141","c1_0143","c1_0144"],"lines":3,"reaction":true,"verdict":"lands","why":"Class laughs and claps."},
+{"ids":["c1_0156","c1_0157","c1_0158"],"lines":3,"reaction":true,"verdict":"lands","why":"His 'betrayed' reaction and her comeback."},
+{"ids":["c1_0193","c1_0194","c1_0197","c1_0198"],"lines":4,"reaction":true,"verdict":"lands","why":"Vending machine and 'I'm working up to it' both get a reply."},
+{"ids":["c1_0201","c1_0202"],"lines":2,"reaction":false,"verdict":"lands","why":"Self-deprecating deadpan, readable from context."},
+{"ids":["c1_0207","c1_0208"],"lines":2,"reaction":true,"verdict":"lands","why":"'Perfect.' is the reply and sets up her horror taste."},
+{"ids":["c1_0224","c1_0227"],"lines":2,"reaction":true,"verdict":"lands","why":"She laughs first, so it reads as a joke."},
+{"ids":["c1_0237","c1_0238"],"lines":2,"reaction":false,"verdict":"too dry","why":"Logic of 'closer to the right day' doesn't parse against the pickup days."},
+{"ids":["c1_0249","c1_0250","c1_0251","c1_0252","c1_0253"],"lines":5,"reaction":true,"verdict":"lands","why":"Impression, denial, catalogue, 'Secret.' Reveals character and hooks."}
+],
+"keep":[
+{"ids":["c1_0009"],"why":"Dad's handwriting he won't write over: character, and it pays off at c1_0235."},
+{"ids":["c1_0088"],"why":"'So you'd hear yourself say it.' Shows Nanoha's care in one line."},
+{"ids":["c1_0218"],"why":"The drawer she didn't mention: subtext through omission, callback restated."},
+{"ids":["c1_0223"],"why":"'Every day. For sixteen years.' Does the interlude's job."},
+{"ids":["c1_0251"],"why":"Face catalogue; teasing that reveals both of them."}
+]}

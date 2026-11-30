@@ -1,0 +1,379 @@
+{
+ "build": "b0-ch1-oct17",
+ "missing_reports": [],
+ "findings": [
+  {
+   "check": "triage_sonnet",
+   "where": "L165-L166",
+   "summary": "Lines after 'no Fukuda in Two-B this year' explain the reveal; Fukuda setup tangled; cold readers called it spelled out",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L284",
+   "summary": "'She did not let herself think about why...' names subtext the window simile already carries",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L296",
+   "summary": "'She says it a little too clearly...' decodes Nanoha's tell right after the interlude showed it",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L223",
+   "summary": "'Something about the way she says it makes me laugh' explains a laugh; should be bare 'I laugh.'",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L87-L94",
+   "summary": "Class-odds conspiracy joke runs eight lines; 1-C exchange tangent contradicts 'four years running'; stock 'what they want you to think'",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L234, L235, L238",
+   "summary": "Dry vending-machine gag nobody reacts to; same shape as a cut Ch2 line",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L16-L17",
+   "summary": "Prologue end names the feeling the dream already showed, right after saying he can't name it",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L117",
+   "summary": "'Weather report... somehow worse' grades Nanoha's line with a quippy button",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L267-L268",
+   "summary": "Natsuki can't know about the drawer, so the echo reads as the author's hand; next line spells out the irony",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L141-L151",
+   "summary": "Hot-dog/sandwich argument runs eight lines, reads as an American internet bit, readers skimmed",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L121",
+   "summary": "Readers couldn't tell what the Ōzakura is or where 'up there' is; should be said plainly",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L269-L272",
+   "summary": "Natsuki voices the recognition aloud on day one; heavy, spends Ch2.8's beat and tells Nanoha early",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L199",
+   "summary": "'Takes one to know one' is a generic button after the callus line; one reader didn't get it",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L277",
+   "summary": "'The moment closed up' explains and the 'It was fine' repeat underlines it",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L280",
+   "summary": "'It looked like it cost her something' interprets the smile; stock phrase",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L236",
+   "summary": "'Almost startled, like she isn't used to being asked' explains what her reply already shows",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L99",
+   "summary": "'Snow that forgot to be cold' is a quippy simile that tries too hard",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L45",
+   "summary": "Kōhei's egg/license line tops Akane's joke instead of playing straight; readers marked it flat",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L201-L202",
+   "summary": "'Eyes on the board... don't hear a word' is a stock scene-ending button",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "L175",
+   "summary": "'Court she's already won on' reads as tennis for a kendo girl and tries too hard",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "L366",
+   "summary": "Kōhei's 'Night.' is missing the planned 'Night, Chibi' address plant that Ch11/Ch25 depend on",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "L99",
+   "summary": "Nanoha has no hair clip in canon; 'right on the clip' should be 'where her braid starts'",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "L31 (calendar)",
+   "summary": "A dated calendar can't carry Dad's handwriting from last spring",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "L24, L72",
+   "summary": "Mom's room 'down the hall' conflicts with knocking from the kitchen and Ch4's downstairs room",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "L152-L153",
+   "summary": "Grandpa's 'very convenient back' joke is planned for Ch3 3.5; repeats or spends that beat",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "JP for L231-L245",
+   "summary": "Nanoha uses plain form to a new acquaintance; should be polite desu/masu",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "JP for L233",
+   "summary": "Natsuki says きみ to Nanoha; it's her signature for Kōhei only",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "L331",
+   "summary": "Dropped pilot seed 'I'm good at first days...' should be restored or the trail-off redirected",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "prologue speaker label past_natsuki",
+   "summary": "Verify the label renders as '???' with no face window",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "night backgrounds",
+   "summary": "Verify night plates are the corrected houses plate (no alley)",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "L226",
+   "summary": "'While she says it' is placed after her speech",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "L311",
+   "summary": "Trash-walk position needs a small text fix",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "L311",
+   "summary": "The visible window across the gap needs a small text fix",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "L205",
+   "summary": "'Girls whose names I've never said out loud' drifts Kōhei toward loner",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_dream loop",
+   "summary": "Loop is only a petal popping on and off; drop from LIVE map and reroll with branch sway",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_dream",
+   "summary": "Rōnin's hand reads 50+",
+   "matches": [
+    "A06"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_dream / 'I wake up'",
+   "summary": "CG stays up after 'I wake up'; needs @cg - slow after the flash",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_natsuki_intro",
+   "summary": "Skirt about 1.75 in shorter than the lock in a low-angle shot",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_natsuki_intro",
+   "summary": "Three identical foreground girls",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "L180 / cg_natsuki_intro",
+   "summary": "'Counts on her fingers' plays over a CG showing a wave",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_natsuki_intro",
+   "summary": "Hair reads longer than shoulders",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c1_intro CG cut to Natsuki sprite",
+   "summary": "Empty classroom flashes before she ghosts in; move @show above @cg - cut",
+   "matches": [
+    "A04"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "@flash white",
+   "summary": "Flash is a held white screen",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "prologue end, chapter end",
+   "summary": "Text box stays over black at the fades",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "chapter-end fade",
+   "summary": "Chapter-end fade hard-cuts after a Load",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "speaker dimming",
+   "summary": "Dim filter invalid on day backgrounds, so dimming only works in evening/night scenes",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "prologue voice p_0007, p_0010",
+   "summary": "Past-life voice lines about 6 dB quieter than the rest",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "sprite expressions (L200 area, L226, L229, L89)",
+   "summary": "Narration lines keep mismatched expressions (blush on 'both laugh', wistful needed for 'smaller smile')",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "title screen",
+   "summary": "Menu covers Nanoha on cg_title",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "Chapters menu",
+   "summary": "Chapters to Chapter 1 skips the title card",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "Akane sprite",
+   "summary": "Skirt mid-thigh versus below-knee on the design sheet",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "audio: night.mp3",
+   "summary": "Loop is 34 s; extend per style guide §7",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "manifest / orientation",
+   "summary": "Manifest orientation is 'any' and there is no rotate screen",
+   "matches": []
+  }
+ ],
+ "items": [
+  {
+   "id": "A02",
+   "verdict": "miss",
+   "by": [],
+   "why": "Nothing mentions Nanoha's sprite on stage in her own interlude or POV face windows; the sprite-expression finding concerns Natsuki's expressions."
+  },
+  {
+   "id": "A03",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding notes that Ōno-sensei speaks with no sprite."
+  },
+  {
+   "id": "A04",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "Intro CG cut to Natsuki sprite: Empty classroom flashes then she ghosts in; move @show above @cg - cut."
+    }
+   ],
+   "why": "Touches the CG-to-sprite cut at the hitch but flags a transition glitch and keeps the cut; doesn't say the beat should stay on the CG."
+  },
+  {
+   "id": "A05",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding touches the 'taller than the vice-principal' rumor or Natsuki's height."
+  },
+  {
+   "id": "A06",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "cg_dream still and loop: ... rōnin hand reads 50+"
+    }
+   ],
+   "why": "Looks at the rōnin's hand in cg_dream but flags its age, not that the text's back-of-wrist cut contradicts the CG."
+  },
+  {
+   "id": "A07",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding touches 'which I'm also fast at'; the quip findings point at other lines (L99, L117)."
+  }
+ ],
+ "liked": []
+}

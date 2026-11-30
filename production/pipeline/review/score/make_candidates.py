@@ -16,7 +16,8 @@ in earlier sittings (each build's own text). Stages, each after the one before h
   E  triage (it reads the baseline run's kept checks plus this run's candidates)
   F  one matcher per build on the triage lists
 
-Usage: python3 make_candidates.py SCRATCH RUN STAGE   (after setup.sh SCRATCH; RUN is 1 or 2)
+Usage: python3 make_candidates.py SCRATCH RUN STAGE [TRIAGE_MODELS]   (after setup.sh SCRATCH; RUN is 1 or 2;
+       TRIAGE_MODELS for stages E and F, e.g. "sonnet"; both by default)
 Writes SCRATCH/c<RUN>/prompts/<STAGE>/*.md and a manifest (name, model, prompt) to launch one fresh agent per file:
   "Your instructions are in FILE. Read it and follow it exactly."
 Run 1's triage reads baseline run A's kept checks (runs/2026-11-22-baseline), run 2's reads run B's (2026-11-22-run2).
@@ -27,6 +28,7 @@ K = os.path.dirname(os.path.abspath(__file__))
 REVIEW = os.path.dirname(K)
 CAND = os.path.join(REVIEW, "candidates")
 S, RUN, STAGE = os.path.abspath(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
+TRIAGE_MODELS = sys.argv[4].split(",") if len(sys.argv) > 4 else ["opus", "sonnet"]   # stages E and F
 C = os.path.join(S, f"c{RUN}")
 BASE = os.path.join(K, "runs", "2026-11-22-baseline" if RUN == 1 else "2026-11-22-run2")
 BUILDS = json.load(open(os.path.join(K, "builds.json")))["builds"]
@@ -296,14 +298,14 @@ def main():
                           ("judge_sonnet", f"{R}/judge-sonnet.json")], extra)
     elif STAGE == "E":
         for bid in (b0, b1, b2, b3):
-            for m in ("opus", "sonnet"):
+            for m in TRIAGE_MODELS:
                 triage(bid, m)
     elif STAGE == "F":
         extra = "For these punch lists, every entry in each file is a finding."
         for bid in (b0, b1, b2, b3):
             R = os.path.join(C, "runs", bid)
-            matcher(bid, [("triage_opus", f"{R}/triage-opus-punch.json"), ("triage_opus_other", f"{R}/triage-opus-other.json"),
-                          ("triage_sonnet", f"{R}/triage-sonnet-punch.json"), ("triage_sonnet_other", f"{R}/triage-sonnet-other.json")], extra)
+            matcher(bid, [x for m in TRIAGE_MODELS for x in ((f"triage_{m}", f"{R}/triage-{m}-punch.json"),
+                                                            (f"triage_{m}_other", f"{R}/triage-{m}-other.json"))], extra)
     with open(os.path.join(C, "prompts", STAGE, "manifest.tsv"), "w") as f:
         f.writelines(f"{n}\t{m}\t{p}\n" for n, m, p in MANIFEST)
     print(f"run {RUN} stage {STAGE}: {len(MANIFEST)} prompts")

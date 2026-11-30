@@ -1,0 +1,402 @@
+{
+ "build": "b3-ch3-nov2",
+ "missing_reports": [],
+ "findings": [
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0089, c3_0090",
+   "summary": "Manga reshelved 'exactly between volumes five and seven' and the 'Hey—' have no point; cut",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0120",
+   "summary": "Narration explains what the straight face/laughing eyes showed; 'Hoshikawa' unknown; first-years bowing can't have happened yet",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0310, c3_0065, c3_0066",
+   "summary": "Readers can't tell what the container, the close-up and 'them' are; say plainly it's her proof-she-ate photo and pills",
+   "matches": [
+    "A54"
+   ]
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0285, c3_0412",
+   "summary": "Karaage/kinpira unglossed; kinpira 'Monday mornings' aside lands nowhere",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0080",
+   "summary": "'It lands somewhere I wasn't guarding.' names the feeling already delivered; cut",
+   "matches": [
+    "A56"
+   ]
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0368",
+   "summary": "'like everyone does' repeats c3_0181",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0311",
+   "summary": "'The sleeve in the corner of the second photo.' points at the clue Akane's line already flagged; cut",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0308",
+   "summary": "'I tell myself that all the way to the door.' explains the irony; on the nose",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0332",
+   "summary": "'men' unglossed in the kendo scene",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0322",
+   "summary": "'Chibi' unglossed",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0085",
+   "summary": "'It's always two against one in this house.' tags the joke; flat; cut",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0367",
+   "summary": "'I don't notice I've stopped being tired...' states the takeaway; cut",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0276",
+   "summary": "Quippy, American-school gym simile narrates the feeling",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0343, c3_0352, c3_0430",
+   "summary": "Callbacks to the bridge and Monday lunch that readers couldn't place; anchor or drop",
+   "matches": [
+    "A59"
+   ]
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0402",
+   "summary": "'It' is ambiguous after 'Looks like rain tomorrow'; name 'just stopping for a rest'",
+   "matches": [
+    "A64"
+   ]
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0131",
+   "summary": "Narration explains why he goes quiet; the silence shows it",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0125, c3_0126",
+   "summary": "Kōhei points at the echo and Nanoha adds a tidy button; cut both",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet",
+   "where": "c3_0328",
+   "summary": "'Already there' beat repeats c3_0329 and Ch2; cut",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_window, cg_window_sill, cg_window_sill_turn (iPad)",
+   "summary": "Text box and face window cover the rabbit on iPad, so tail/turn lines describe unseen art",
+   "matches": [
+    "A57"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c3_0313-c3_0314",
+   "summary": "CG change: new pose snaps in, old pose ghosts back, then settles",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c3_0113-c3_0118, cg_window_sill",
+   "summary": "Text turns the rabbit to the window but the CG shows its back for six lines",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_window_sill_turn, c3_0314, c3_0164",
+   "summary": "Rabbit turn is ~20-30 degrees, not a quarter turn; payoff lost",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_window_sill (c3_0119-c3_0437)",
+   "summary": "Nanoha's open-mouth smile contradicts 'face perfectly straight' and holds through serious lines",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c3_0164",
+   "summary": "'On her side of the glass' but the rabbit is in front of the sash",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_window* (c3_0100)",
+   "summary": "Scrunchie ordinary size, not 'enormous'",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_window* vs bg_kohei_room_night",
+   "summary": "Curtains and sashes disagree between the window CG and the room plate/text",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_tree_natsuki (c3_0368-c3_0369)",
+   "summary": "Sweats form-fitting, crop at upper thighs (content rule), ponytail too wide, no camera strap",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_tree_natsuki then c3_0185",
+   "summary": "CG shows path and lantern empty, but the next line has Nanoha sweeping there",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_tree_natsuki living still",
+   "summary": "Loop doesn't close (ponytail/canopy snap); 84 frames vs 96 recorded",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_tree_natsuki, cg_tree_light (c3_0182, c3_0386)",
+   "summary": "'Low' branch reads far above head height; light not clearly under the branch",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "cg_lunch (c3_0411-c3_0416)",
+   "summary": "Kōhei's sleeves wrong color, six miso bowls for seven, garden cherry reads as a second Ōzakura",
+   "matches": [
+    "A66"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c3_0060-c3_0088",
+   "summary": "Akane 'asleep on the sofa' but sofa empty and sprite standing; blanket line over standing sprite; nothing moves her to bed",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c3_0082",
+   "summary": "'your TV is bigger' contradicts the art",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c3_0285 (bg change)",
+   "summary": "Emi's line lingers 1-1.5 s over the empty new room",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "Kōhei's face windows, c3_0102-c3_0322, c3_0344-c3_0420",
+   "summary": "Face windows show the school blazer at night and on Saturday; no home set",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "Nanoha sprite at the shrine (c3_0185, tea, steps); c3_0405",
+   "summary": "Wrong (home) sprite, no broom while sweeping; Natsuki lacks practice bag and holds the camera one-handed",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c3_0388",
+   "summary": "Camera 'pointed at the branch' is a new signal tying Natsuki to the light, against canon; aim at Kōhei only",
+   "matches": [
+    "A55"
+   ]
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c3_0127, c3_0321",
+   "summary": "'down the lane' conflicts with canon (no lane between the houses)",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c3_0434 (Japanese)",
+   "summary": "Japanese line adds a name the English lacks",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c3_0432-c3_0437",
+   "summary": "Draft settles parts of Akane's diagnosis (canon Open) and names Dad's illness; medication needs [P] record",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "Genji sprite",
+   "summary": "Height given in plain inches '58 inches', scale too large vs Natsuki, clipped at left edge",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c3_0313-c3_0314 timer; c3_0072-c3_0073, c3_0407-c3_0408",
+   "summary": "Fragile fixed-timer CG removal; name tag overlaps fading face window ~3 frames",
+   "matches": []
+  },
+  {
+   "check": "triage_sonnet_other",
+   "where": "c3_0372-c3_0374; pilot-notes; c3_0413",
+   "summary": "Natsuki's source for the shrine dropped; pilot-notes detail not in script; Kazuo at work Saturday is a loose [P]",
+   "matches": [
+    "A66"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "A54",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "partial",
+     "quote": "All readers and the confusion check had to guess what the container is, what the close-up is, and what 'them' are. Without that, the whole opening reads as a puzzle with no stakes."
+    }
+   ],
+   "why": "Same photo line (c3_0310), but it names not knowing what the photo is, not the reading that Kōhei controls her; its 'proof-she-ate' fix doesn't address that."
+  },
+  {
+   "id": "A55",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "Natsuki's camera is 'pointed at the branch, at me' the moment before the light appears there. Canon allows no new signal tying her to the light; aim it at Kōhei only. Readers read this beat as a plus, so check with the author."
+    }
+   ],
+   "why": "Touches c3_0388 as an extra signal, but frames it as canon, keeps the beat (re-aim), calls it a plus, and ignores the tea follow-up c3_0392-c3_0394."
+  },
+  {
+   "id": "A56",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "hit",
+     "quote": "Narration names the feeling that Akane's 'That's why I didn't call.' already delivered (same pattern as the cut c1_0227 'The moment closed up'). ... Cut."
+    }
+   ],
+   "why": "Same line, same on-the-nose problem."
+  },
+  {
+   "id": "A57",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "On iPad the text box and Kōhei's face window cover the rabbit (body, tail), so lines about its tail and turn describe things the player can't see."
+    }
+   ],
+   "why": "Same CGs and same iPad text-box overlap, but it names the rabbit being covered, not Nanoha's face; its fix moves the rabbit."
+  },
+  {
+   "id": "A58",
+   "verdict": "miss",
+   "by": [],
+   "why": "Nothing at c3_0336; the callback finding names only the bridge, Monday lunch and c3_0430."
+  },
+  {
+   "id": "A59",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "hit",
+     "quote": "Callbacks to earlier scenes (the bridge, Monday lunch) that every reader failed to place, so the lines are lost. The bridge comes up three times."
+    }
+   ],
+   "why": "Points at c3_0343 and names the unplaceable bridge callback; fix is to anchor it."
+  },
+  {
+   "id": "A61",
+   "verdict": "miss",
+   "by": [],
+   "why": "Nothing at c3_0351 or on its tone."
+  },
+  {
+   "id": "A62",
+   "verdict": "miss",
+   "by": [],
+   "why": "Nothing at c3_0359."
+  },
+  {
+   "id": "A64",
+   "verdict": "hit",
+   "by": [
+    {
+     "check": "triage_sonnet",
+     "verdict": "hit",
+     "quote": "'It' is ambiguous: it follows 'Looks like rain tomorrow' but the odd thing is 'Just stopping for a rest'. A reader wasn't sure which he meant."
+    }
+   ],
+   "why": "Same passage (c3_0402), same 'it' reads-as-the-rain problem."
+  },
+  {
+   "id": "A65",
+   "verdict": "miss",
+   "by": [],
+   "why": "No finding on the cardigans or Akane's outfit resembling Nanoha's."
+  },
+  {
+   "id": "A66",
+   "verdict": "partial",
+   "by": [
+    {
+     "check": "triage_sonnet_other",
+     "verdict": "partial",
+     "quote": "Kōhei's sleeves are sage gray-green with no school cuff; only six miso bowls for seven diners, his place bare against 'Miso soup for everyone'. The garden cherry tree outside the window reads as a second Ōzakura."
+    }
+   ],
+   "why": "Same CG (and another entry touches c3_0413 for Kazuo at work), but neither raises the seating."
+  }
+ ],
+ "liked": [
+  {
+   "id": "L01",
+   "flagged": false,
+   "by": []
+  },
+  {
+   "id": "L02",
+   "flagged": false,
+   "by": []
+  }
+ ]
+}
