@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the author's review page from a scene list.
 
-    python3 production/scene-list/build_page.py story/scene-list.md out.html [--key pass1] [--tables]
+    python3 production/scene-list/build_page.py story/scene-list.md out.html [--key pass1] [--tables] [--full]
 
 The scene list is the source. This script reads it, checks its shape, writes a
 single-file review page (one row per scene with Keep / Change / Cut and a note
@@ -34,6 +34,18 @@ shows both on every scene, counts them per chapter and can hide Kōhei's scenes.
 
 A scene tagged flag is one whose point is something physically happening but which has
 neither a CG nor manga; an indented "- *Flag:* ..." line under it says what is suggested.
+
+Pass 2, a Part written in full (from Nov 29; README section 3): the scene's own line becomes what
+happens, in two or three sentences, and indented lines under it carry the rest of the entry:
+
+      - *When, where, who:* one line.
+      - *What changes:* one line.
+      - *Shown:* what the picture or the manga is (needed on any scene that isn't plain sprites).
+      - *Uncanny or dread:* whose, and what (needed on any scene tagged uncanny or dread).
+
+Run with --full on a file written this way (production/scene-list/pass2/part1.md is the first): it
+stops on a scene with no "When, where, who" or "What changes" line, and on a missing Shown or
+Uncanny line. Without --full the four lines are optional, so the list of record still builds.
 """
 import json
 import re
@@ -57,6 +69,8 @@ SCENE = re.compile(r"^- \*\*(\S+) (.+?)\.\*\* (.+?)(?: \*\(([^()]*)\)\*)?$")
 CALL = re.compile(r"^\s+- \*Your call:\* (.+)$")
 CHANGED = re.compile(r"^\s+- \*Changed:\* (.+)$")
 FLAG = re.compile(r"^\s+- \*Flag:\* (.+)$")
+FULL = {"where": re.compile(r"^\s+- \*When, where, who:\* (.+)$"), "moves": re.compile(r"^\s+- \*What changes:\* (.+)$"),
+        "pictures": re.compile(r"^\s+- \*Shown:\* (.+)$"), "beat": re.compile(r"^\s+- \*Uncanny or dread:\* (.+)$")}
 QUESTION = re.compile(r"^- \*\*(Q\d+)\.\*\* (.+?)(?: \*\(What I'd do: (.+)\)\*)?$")
 
 
@@ -164,7 +178,8 @@ def parse(text):
                     k = int(t[3:]) if t.startswith("CG×") else 1
                     chap["counts"][base] = chap["counts"].get(base, 0) + k
             scene = {"id": m.group(1), "title": m.group(2), "line": m.group(3), "tags": [t for t in tags if not t.startswith("head:")],
-                     "head": head, "shown": shown(tags), "call": "", "changed": "", "flag": ""}
+                     "head": head, "shown": shown(tags), "call": "", "changed": "", "flag": "",
+                     "where": "", "moves": "", "pictures": "", "beat": ""}
             chap["scenes"].append(scene)
             continue
         m = CALL.match(raw)
@@ -178,6 +193,15 @@ def parse(text):
         m = FLAG.match(raw)
         if m and scene is not None:
             scene["flag"] = m.group(1)
+            continue
+        hit = False
+        for key, rx in FULL.items():
+            m = rx.match(raw)
+            if m and scene is not None:
+                scene[key] = m.group(1)
+                hit = True
+                break
+        if hit:
             continue
         if line.startswith("- ") or line.startswith("  - "):
             problems.append(f"line {n}: list item not in shape: {line[:70]}")
@@ -229,6 +253,16 @@ def check(data):
                     problems.append(f"{s['id']}: no head tag")
                 if ("flag" in s["tags"]) != bool(s["flag"]):
                     problems.append(f"{s['id']}: the flag tag and the Flag line must come together")
+                if data.get("full"):
+                    for key, label in (("where", "When, where, who"), ("moves", "What changes")):
+                        if not s[key]:
+                            problems.append(f"{s['id']}: no '{label}' line")
+                    if s["shown"] != "sprites" and not s["pictures"]:
+                        problems.append(f"{s['id']}: shown as {s['shown']} but no 'Shown' line")
+                    if ("uncanny" in s["tags"] or "dread" in s["tags"]) and not s["beat"]:
+                        problems.append(f"{s['id']}: tagged uncanny or dread but no 'Uncanny or dread' line")
+                    if ("Rev" in s["tags"]) != bool(s["changed"]):
+                        problems.append(f"{s['id']}: the Rev tag and the Changed line must come together")
             c["heads"] = {h: sum(1 for s in c["scenes"] if s["head"] == h) for h in HEAD_ORDER}
     return problems
 
@@ -317,6 +351,7 @@ def main(argv):
     text = src.read_text(encoding="utf-8")
     data, problems = parse(text)
     data["need_heads"] = any(s["head"] for c in chapters(data) for s in c["scenes"])
+    data["full"] = "--full" in argv
     problems += check(data)
     if "--tables" in argv:
         if T_START not in text or T_END not in text:

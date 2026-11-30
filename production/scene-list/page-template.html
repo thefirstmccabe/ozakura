@@ -81,6 +81,8 @@ summary .tally{margin-left:auto;color:var(--soft);font-size:14px;font-variant-nu
 .flagnote b{color:var(--change)}
 .chg{grid-column:2;margin:0;padding:2px 10px;border-left:3px solid var(--accent);font-size:16px;color:var(--soft)}
 .chg b{color:var(--accent)}
+.fld{grid-column:2;margin:0;font-size:16px;color:var(--soft)}
+.fld b{font-weight:700;color:var(--ink,inherit)}
 .whatchanged{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
 .whatchanged summary{font-weight:700;cursor:pointer;min-height:32px}
 .whatchanged ul{margin:8px 0 4px;padding-left:20px}
@@ -122,7 +124,7 @@ h3{font-size:17px;margin:8px 0 0}
 @media (max-width:480px){
   body{font-size:16px}
   .scene{grid-template-columns:1fr}
-  .chips,.call,.chg,.flagnote,.react{grid-column:1}
+  .chips,.call,.chg,.fld,.flagnote,.react{grid-column:1}
 }
 @media (prefers-reduced-motion: no-preference){ html{scroll-behavior:smooth} }
 </style>
@@ -287,6 +289,9 @@ function sceneRow(s){
   if(s.call) row.className += ' needsyou';
   row.appendChild(el('div', 'id', s.id));
   var p = el('p', 'txt'); p.appendChild(el('b', null, s.title + '. ')); p.appendChild(document.createTextNode(s.line)); row.appendChild(p);
+  [['where', 'When, where, who: '], ['moves', 'What changes: '], ['pictures', 'Shown: '], ['beat', 'Uncanny or dread: ']].forEach(function(f){
+    if(s[f[0]]){ var q = el('p', 'fld'); q.appendChild(el('b', null, f[1])); q.appendChild(document.createTextNode(s[f[0]])); row.appendChild(q); }
+  });
   if(s.changed){ var g = el('p', 'chg'); g.appendChild(el('b', null, 'What changed: ')); g.appendChild(document.createTextNode(s.changed)); row.appendChild(g); }
   if((s.tags && s.tags.length) || s.head) row.appendChild(chipsFor(s));
   if(s.flag){ var f = el('p', 'flagnote'); f.appendChild(el('b', null, 'Nothing shows it yet: ')); f.appendChild(document.createTextNode(s.flag)); row.appendChild(f); }
