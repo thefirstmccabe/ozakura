@@ -4,6 +4,14 @@ Four fresh readers on Opus, one for each persona in `reader-prompt.md` (R4 is mo
 
 **Read this as leads, not verdicts.** Four readers, one run, never scored against the author's punch lists. They read a few sentences per scene, not prose, so they can't judge lines or jokes as written. They were told to open nothing else, and each listed only its own three files. They are not perfectly blind: an agent spawned from a Project thread starts with the memory index, whose line for this project names the wolf legend and three of the cast.
 
+## Asked or volunteered (added Nov 30, after the author asked whether the readers were led)
+Some of these findings were asked for by name, and should be discounted. The sheets are in `reader-prompt.md`.
+- **Asked by name, so discount heavily:** the turns between the two girls (the sheet asked whether anything felt "arranged… to keep things even"; in the Kyoto trial nobody was asked and 7 of 16 raised it themselves). Kōhei being acted upon (the sheet asked whether "things mostly happen to him"; two had said so unasked after Ch4). Nothing moving between Kōhei and Nanoha (the sheet asked whether anything changed in each pair; two also said unasked that they wanted a real scene between them).
+- **Forced to name something:** the status bar and the quiet war ("which sound like they are trying too hard"), the form and the other cuts ("name what you'd cut"), Rika ("was anyone missing"). What counts there is agreement: all four named the status bar and the form.
+- **Volunteered:** the mother's door (three, across three different questions), the dark thread going quiet (two), Natsuki's signs stacking up (one), "the romance needs to move soon or I'll start skimming" (one), the hiker's trail markers noticed (four).
+- **The scores:** four readers on one model gave identical numbers on several questions (8, 8, 8, 8 for Ch6; 7, 7, 7, 7 for Kōhei). Treat each as one opinion.
+- **The author's view (Nov 30):** movement in every chapter is not the primary concern; by the genre's standards the story already moves fast. So "nothing moved" is not a defect to fix. The one change made on that ground alone is the new scene 6.7.
+
 ## The numbers
 | | After Ch4 | After Ch7 |
 |---|---|---|

@@ -75,3 +75,28 @@ Q13: Anything confusing, unearned or too convenient? ("Nothing" is a fine answer
 Q14: keep reading — __/10. How much do you want to keep reading, and what do you most want to find out?
 Q15: The three scenes that stay with you from everything you've read (scene numbers, and a few words each).
 Q16: List every file you opened during this test.
+
+## Sheet from Part 2 on
+**The author's call (Nov 30), after Part 1's run.** He asked what the readers were being asked and whether the feedback was being led. It was, in part: "did anything feel arranged… to keep things even between the two girls" and "does he do enough, or do things mostly happen to him" each hand the reader a complaint, and all four duly made it. "Did anything change between…" is the planner's question, not a reader's: a reader knows whether they are bored, not whether a relationship has advanced. His words: "I'm not sure the pointed ones are even worth asking. Maybe the smiling one. The scene you cut, maybe." And: "we're being too primed to make sure there's some sort of plot development, some sort of relationship movement in every chapter. By rom-com visual novel or manga standards, this piece has a blistering pace. I don't think that's really our primary concern."
+
+So from Part 2 on every stop uses the sheet below and nothing else. Part 1's two sheets above stay as the record of what its readers were asked; **read Part 1's findings with that in mind** (`part1-readers.md` now says which were asked for and which were volunteered).
+
+- What Story checks itself, on the outline, and no longer asks readers: who is absent (the presence table), whether the turns between the two girls show, whether Kōhei acts.
+- **Not a test at all, by his call:** whether something moves in every chapter. A chapter may simply be good company.
+- A question about one scene ("How did 12.3 land for you?") is allowed only for a scene Story invented and needs a read on. It is sent as a separate message after that stop's answers are saved, and its answer goes in `stopNb.md`, so it can't color the open answers.
+- Four readers on one model gave four identical scores to several questions in Part 1. Treat each number as one opinion.
+
+===== STOP {N}: questions =====
+You have read through {WHERE}. Answer every question. Numbers first, then one sentence (two at most) unless a question asks for more.
+
+ANSWER SHEET (copy these labels into stop{N}.md and fill them in)
+Q1: ends up with — Nanoha __% / Natsuki __% / neither __%. Why, in a sentence. (The three add to 100.)
+Q2: want — Nanoha __% / Natsuki __%. Who do YOU want him to end up with, and how is your heart split? (The two add to 100.)
+Q3: care — Nanoha __/10, Natsuki __/10. How much do you care about each girl? A sentence each.
+Q4: dream woman — Nanoha __% / Natsuki __% / someone else __%. Who is the woman in his dreams? A sentence. (If the story has told you outright, write TOLD and her name.)
+Q5: keep reading — __/10. How much do you want to keep reading, and what do you most want to find out?
+Q6: The three scenes that stay with you from this sitting (scene numbers, and a few words each).
+Q7: Anything confusing, or that didn't sit right with you? ("Nothing" is a fine answer.)
+Q8: Did anything make you smile or laugh? Did anything fall flat? Scene numbers, a few words each. ("Nothing" is a fine answer to either.)
+Q9: If one scene from this sitting had to go, which one, and why?
+(At the last stop only) Q10: List every file you opened during this test.
