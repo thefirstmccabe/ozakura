@@ -1,6 +1,6 @@
 # Pass 2, Part 1: what the outline readers said (Nov 30)
 
-Four fresh readers on Opus, one for each persona in `reader-prompt.md` (R4 is modeled on the author's taste), read Part 1 as a treatment in two sittings: Chapter 0 to Ch4, then Ch5 to Ch7. Their raw answers and the exact text they read are in `readers/part1/`. The Part they read is commit `d523281`; `part1.md` has been revised since.
+Four fresh readers on Opus, one for each persona in `reader-prompt.md` (R4 is modeled on the author's taste), read Part 1 as a treatment in two sittings: Chapter 0 to Ch4, then Ch5 to Ch7. Their raw answers and the exact text they read are in `readers/part1/`. The Part they read is commit `d523281`. `part1.md` was revised from them and then, the same evening, mostly put back (see "What Story changed").
 
 **Read this as leads, not verdicts.** Four readers, one run, never scored against the author's punch lists. They read a few sentences per scene, not prose, so they can't judge lines or jokes as written. They were told to open nothing else, and each listed only its own three files. They are not perfectly blind: an agent spawned from a Project thread starts with the memory index, whose line for this project names the wolf legend and three of the cast.
 
@@ -53,7 +53,9 @@ Averages of four. "Someone else" is the tree's spirit or Nanoha's vanished frien
 - R2: Akane is "mostly a worry and a plot device" after Ch4; by Ch7 all four liked her scenes.
 
 ## What Story changed (see `part1.md`, "What changed in this revision")
-6.1 (Nanoha in the scene), 6.7 (new: he notices the alarm), 5.5 (the bridge, alone, from the form), 5.2 (Natsuki sees the form), 5.6 (a concrete offer), 5.8 (the two girls want the prize differently), 6.4 (the contest gets an ending), 7.1 and 7.5 (the status bar moves; her reaction; one line for Natsuki's thread), 4.1 (one plain sentence about the door), 3.2 (Dad's cancer, as built).
+**First (Nov 30, afternoon):** 6.1 (Nanoha in the scene), 6.7 (new: he notices the alarm), 5.5 (the bridge, alone, from the form), 5.2 (Natsuki sees the form), 5.6 (a concrete offer), 5.8 (the two girls want the prize differently), 6.4 (the contest gets an ending), 7.1 and 7.5 (the status bar moves; her reaction; one line for Natsuki's thread), 4.1 (one plain sentence about the door), 3.2 (Dad's cancer, as built).
+
+**Then (Nov 30, 8 pm), after the author's goals reset (`production/handoffs/goals-nov30.md`):** a reader saying something repeats, is arranged or doesn't move is not a reason to change a scene. Story listed the changes made on those grounds and he said to go ahead with its recommendations. **Taken back out, nine:** 6.7; the status bar's move (it is back in 7.5); 7.5's added ending; Natsuki's line in 7.1; 5.6; 5.8's two wants; 5.5 with 5.2; 6.1; 4.1. Those scenes are again word for word what the readers read. **Still in, on Story's judgment and nothing else:** 6.4's ending. Also still in: 3.2 (a fidelity fix) and the reason Kōhei gives in 5.4. The arcade and game night as one joke in two parts, and the crane prize going to Akane, were in the text before the readers and stay.
 
 ## What Story did not change, and why
 - **Ch1 to Ch4's turn-taking, Natsuki's early signs, 2.3, 3.6 and 4.1:** built or approved chapters under the holds; reported to the author on the page.

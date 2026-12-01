@@ -81,7 +81,6 @@ Q16: List every file you opened during this test.
 
 So from Part 2 on every stop uses the sheet below and nothing else. Part 1's two sheets above stay as the record of what its readers were asked; **read Part 1's findings with that in mind** (`part1-readers.md` now says which were asked for and which were volunteered).
 
-- What Story checks itself, on the outline, and no longer asks readers: who is absent (the presence table), whether the turns between the two girls show, whether Kōhei acts.
 - **Not a test at all, by his call:** whether something moves in every chapter. A chapter may simply be good company.
 - A question about one scene ("How did 12.3 land for you?") is allowed only for a scene Story invented and needs a read on. It is sent as a separate message after that stop's answers are saved, and its answer goes in `stopNb.md`, so it can't color the open answers.
 - Four readers on one model gave four identical scores to several questions in Part 1. Treat each number as one opinion.
