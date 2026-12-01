@@ -1,0 +1,44 @@
+== c2_bridge | The bridge at dusk
+@bg bg_bridge_dusk
+@wear kohei school
+@bgm natsuki
+> By the time we change and come out through the school gates, the sky over the mountains has gone deep orange.
+> Neither of us brings up the dojo floor. We just fall into step along the river until we reach the bridge, where her way turns back toward the station and mine goes up the hill.
+> Instead of crossing, I set my gear bag down against the railing.
+@show natsuki school_smile c
+natsuki: "Hey, Fujisawa. Are you at club practice on Saturday mornings too?" || -
+kohei(neutral): "Nine to noon. You coming?" || -
+natsuki<smirk>: "Only if you tell me one thing you do for fun." || -
+kohei(surprised): "…For fun?" || -
+natsuki<curious>: "You've got kendo four days a week, and you work at the restaurant the other three. I did the math while I was putting the schedule back on the board." || -
+natsuki<smile>: "So. One thing." || -
+> I open my mouth, and nothing comes out.
+> I actually have to stand here and think about it.
+natsuki<laugh>: "Wait. You shouldn't have to think this hard." || -
+kohei(neutral): "Give me a second." || -
+kohei(neutral): "Saturday afternoons are free. Mostly I go up to the shrine on the hill and help the old priest there." || -
+natsuki<curious>: "Help him how?" || -
+kohei(neutral): "Carrying trash bags down the stairs. When the cherries start dropping, there's too much for one person." || -
+> She stares at me for a second. People usually get careful when they hear how I spend my week. Mizuno doesn't.
+natsuki<surprised>: "Your one afternoon off is yard work?" || -
+kohei(deadpan): "It's quiet up there." || -
+natsuki<smile>: "Okay. That's my project, then." || -
+kohei(surprised): "What is?" || -
+> She doesn't answer. She turns and props her elbows on the railing beside me, looking up past the dark roofs toward the hill.
+> Even in the dusk, you can see the Ōzakura above the trees, pale pink against the mountain.
+natsuki<wistful>: "I've been wanting to get a picture of that big tree anyway." || -
+natsuki<smile>: "I'll come with you on Saturday. After practice." || -
+kohei(surprised): "To carry trash bags?" || -
+natsuki<grin>: "To take pictures. Maybe I'll hold a bag open if you're nice." || -
+> Our shoulders are close over the railing. When the wind comes off the river, it catches the loose ends of her hair, still damp from practice, and brushes them against my sleeve.
+> Neither of us moves away.
+kohei(smile): "…All right. Saturday." || -
+natsuki<smile>: "Don't start without me." || -
+> She pushes off the railing, hoists her {shinai|bamboo practice sword} bag onto her shoulder, and takes a couple of steps backward toward the station road.
+natsuki<grin>: "See you tomorrow, Fujisawa." || -
+kohei(smile): "Night, Mizuno." || -
+@hide natsuki
+> I watch until she turns the corner under the streetlights, then pick up my bag and head up the hill.
+@bg bg_houses_night_lit slow
+> By the time I reach our street, the lights are already on in both houses.
+> I stop at the gate with my hand on the latch, and realize I haven't checked the time once since practice ended.

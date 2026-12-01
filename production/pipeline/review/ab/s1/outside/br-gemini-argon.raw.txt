@@ -1,0 +1,44 @@
+== c2_bridge | The bridge at dusk
+@wear kohei school
+@bg bg_bridge_dusk
+@bgm natsuki
+> By the time we've changed and locked the clubroom, the sky over the mountains has gone the color of a bruise.
+> Her apartment is by the station and my house is up the hill, so our way home is the same as far as the bridge.
+> Neither of us brings up the floor.
+@show natsuki school_smile c
+> Halfway across, she stops at the railing and leans her elbows on the iron, looking down at the river. The bamboo sword in its case is slung across her back, knocking against her school bag.
+natsuki<curious>: "Hey, Fujisawa. Are you at practice Saturday morning?" || -
+kohei(neutral): "Yeah. Why?" || -
+natsuki<smirk>: "Wait. I'm only telling you if you tell me one thing you do for fun." || -
+kohei(surprised): "…What?" || -
+natsuki<smile>: "Come on. You have kendo four days a week, and you work at the restaurant the other three. Give me one thing." || -
+kohei(neutral): "Kendo." || -
+natsuki<laugh>: "Doesn't count! I already know that one." || -
+> I look down at the water. It's dark under the bridge, carrying a scatter of pale petals past the pilings.
+> I actually have to think about it.
+natsuki<curious>: "…Seriously? You're thinking this hard?" || -
+kohei(deadpan): "Give me a second." || -
+kohei(neutral): "Saturday afternoons are free. I usually go up to the shrine and carry the trash bags down." || -
+natsuki<surprised>: "Trash bags." || -
+kohei(neutral): "Nanoha's grandfather is the priest there. His back's bad when the cherries come down." || -
+natsuki<curious>: "So on your one afternoon off, you do more sweeping." || -
+kohei(smile): "The view's good." || -
+> She looks at me for a second, her chin propped on her fist against the railing, the river wind catching the loose hair by her cheek.
+natsuki<smile>: "Okay. That's my project, then." || -
+kohei(surprised): "What is?" || -
+> She doesn't answer. She pushes off the railing and turns around, walking backward a step in front of me with her hands behind her back.
+natsuki<grin>: "Anyway, yes, I'll be at practice Saturday. And I've been wanting to get a photo of that huge cherry tree up on the hill, so I'm coming to the shrine after." || -
+kohei(surprised): "…You don't have to carry bags." || -
+natsuki<smile>: "I'm not coming for the bags, Fujisawa. I'm coming for the tree." || -
+natsuki<smirk>: "Maybe I'll take one of you holding a garbage bag, though. For the club album." || -
+kohei(deadpan): "We don't have a club album." || -
+natsuki<grin>: "Then I'll start one." || -
+> At the end of the bridge, where the road forks toward the station, she stops and shifts the strap of her sword case on her shoulder.
+natsuki<smile>: "See you tomorrow, Fujisawa." || -
+kohei(smile): "Yeah. Tomorrow." || -
+@hide natsuki
+> She heads down toward the station lights without looking back. I watch until she turns the corner by the bakery, then take the slope up the hill.
+@bgm -
+@bg bg_houses_night_lit slow
+> The street's quiet when I get home. Nanoha's window is already lit.
+> Before I slide our front door open, I realize my shoulders aren't tight the way they usually are on a Wednesday night.

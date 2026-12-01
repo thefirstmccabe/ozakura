@@ -20,6 +20,30 @@
   ],
   "r2": [
    {
+    "draft": "br-opus",
+    "v": "2387c2",
+    "label": "A"
+   },
+   {
+    "draft": "br-gemini",
+    "v": "b374c1",
+    "label": "B"
+   },
+   {
+    "draft": "br-fable",
+    "v": "215dbf",
+    "label": "C"
+   },
+   {
+    "draft": "br-grok",
+    "v": "d67b31",
+    "label": "D"
+   }
+  ]
+ },
+ "_retired": {
+  "r2": [
+   {
     "draft": "br-fable",
     "v": "e5e4c2",
     "label": "A"

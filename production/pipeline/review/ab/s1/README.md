@@ -11,14 +11,16 @@ read them with the artifact tools' `db_list`), with a Copy button as the backup.
 1. **Tuesday night at Kitchen Komugi (2.1), the humor test.** One scene, three ways (§4.7: one-liners; situation and
    reaction; an extended bit), each by its own Opus agent from the same beats (`brief-restaurant.md`). The beats leave
    out the built scene's own jokes, so every version's comedy is its writer's.
-2. **The bridge at dusk (2.7), the writer test (§4.5).** Fable 5.2 against Opus 5.5, the same brief for both
-   (`brief-bridge.md`), the beats from the approved outline.
+2. **The bridge at dusk (2.7), the writer test (§4.5).** Four writers from one brief (`brief-bridge.md`, the beats
+   from the approved outline): Fable 5.2 and Opus 5.5, and since the evening of Nov 30, at the author's ask, two
+   other companies' flagships, Gemini 4 Argon and Grok 4.7 (`outside/README.md`). The round was reshuffled with fresh
+   blind labels when they were added (the old two-way labels are under `_retired` in `key.json`).
 
 Both are Chapter 2 scenes, which no scene-list round has changed. The writers read the built Ch1 (and Ch2 up to the
 bridge), the speech and address sheets (with his one-job, humor and callback rules) and the syntax, and nothing else.
 
 ## What was done to the drafts
-Nothing but compiling, except one sentence in two drafts (`fixes.md`: the brief misdescribed Akane's photo, which is a
+Nothing but compiling (the two outside drafts compiled as they came), except one sentence in two drafts (`fixes.md`: the brief misdescribed Akane's photo, which is a
 selfie). Lint's staging notes (a smirk held a line past its punchline) were left as written in every version.
 `test_play.py` played every version to its end at iPad landscape and phone landscape, with no script errors.
 
@@ -29,6 +31,16 @@ selfie). Lint's staging notes (a smirk held a line past its punchline) were left
 | Taste judge, Opus (full profile) | B (A 16, B 44, C 40); its own best: C | A (A 60, B 40) |
 | Reader, his favorites (Opus) | B, slight lean; then C, A | A, clear |
 | Reader, wider audience (Opus) | B, slight lean; then C, A | A, clear |
+
+The round 2 column above is the retired two-way round. **The four-way bridge round, predicted before he picks**
+(`predict/out/*-r2b.json`; the same prompts, cut to this round, over the texts in `predict/r2b/`):
+
+| Who | Round 2, four versions |
+|---|---|
+| Taste judge, Sonnet | A (A 40, B 28, C 18, D 14); its own best: A |
+| Taste judge, Opus | B (A 28, B 42, C 18, D 12); its own best: A |
+| Reader, his favorites (Opus) | C, clear; then A, B, D |
+| Reader, wider audience (Opus) | C, clear; then A, B, D |
 
 ## After he picks
 Read `picks/`, reveal the key, compare his picks with these predictions and with what he has said he likes, and show

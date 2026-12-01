@@ -17,22 +17,31 @@ ROUNDS = [
      "ask": "Which version did you enjoy more?", "drafts": ["rs-oneliners", "rs-situation", "rs-extended"]},
     {"id": "r2", "title": "The bridge at dusk",
      "where": "Chapter 2, scene 2.7: their first walk alone, right after the catch.",
-     "ask": "Which version did you enjoy more?", "drafts": ["br-fable", "br-opus"]},
+     "ask": "Which version did you enjoy more?", "drafts": ["br-fable", "br-opus", "br-gemini", "br-grok"]},
 ]
 
 
 def key():
+    """Random ids and a random order per round, made once and kept. A round whose list of drafts has changed is
+    reshuffled with fresh ids (and the old labels kept under "_retired"), so earlier labels give nothing away."""
     p = os.path.join(HERE, "key.json")
-    if os.path.exists(p):
-        return json.load(open(p))
-    k = {"_about": "Blind labels for the Nov 30 A/B (session 1). Don't show the author before he has picked.", "rounds": {}}
+    k = json.load(open(p)) if os.path.exists(p) else {
+        "_about": "Blind labels for the Nov 30 A/B (session 1). Don't show the author before he has picked.", "rounds": {}}
+    changed = False
     for r in ROUNDS:
+        cur = k["rounds"].get(r["id"])
+        if cur and sorted(x["draft"] for x in cur) == sorted(r["drafts"]):
+            continue
+        if cur:
+            k.setdefault("_retired", {})[r["id"]] = cur
         ds = list(r["drafts"])
         order = []
         while ds:
             order.append(ds.pop(secrets.randbelow(len(ds))))
-        k["rounds"][r["id"]] = [{"draft": d, "v": secrets.token_hex(3), "label": "ABC"[i]} for i, d in enumerate(order)]
-    json.dump(k, open(p, "w"), indent=1)
+        k["rounds"][r["id"]] = [{"draft": d, "v": secrets.token_hex(3), "label": "ABCDEF"[i]} for i, d in enumerate(order)]
+        changed = True
+    if changed:
+        json.dump(k, open(p, "w"), indent=1)
     return k
 
 

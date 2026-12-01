@@ -1,0 +1,14 @@
+{
+ "request_id": "01a22f20-c88c-7452-9838-fafb497be7a7",
+ "model_requested": "~google/gemini-pro-latest",
+ "usage": {
+  "prompt_tokens": 20155,
+  "completion_tokens": 921,
+  "total_tokens": 21076,
+  "cost": 0.04952,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0
+  }
+ }
+}
