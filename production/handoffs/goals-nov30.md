@@ -17,6 +17,8 @@ From a zoom-out talk with the author in a fresh thread ("I wasn't sure where to 
 
 **Not defects:** a familiar setup; the same joke again; a food contest between the girls; a chapter where nothing moves. "People who like works like this, they're actually looking for that repetition and the same jokes, just done well and maybe slightly differently." His examples: Love is War (one joke for a hundred chapters), Betty and Veronica (one joke for eighty years).
 
+**Still a problem (his, the same evening):** the same plot device twice running. Ch6 lost its fever because "we give him a fever, and then we give Natsuki a fever right after that," a character's fever used as a plot device "one after the other." That was never about two food contests. A repeated joke is the genre; a repeated contrivance is not.
+
 **On rules:** "I think we should probably scrap all of my existing rules and start from zero on actual rules for writers and readers." And: "It's really difficult to define what good writing looks like."
 
 **Decided the same evening:** the blind A/B stays as built and he will do it ("I'd rather just do the A/B tests"). His picks are how good writing gets defined here.
@@ -40,7 +42,7 @@ From a zoom-out talk with the author in a fresh thread ("I wasn't sure where to 
 4. **A later A/B session** could put a romance scene two ways (a contest between the girls; one girl alone with him), since that is where he says the romance lives.
 
 ## 5. For Story (the Pass 2 thread) [P]
-1. **Part 1, before he reviews it:** list for him, in a few lines, every change in `pass2/part1.md` that was made because readers said something repeats, is arranged, or doesn't move, with keep or restore. 6.7 is already one. The status bar's move is another (the bar was his idea; "trying too hard" was a forced answer). And the quiet war: Ch6 without the fever is his decision (Nov 29), but the reason given for the shape, leaving Ch10 as "the one feed-him contest," is the assumption he just withdrew. He decides whether the porridge war comes back.
+1. **Part 1, before he reviews it:** list for him, in a few lines, every change in `pass2/part1.md` that was made because readers said something repeats, is arranged, or doesn't move, with keep or restore. 6.7 is already one. The status bar's move is another (the bar was his idea; "trying too hard" was a forced answer). **Not on that list: Ch6 without the fever.** That is his decision and it stands, for his reason (two fevers in a row as a plot device; section 2). This page first said the reason was two food contests; that was this thread's misreading, corrected by him the same evening. What Story should take from it: "the one feed-him contest" is not a goal, so whether the girls' contest in Ch6 is over food or over quiet is an ordinary [P] detail, judged on which is funnier.
 2. **The same sweep, lightly, for what Pass 1 settled on those grounds** (the audit and the clean-up brief): a list for him, nothing changed.
 3. **Withdrawn:** the 11-30 log row's "Sameness (the same joke twice) is still watched for." A bit may recur. What Story checks is that each time has its own wrinkle, and that he gets time alone with each girl.
 4. **The entry shape.** Every Pass 2 scene carries a `What changes` line, which builds the movement test into the format. For comedy and romance scenes consider a line for what the situation is and why it's fun, in its place or beside it.
