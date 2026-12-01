@@ -37,6 +37,7 @@ Threads can't message each other. The inbox, `production/handoffs/INBOX.md`, is 
 - **Decide, then tell him in a few lines and log it:** wording and clue calibration within the approved reader targets; speech, address and pronoun details; production logistics and [P] details (judged by playing); tool and pipeline choices; anything inside an approved spending cap (ask only for a single item over about $5 or if the total would pass the cap).
 - **Ask him first:** plot beats, character arcs and relationships, endings, anything canon marks Open at the story level, new spending, and blocked access.
 - **If unsure which side something is on, decide it, tell him plainly, and make it easy to reverse.** Record such a call as [P] or Working, never as Decided in canon, and never settle something canon marks Open.
+- **His taste is context, not a rule (author, Nov 30).** What he says he likes, dislikes or finds reasonable is recorded as what he said, in his words. It is never turned into a rule, a check, a gate or a reader question. A new one of those needs his explicit OK.
 
 ## Story docs: `story/` (mirrored to the claude.ai Project)
 The living docs exist in two places: `story/` here (with git history) and the claude.ai Project "visual novel" under `ozakura/` (where the author reads them).
