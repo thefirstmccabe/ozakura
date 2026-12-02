@@ -43,6 +43,8 @@ textarea{width:100%;min-height:48px;resize:vertical;border:1px solid var(--line)
 #player{position:fixed;inset:0;background:#000;z-index:50;display:none}
 #player.on{display:block}
 #player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#pmsg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(520px,88vw);margin:0;color:#f2ece2;font:400 16px/1.5 "Zen Kaku Gothic New",sans-serif;text-align:center}
+#pmsg[hidden]{display:none}
 #closeP{position:absolute;top:max(8px,env(safe-area-inset-top));left:max(8px,env(safe-area-inset-left));z-index:2;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:rgba(16,19,31,.72);color:#f2ece2;font:500 14px "Zen Kaku Gothic New",sans-serif;cursor:pointer}
 @media (prefers-reduced-motion:no-preference){.tile,.pick{transition:background .15s,border-color .15s}}
 </style>
@@ -58,8 +60,10 @@ textarea{width:100%;min-height:48px;resize:vertical;border:1px solid var(--line)
   <p class="done" id="allDone">That's all of them. Tell the Planning thread you're done, and I'll show you what each version was and how your picks compare with what the judge and the readers predicted.</p>
   <div class="foot"><button type="button" id="copy">Copy my picks</button><span id="copied" aria-live="polite"></span></div>
 </section>
-<div id="player" role="dialog" aria-label="Version player"><button type="button" id="closeP">✕ Back to the picks</button><iframe id="frame" title="The scene" allow="autoplay"></iframe></div>
+<div id="player" role="dialog" aria-label="Version player"><button type="button" id="closeP">✕ Back to the picks</button><p id="pmsg" aria-live="polite" hidden></p><iframe id="frame" title="The scene" allow="autoplay"></iframe></div>
 <script id="rounds-data" type="application/json">__ROUNDS__</script>
+<script id="player-src" type="application/json">__PLAYER__</script>
+<script id="scripts-data" type="application/json">__SCRIPTS__</script>
 <script>
 {
 const ROUNDS = JSON.parse(document.getElementById('rounds-data').textContent);
@@ -117,19 +121,29 @@ function render(){
   $('#allDone').classList.toggle('on', ROUNDS.every(r => entry(r.id).pick));
 }
 
-let playing = null;
+let playing = null, watch = 0;
+const PLAYER = JSON.parse(document.getElementById('player-src').textContent);
+const SCRIPTS = JSON.parse(document.getElementById('scripts-data').textContent);
+function say(t){ const m = $('#pmsg'); m.textContent = t; m.hidden = false; }
 function openPlayer(rid, vid){
   playing = {rid, vid};
-  const f = $('#frame'); f.src = 'about:blank';
-  setTimeout(() => { f.src = 'player.html#' + vid; }, 30);
+  // Dec 1: the player is built into this page and opened inline (srcdoc) with the version's script, so nothing
+  // but the pictures has to load separately (a separately loaded player showed only black in the author's browser).
+  const f = $('#frame'), m = $('#pmsg'); m.hidden = true; m.textContent = '';
+  const inj = 'window.AB_V=' + JSON.stringify(vid) + ';window.AB_SCRIPT=' + JSON.stringify(SCRIPTS[vid]).replace(/</g, '\\u003c') + ';';
+  f.removeAttribute('src'); f.srcdoc = PLAYER.replace('/*AB_INJECT*/', () => inj);
   $('#player').classList.add('on'); $('#closeP').focus();
+  clearTimeout(watch); watch = setTimeout(() => { if(playing && !playing.ready) say('The scene hasn’t started.' + (playing.err ? ' The player said: ' + playing.err : ' No error came back.') + ' Tell the Planning thread what this says.'); }, 8000);
 }
-function closePlayer(){ $('#player').classList.remove('on'); $('#frame').src = 'about:blank'; const p = playing; playing = null; render(); if(p){ const c = document.getElementById('round-' + p.rid); if(c) c.scrollIntoView({block:'start'}); } }
+function closePlayer(){ clearTimeout(watch); $('#pmsg').hidden = true; $('#player').classList.remove('on'); const f = $('#frame'); f.removeAttribute('srcdoc'); f.src = 'about:blank'; const p = playing; playing = null; render(); if(p){ const c = document.getElementById('round-' + p.rid); if(c) c.scrollIntoView({block:'start'}); } }
 $('#closeP').onclick = closePlayer;
 window.addEventListener('message', e => {
   const d = e.data; if(!d || typeof d !== 'object' || !playing) return;
   if(d.ab === 'done'){ const v = entry(playing.rid); v.played = v.played || []; if(!v.played.includes(playing.vid)) v.played.push(playing.vid); save(playing.rid); }
   if(d.ab === 'close') closePlayer();
+  if(d.ab === 'ready'){ playing.ready = true; $('#pmsg').hidden = true; }
+  if(d.ab === 'error'){ playing.err = String(d.msg || ''); if(!playing.ready) say('The scene couldn’t start. The player said: ' + playing.err); }
+  if(d.ab === 'imgfail' && !playing.imgWarned){ playing.imgWarned = true; console.warn('A/B: picture failed', d.src); }
 });
 document.addEventListener('keydown', e => { if(e.key === 'Escape' && playing) closePlayer(); });
 

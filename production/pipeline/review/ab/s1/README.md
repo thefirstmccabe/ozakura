@@ -5,6 +5,14 @@ https://claude.ai/artifact/NCTDUCqTFr59mz4P16kCxQ). Each version plays in a copy
 no voices and no music; one tap picks, with an optional note. Picks land in the page's store (`picks/r1`, `picks/r2`;
 read them with the artifact tools' `db_list`), with a Copy button as the backup.
 
+**Dec 1 fix (black screen):** the author's first try showed only black, in his phone's browser. The player had been a
+separate file (`player.html#<id>`, loading `v/<id>.json`) opened in a frame inside the page, and the Claude page
+evidently doesn't serve that frame there (the local test, a plain web server, never showed it). Now the player and every
+version's script are built into `index.html` and opened inline (`srcdoc`), so only the pictures load separately;
+`player.html` and `v/` were removed from the page, and `test_play.py` refuses them to prove it. If a version still
+hasn't started after 8 seconds, the page says so, with any error the player reported. Also dropped: the title art the
+hidden title screen was still loading.
+
 **Don't open `key.json` before he has picked:** it says which draft is behind each blind label.
 
 ## The two rounds

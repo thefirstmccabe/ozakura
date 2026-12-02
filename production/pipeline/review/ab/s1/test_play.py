@@ -15,6 +15,13 @@ class Q(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a):
         pass
 
+    def do_GET(self):
+        # Dec 1: the page must not need player.html or v/*.json any more (both are built into index.html), so the
+        # test refuses them, as the author's browser in effect did
+        if self.path.split("?")[0].split("#")[0] in ("/player.html",) or self.path.startswith("/v/"):
+            self.send_error(404); return
+        return super().do_GET()
+
 
 def serve():
     socketserver.TCPServer.allow_reuse_address = True

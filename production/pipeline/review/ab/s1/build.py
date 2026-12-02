@@ -77,13 +77,14 @@ def main():
     os.makedirs(os.path.join(SITE, "v"))
     art = {f"img/face/{f}" for f in os.listdir(f"{REPO}/v2/img/face") if f.startswith(("kohei_", "natsuki_school_"))}
     art |= {f"img/ch/{f}" for f in os.listdir(f"{REPO}/v2/img/ch") if f.startswith("natsuki_school_")}
-    rounds = []
+    rounds, scripts = [], {}
     for r in ROUNDS:
         vs = []
         for x in k["rounds"][r["id"]]:
             j, log = compile_draft(os.path.join(HERE, "drafts", x["draft"] + ".ozs"))
             json.dump(j, open(os.path.join(SITE, "v", x["v"] + ".json"), "w"), ensure_ascii=False)
             art |= art_of(j)
+            scripts[x["v"]] = j
             n = sum(1 for c in j["script"] if c.get("t") in ("say", "narr", "line", "text") or c.get("text"))
             print(f"{r['id']} {x['label']} {x['draft']:14s} -> v/{x['v']}.json  ({n} text lines) {log[:200]}")
             vs.append({"v": x["v"], "label": x["label"]})
@@ -96,7 +97,11 @@ def main():
         os.makedirs(os.path.join(SITE, os.path.dirname(a)), exist_ok=True)
         shutil.copy(s, os.path.join(SITE, a))
     page = open(os.path.join(SITE, "index.src.html"), encoding="utf-8").read()
-    page = page.replace("__ROUNDS__", json.dumps(rounds, ensure_ascii=False).replace("<", "\\u003c"))
+    esc = lambda o: json.dumps(o, ensure_ascii=False).replace("<", "\\u003c")
+    page = page.replace("__ROUNDS__", esc(rounds))
+    # Dec 1: the player and every version's script are built into the page (see index.src.html, openPlayer)
+    page = page.replace("__PLAYER__", esc(open(os.path.join(SITE, "player.html"), encoding="utf-8").read()))
+    page = page.replace("__SCRIPTS__", esc(scripts))
     open(os.path.join(SITE, "index.html"), "w", encoding="utf-8").write(page)
     print(f"art: {len(art) - len(missing)} files" + (f"; MISSING {missing}" if missing else ""))
 
