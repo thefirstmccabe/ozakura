@@ -1,0 +1,147 @@
+{
+  "rounds": [
+    {
+      "round": "r3",
+      "predict": "C",
+      "probs": {"A": 37, "B": 16, "C": 47},
+      "reasons": [
+        "P3/P4: humor from situation and visible reaction. C has the most of it, each bit short with someone reacting: the seating tug-of-war ('there's a chair on the other side' / 'Next to Onii-chan!'), Mizuno shouldering a stuck window while Nanoha opens it with one finger, 'Since before it stuck.', Akane laughing then clapping her hands over her mouth, Mizuno laughing silently into her sleeve. A is cleaner but its jokes are drier: the sniff / 'It's Sunday.' exchange and the tomato timer line could read as 'can't tell a joke was meant'.",
+        "P3/P4 (too many lines for the size of the joke, the c1_0060 failure): B runs the Takatsuki assessment gag across a review, a chart, 'Nine', 'Ten' and crossing out the ten. That is the extended deadpan bit he cut in Ch1. A and C keep Takatsuki's review to one beat each.",
+        "P2/P1: C has two lines that explain or lean on an earlier chapter. 'She didn't ask about my three shifts a week, either, the night she came into Kitchen Komugi' relies on a visit the synopsis never mentions (P5) and over-explains. 'Mizuno lets go of my shoulders, and I notice that too' is an observant detail with no job. These cost C some points against A, which is lean and has nothing as exposed. The 'sit' beat is strong in every version, and C's ending ('I sit back down.') is the cleanest.",
+        "P6a/P6b: A glosses karaage and fusuma. B glosses fusuma and kinpira. C glosses fusuma each time but doesn't mention kinpira. Nothing here separates the versions much."
+      ],
+      "your_best": "C",
+      "versions": {
+        "A": {
+          "cuts": [
+            {"quote": "Fujisawa. You smell like dish soap and karaage (fried chicken).' / 'It's Sunday.", "why": "Dry exchange. Nothing on screen shows it was a joke (P3, A34 'mostly vending machines')."},
+            {"quote": "We had a window like that in Sapporo. I figured out the trick in March, and we moved in April.", "why": "The point is hard to see: a trivia anecdote that does a small job (Natsuki shifting to a quiet voice) in a roundabout way (P2). The Sapporo/Niigata detail is also an invented fact."},
+            {"quote": "She's already talking at our volume.", "why": "Narration explaining what the scene just showed (A11)."},
+            {"quote": "And I sit. I don't argue. I don't even think about arguing.", "why": "Names the feeling. The next line already carries it."},
+            {"quote": "Takatsuki Shō: 'Twenty-five minutes of study, then five of rest. I have brought my own timer. The one in this kitchen is shaped like a tomato.'", "why": "The tomato joke is dry and gets a one-line reply that doesn't escalate. A reader can miss it."}
+          ],
+          "jokes": [
+            {"quote": "It's Sunday.", "verdict": "too dry", "why": "No visible reaction. 'Dish soap and karaage' is a setup the reader has to decode."},
+            {"quote": "That tomato has never let me down.", "verdict": "flat", "why": "Deadpan with no delivery to carry it in text."},
+            {"quote": "Mizuno has highlighted the entire page, which is the same as highlighting nothing. Fujisawa has been on page thirty-one for twenty-five minutes.' / 'It's a long page.", "verdict": "lands", "why": "One paragraph of Takatsuki, one reply from Kōhei. Right size."},
+            {"quote": "He'd have to have time.", "verdict": "lands", "why": "A quick comeback with a laugh on the page. The same in all three versions."}
+          ]
+        },
+        "B": {
+          "cuts": [
+            {"quote": "In Niigata I never figured out which switch was the bathroom light. Ten months. I brushed my teeth in the dark.", "why": "An invented fact that does no job. The joke is half there, and the point is unclear (P2)."},
+            {"quote": "Takatsuki Shō: 'Fujisawa. Nine.'", "why": "The scoring bit starts here and drags (Nine, Ten, crossing out the ten). Too many lines for the joke (P3/P4)."},
+            {"quote": "At the end of the table, Takatsuki crosses out the ten in my column.", "why": "Payoff of an over-long running bit."},
+            {"quote": "Tea is not a method.", "why": "Second Takatsuki-explains-the-joke line in the same beat. Dry and stacked."},
+            {"quote": "She doesn't ask. She didn't ask why I work three shifts a week, either.", "why": "Explains Mizuno's tact, which the fusuma glance already showed (A11, A48)."}
+          ],
+          "jokes": [
+            {"quote": "Takatsuki Shō: 'And you, Takatsuki-kun?' / 'Excellent.'", "verdict": "lands", "why": "A fast comeback that makes Mizuno laugh out loud, so the reader knows it was a joke."},
+            {"quote": "If everything is highlighted, nothing is.", "verdict": "flat", "why": "A stock line. Takatsuki says it too long after Akane's reply."},
+            {"quote": "You will have proof that the textbook was here.", "verdict": "lands", "why": "One line and one reply."},
+            {"quote": "Akane, is Nanoha running for something?", "verdict": "flat", "why": "Unclear what it is joking about. Akane's '…No?' does not read as a reaction."},
+            {"quote": "Fujisawa. Nine. ... Ten.", "verdict": "too long", "why": "The bit takes about eight lines for one gag."},
+            {"quote": "Akane did the seating. I wasn't consulted.", "verdict": "lands", "why": "Short and in character."}
+          ]
+        },
+        "C": {
+          "cuts": [
+            {"quote": "She didn't ask about my three shifts a week, either, the night she came into Kitchen Komugi. People usually do.", "why": "Leans on a visit the reader may not recall (P5) and explains Mizuno's tact (A11/A48)."},
+            {"quote": "Mizuno lets go of my shoulders, and I notice that too.", "why": "An observant detail with no job (P2, c3_0310)."},
+            {"quote": "Next to me, Nanoha's pen has stopped.", "why": "A clue beat stacked on the 'sit' beat (A55). It risks being the 'what's the point?' kind."},
+            {"quote": "Then the highlighter has told Mizuno nothing.", "why": "Less clean than the others. A tidier version of the highlighter joke would be better."},
+            {"quote": "Mizuno sits down in it like she's been handed a medal.", "why": "Quippy narration. Small, and probably fine."}
+          ],
+          "jokes": [
+            {"quote": "Takatsuki holds perfectly still until she's done, in case he's in it.", "verdict": "lands", "why": "One line, character, and the reader knows more than he does."},
+            {"quote": "Takatsuki Shō: 'That is the shape they come in.'", "verdict": "lands", "why": "Mizuno's 'Why is it a tomato?' gives it a visible setup."},
+            {"quote": "Akane, 'there's a chair on the other side—' / 'Next to Onii-chan!'", "verdict": "lands", "why": "Situation comedy and a flustered reaction."},
+            {"quote": "She sets her feet and puts her shoulder into it.", "verdict": "lands", "why": "Visual. Nanoha's one-finger fix is the payoff."},
+            {"quote": "Since before it stuck.", "verdict": "lands", "why": "Short, in character, and it carries the history."},
+            {"quote": "He's a study cat! Natsuki-san's getting one next!", "verdict": "lands", "why": "Akane's voice, and it gives Takatsuki's beat a reaction."},
+            {"quote": "Then the highlighter has told Mizuno nothing.", "verdict": "flat", "why": "Weaker than the others in the beat. The reaction after it (Akane's laugh) does more work."},
+            {"quote": "It was page forty-one when the timer started.", "verdict": "lands", "why": "Takatsuki's callout produces the big laugh from Mizuno and Akane."}
+          ]
+        }
+      }
+    },
+    {
+      "round": "r4",
+      "predict": "C",
+      "probs": {"A": 28, "B": 13, "C": 42, "D": 17},
+      "reasons": [
+        "P3/P4 and P8: C is the only one that carries humor through the interlude, and it does it in short, clear lines. 'It was a bun on a technicality.' 'He was, however, within reach.' The blackboard drawing of Nanoha holding hands with a lightbulb, Kōhei eating yesterday's cookie so it won't go to waste, and the bottle cap 'making a fool of her'. The childhood scene works through concrete things (a crayon map, 'you have crayon on your face', 'which cheek'), not summary.",
+        "P1/A55/A56 (explains, on the nose): A, B and D all name the emotional point in narration. A: 'All it had done was make it easier for him to stay on his feet.' B: 'Sixteen years next door, and all she had ever learned to do was make it easier for him to keep standing.' D: 'She let that be as bad as it was.' C has one exposed line ('She'd spent a year helping him carry everything...') but is the lightest. C's 'it would have been fine' echoes A11 and is a small risk.",
+        "A64 (the dodge reads as a non sequitur): A has Genji's 'No moon at all tonight. Would you look at that.', D has 'No rain tonight. Watch your step.', and C ends the steps scene with Grandpa talking about the weather. C's narration ('nothing answered. Nobody asked who they'd been thanking') makes the dodge deliberate, so it is least likely to confuse him. D also flashes forward ('years later, his foot would catch') and breaks POV.",
+        "Author-approval territory: B adds a new beat (Kōhei taking her hand), which is a relationship beat he wants to approve himself. D is the most compressed and elliptical (the 'petals were bad' line), so it loses on P2/clarity. A is the runner-up: a good structure (the 'twenty-three days' and the 'sit' tried on an empty room) but longer, with some explaining."
+      ],
+      "your_best": "C",
+      "versions": {
+        "A": {
+          "cuts": [
+            {"quote": "She had thought that was kindness. All it had done was make it easier for him to stay on his feet.", "why": "Names the subtext (A50, A37). The preceding paragraph already shows it."},
+            {"quote": "He'd be up the shrine steps before school, checking the lanterns one at a time. One more job on a list that was already all in his handwriting.", "why": "Explains why she keeps the window shut. On the nose and quippy."},
+            {"quote": "She'd given herself the point. Nobody else at that table was keeping score.", "why": "Winking narration (A07)."},
+            {"quote": "No moon at all tonight. Would you look at that.", "why": "A deliberate dodge that reads as a non sequitur (A64). It repeats the Ch3 weather problem."},
+            {"quote": "And she had never thanked Kōhei for the twenty-three days. Thanking him would have meant telling him what they'd been worth.", "why": "Spells out the feeling. It is a good idea but on the nose."}
+          ],
+          "jokes": [
+            {"quote": "It was an eleven-second job. Tonight it took her three tries.", "verdict": "lands", "why": "Shown, not told. One line."},
+            {"quote": "He knows what he did. ... In six years of time-outs he had never once been told the charge.", "verdict": "lands", "why": "Clear, and it carries the character. A little long."},
+            {"quote": "Nanoha had seen the crows, and she let him think so.", "verdict": "lands", "why": "Quiet, clear, and shows her kindness."},
+            {"quote": "It could've moved since yesterday.", "verdict": "lands", "why": "A child's logic, short."},
+            {"quote": "…Sit. / She tried it on her empty room. It came out sounding like a question.", "verdict": "lands", "why": "Funny and sad, with a clear job."},
+            {"quote": "Kō-chan bowed like he was starting a kendo lesson.", "verdict": "lands", "why": "A short, visual joke."}
+          ]
+        },
+        "B": {
+          "cuts": [
+            {"quote": "Sixteen years next door, and all she had ever learned to do was make it easier for him to keep standing.", "why": "Explains the theme in narration (P1, A55)."},
+            {"quote": "You couldn't even dislike her. Nanoha didn't want to.", "why": "Tells the reader her feeling. Not needed."},
+            {"quote": "Grandpa had habits like that on the mountain, old shrine-priest rules nobody ever explained, like saying 'Just stopping for a rest'", "why": "Explains the callback so the mystery stops being one (P2, A48). K2 is the kind of hint he liked."},
+            {"quote": "Kōhei's hand bumped hers in the dark and closed clumsily around her fingers.", "why": "A new relationship beat: ask the author first. The hand-holding is also heavier than the rest of the scene."},
+            {"quote": "It had come out light and clean, so nobody at the table had needed to feel awkward.", "why": "Narration explaining her motive."}
+          ],
+          "jokes": [
+            {"quote": "Really, Kōhei hadn't even done anything wrong.", "verdict": "flat", "why": "Muddled. It undercuts the rabbit joke and doesn't say what the rabbit is guilty of."},
+            {"quote": "The rabbit's round white tail pointed straight back into the room.", "verdict": "flat", "why": "A visual detail with no joke or job (P2)."},
+            {"quote": "asking if her invisible friend had come to lunch", "verdict": "lands", "why": "Cruel kid humor with a clear setup."},
+            {"quote": "Tomorrow let's try the chocolate ones, Nanoha.", "verdict": "lands", "why": "Sweet and in character."}
+          ]
+        },
+        "C": {
+          "cuts": [
+            {"quote": "She'd spent a year helping him carry everything. It had never once occurred to her to tell him to put any of it down.", "why": "Names the theme. The paragraph before it already shows it (A50)."},
+            {"quote": "It wasn't his fault. All he'd done was tell the truth.", "why": "Ambiguous: which truth is meant, 'we're not'? It is a unclear referent (A26/A30)."},
+            {"quote": "Then Grandpa switched the flashlight back on and talked about the weather the rest of the way home.", "why": "A deliberate dodge. It may read as a non sequitur like the 'rain tomorrow' line (A64), although the narration signals it."},
+            {"quote": "and it would have been fine.", "why": "Echoes the cut 'It was fine.' (A11)."},
+            {"quote": "He was, however, within reach.", "why": "Fine but a third beat on the rabbit joke. Cut if the preceding line is enough."}
+          ],
+          "jokes": [
+            {"quote": "It was a bun on a technicality.", "verdict": "lands", "why": "One line and clear."},
+            {"quote": "In fairness to Usagi-san (~Mr. Rabbit), he hadn't been at the study group this afternoon. ... He was, however, within reach.", "verdict": "lands", "why": "A clear setup (Kōhei's 'We're not') and a quick payoff. It might run one line long."},
+            {"quote": "Somebody drew her on the blackboard holding hands with a lightbulb, and it stayed up until lunch.", "verdict": "lands", "why": "Funny and sad in one image."},
+            {"quote": "Kōhei ate it so it wouldn't go to waste.", "verdict": "lands", "why": "Shows his character."},
+            {"quote": "It had only needed the sun to get low enough to make a fool of her.", "verdict": "lands", "why": "Wry and clear."},
+            {"quote": "Kō-chan, you have crayon on your face.", "verdict": "lands", "why": "A child's reaction in place of a speech, with a payoff in 'which cheek'."},
+            {"quote": "complaining cheerfully about his back", "verdict": "lands", "why": "A light touch."}
+          ]
+        },
+        "D": {
+          "cuts": [
+            {"quote": "Halfway down these steps, years later, his foot would catch and he would say he was just stopping for a rest, and she would answer with the same words, and neither of them would explain.", "why": "A flash-forward that breaks POV and over-explains a hint that already works (P2, A48, K2)."},
+            {"quote": "No one offered an apple or a chore to make it ordinary. He had meant the words.", "why": "Narration explaining the subtext."},
+            {"quote": "No rain tonight. Watch your step.", "why": "A dodge that reads as a non sequitur (A64)."},
+            {"quote": "Grandpa said the petals were bad, and sent her for the broom, and did not ask a second question.", "why": "The referent is unclear (the petals are only her cover story for the light, not something Grandpa knew) (A24/A26)."},
+            {"quote": "She had known that drawer since she was six. It had never once occurred to her to tell him he could stop. She let that be as bad as it was.", "why": "Names the feeling. 'As bad as it was' is edgy."}
+          ],
+          "jokes": [
+            {"quote": "He had been a repeat offender since she was ten.", "verdict": "too dry", "why": "A deadpan with no visible reaction. Close to the rabbit joke but without the setup the others have."},
+            {"quote": "Her mother said, 'Is that so,' and sliced an apple.", "verdict": "lands", "why": "A short, clear way of showing adults humoring her."},
+            {"quote": "She would blame a petal, or the rabbit, and he would let it stand.", "verdict": "lands", "why": "A clear callback to the earlier lie."}
+          ]
+        }
+      }
+    }
+  ]
+}

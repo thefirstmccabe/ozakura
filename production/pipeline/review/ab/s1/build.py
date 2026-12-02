@@ -11,14 +11,29 @@ REPO = "/home/claude/ozakura"
 COMPILER = f"{REPO}/production/pipeline/vn/compile_script.py"
 NOTES = f"{REPO}/production/pilot-v2/script/notes.txt"
 SITE = os.path.join(HERE, "site")
+G4 = {"group": "ch4", "groupTitle": "Chapter 4 (new to you)",
+      "groupNote": "Pictures are stand-ins where Chapter 4's art doesn't exist yet. Judge the writing."}
+G2 = {"group": "ch2", "groupTitle": "Earlier rounds: Chapter 2 (optional)", "optional": True,
+      "groupNote": "Scenes you've already read in the built chapter, kept as you asked. Pick on how each reads, not how close it is to the chapter."}
 ROUNDS = [
-    {"id": "r1", "title": "Tuesday night at Kitchen Komugi",
+    # Session 2 (Dec 1): Ch4 scenes he hasn't read (author: test on unread scenes; keep the old rounds)
+    {"id": "r3", "title": "Group study at the Fujisawas'", **G4, "brief": "s2/brief-study.md",
+     "where": "Chapter 4, scenes 4.1–4.2: Natsuki's first visit to Kōhei's house. Stand-ins: the kitchen for the living room, Natsuki in her track jacket; Takatsuki has no picture yet.",
+     "ask": "Which version did you enjoy more?", "drafts": ["st-oneliners", "st-situation", "st-extended"]},
+    {"id": "r4", "title": "Interlude: Nanoha", **G4, "brief": "s2/brief-interlude.md",
+     "where": "Chapter 4, scene 4.4: Nanoha that night, and the first childhood flashback. Stand-ins: the houses at night for her room, the tree by day for the flashback; the children have no pictures yet.",
+     "ask": "Which version did you enjoy more?", "drafts": ["nf-fable", "nf-opus", "nf-gemini", "nf-grok"]},
+    # Session 1 (Nov 30): Ch2 scenes he had already read
+    {"id": "r1", **G2, "title": "Tuesday night at Kitchen Komugi",
      "where": "Chapter 2, scene 2.1: Natsuki finds Kōhei at work and stays until close.",
      "ask": "Which version did you enjoy more?", "drafts": ["rs-oneliners", "rs-situation", "rs-extended"]},
     {"id": "r2", "title": "The bridge at dusk",
      "where": "Chapter 2, scene 2.7: their first walk alone, right after the catch.",
-     "ask": "Which version did you enjoy more?", "drafts": ["br-fable", "br-opus", "br-gemini", "br-grok"]},
+     "ask": "Which version did you enjoy more?", "drafts": ["br-fable", "br-opus", "br-gemini", "br-grok"], **G2},
 ]
+# Session 2's flashback has child speakers the game's compiler doesn't know yet; the A/B compiles with a copy that adds them
+# (Production's compiler is not changed). They show no picture and no face window.
+EXTRA_SPEAKERS = {"kohei_child": "Kōhei", "nanoha_child": "Nanoha"}
 
 
 def key():
@@ -45,13 +60,23 @@ def key():
     return k
 
 
+def compiler():
+    src = open(COMPILER, encoding="utf-8").read()
+    anchor = 'SPEAKERS = {"kohei": "Kōhei",'
+    assert src.count(anchor) == 1
+    src = src.replace(anchor, "SPEAKERS = {" + ", ".join(f'"{k}": "{v}"' for k, v in EXTRA_SPEAKERS.items()) + ', "kohei": "Kōhei",')
+    out = os.path.join(tempfile.mkdtemp(), "compile_script_ab.py")
+    open(out, "w", encoding="utf-8").write(src)
+    return out
+
+
 def compile_draft(path):
     tmp = tempfile.mkdtemp()
     src = os.path.join(tmp, os.path.basename(path))
     shutil.copy(path, src)
     shutil.copy(NOTES, tmp)
     out, voice = os.path.join(tmp, "script.json"), os.path.join(tmp, "voice.json")
-    r = subprocess.run([sys.executable, COMPILER, out, voice, src], capture_output=True, text=True)
+    r = subprocess.run([sys.executable, COMPILER_AB, out, voice, src], capture_output=True, text=True)
     if r.returncode != 0 or not os.path.exists(out):
         raise SystemExit(f"compile failed for {path}:\n{r.stdout}\n{r.stderr}")
     j = json.load(open(out))
@@ -60,7 +85,18 @@ def compile_draft(path):
 
 
 def art_of(j):
+    """Backgrounds, CGs and sprites the script shows, and the face windows it can show (Kōhei's and any face-window
+    line's own; plus every face crop of a sprite it shows, since a character off stage speaks in that face)."""
     need = set()
+    faces = os.listdir(f"{REPO}/v2/img/face")
+    for c in j["script"]:
+        if c.get("t") == "say" and c.get("who") == "kohei":
+            need.add(f"img/face/kohei_{c.get('face') or 'neutral'}.webp")
+        elif c.get("t") == "say" and c.get("face"):
+            need.add(f"img/face/{c['who']}_{c['face']}.webp")
+        if c.get("t") == "show" and c.get("spr"):
+            need |= {f"img/face/{f}" for f in faces if f.startswith(c["spr"].rsplit("_", 1)[0] + "_")}
+            need |= {f"img/ch/{f}" for f in os.listdir(f"{REPO}/v2/img/ch") if f.startswith(c["spr"].rsplit("_", 1)[0] + "_")}
     for c in j["script"]:
         t = c.get("t")
         if t in ("bg", "cg", "anim") and c.get("name") and c["name"] not in ("black", "white", "-"):
@@ -75,6 +111,8 @@ def main():
     if os.path.isdir(os.path.join(SITE, "v")):
         shutil.rmtree(os.path.join(SITE, "v"))
     os.makedirs(os.path.join(SITE, "v"))
+    global COMPILER_AB
+    COMPILER_AB = compiler()
     art = {f"img/face/{f}" for f in os.listdir(f"{REPO}/v2/img/face") if f.startswith(("kohei_", "natsuki_school_"))}
     art |= {f"img/ch/{f}" for f in os.listdir(f"{REPO}/v2/img/ch") if f.startswith("natsuki_school_")}
     rounds, scripts = [], {}
@@ -82,13 +120,17 @@ def main():
         vs = []
         for x in k["rounds"][r["id"]]:
             j, log = compile_draft(os.path.join(HERE, "drafts", x["draft"] + ".ozs"))
+            if r["id"] == "r4":   # Nanoha is never on stage in 4.4, so her face windows default to the school set; she's home
+                for c in j["script"]:
+                    if c.get("who") == "nanoha" and str(c.get("face", "")).startswith("school_"):
+                        c["face"] = "home_" + c["face"][len("school_"):]
             json.dump(j, open(os.path.join(SITE, "v", x["v"] + ".json"), "w"), ensure_ascii=False)
             art |= art_of(j)
             scripts[x["v"]] = j
             n = sum(1 for c in j["script"] if c.get("t") in ("say", "narr", "line", "text") or c.get("text"))
             print(f"{r['id']} {x['label']} {x['draft']:14s} -> v/{x['v']}.json  ({n} text lines) {log[:200]}")
             vs.append({"v": x["v"], "label": x["label"]})
-        rounds.append({"id": r["id"], "title": r["title"], "where": r["where"], "ask": r["ask"], "versions": vs})
+        rounds.append({k: r[k] for k in ("id", "title", "where", "ask", "group", "groupTitle", "groupNote", "optional") if k in r} | {"versions": vs})
     missing = []
     for a in sorted(art):
         s = os.path.join(REPO, "v2", a)

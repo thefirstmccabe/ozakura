@@ -1,0 +1,21 @@
+{
+ "request_id": "01a23484-c19b-7162-b0e6-a4d391f1958e",
+ "endpoint": "openrouter/router/openai/v1/chat/completions",
+ "model_requested": "x-ai/grok-4.7",
+ "model_served": "x-ai/grok-4.7",
+ "reasoning": {
+  "effort": "high"
+ },
+ "transport": "full prompt inline (prompts/outside-interlude.txt), sent by a relay agent that reports it compared it with the file",
+ "submission_key": "nf-grok-s2-interlude-001",
+ "usage": {
+  "prompt_tokens": 27884,
+  "completion_tokens": 72433,
+  "total_tokens": 100317,
+  "cost": 0.488638,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0
+  }
+ }
+}

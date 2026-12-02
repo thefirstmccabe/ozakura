@@ -1,6 +1,6 @@
 # The author's first blind A/B, session 1 (Planning, Nov 30; handoff-planning-nov22 §4.4, §4.5, §4.7)
 
-**Page:** "Ōzakura A/B, session 1", a private Claude page (slug `aba93fb7-13d8-4df4-b806-541fb84a2d21`,
+**Page:** "Ōzakura A/B, session 1" (renamed "Ōzakura A/B" on Dec 1, when session 2's Chapter 4 rounds were added above these two; see `../s2/README.md`), a private Claude page (slug `aba93fb7-13d8-4df4-b806-541fb84a2d21`,
 https://claude.ai/artifact/NCTDUCqTFr59mz4P16kCxQ). Each version plays in a copy of the v2 engine with the existing art,
 no voices and no music; one tap picks, with an optional note. Picks land in the page's store (`picks/r1`, `picks/r2`;
 read them with the artifact tools' `db_list`), with a Copy button as the backup.

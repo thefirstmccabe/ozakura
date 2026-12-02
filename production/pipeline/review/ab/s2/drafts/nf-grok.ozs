@@ -1,0 +1,62 @@
+== c4_nanoha | Interlude: Nanoha
+@mode interlude Interlude: Nanoha
+@bg bg_houses_night_lit
+@bgm nanoha
+> Sunday night, after Natsuki had gone home at dusk, Nanoha put her hair up in the bedtime bun, the big soft scrunchie she'd had since middle school.
+> She set Usagi-san on the desk and turned him to face the wall. He had been a repeat offender since she was ten.
+nanoha(deadpan): "He knows what he did." || -
+> She left him there.
+> She had not let herself think about Saturday. A full afternoon of voices had made that possible. An empty room did not.
+> Under the low branch of the Ōzakura, a small point of light. She had seen it.
+> When Kōhei asked what she'd said, she had smiled and told him a big petal had gone past. He had the trash bags in his hands. He hadn't looked back at the branch. That was how she knew he hadn't seen it.
+> She said the words anyway. No one was here to hear a petal-story, or to need one.
+nanoha(sad): "…You came back." || -
+> Her voice came out seven years old. She closed her eyes.
+@wait 0.6
+@bg bg_shrine_tree_day fade
+@bgm childhood
+> They had been seven.
+> Her friend had been a light. Not a person carrying one. A light, small and plainly itself, that came to the boulder under the Ōzakura and stayed while she talked.
+> She had never had to explain it to herself. Only to everyone else. Then it was gone, without a goodbye, and the hill was only a hill.
+> The grown-ups humored her. Her mother said, "Is that so," and sliced an apple. Grandpa said the petals were bad, and sent her for the broom, and did not ask a second question.
+> The other children didn't humor her. They called it her pretend friend. "Did it get bored of you?" someone asked, and the others laughed.
+> Kōhei was the one who believed her.
+> He searched the shrine grounds with her for weeks. Lantern by lantern, under the low branch, behind the office, wherever she pointed. He never said she might have imagined it.
+> Once she sat on the office step and said they could stop. He nodded. On the way down he checked behind the lanterns again.
+> Every day they left cookies on the boulder. She had brought them when the light still came, so they kept bringing them. His pockets cracked them on the way up. He set the pieces side by side until they looked whole.
+> On the evenings they found nothing, he always said the same thing, and the next day the cookies were in his pocket again.
+kohei_child: "Tomorrow." || -
+> That evening, at dusk, a glint woke on the boulder. She ran.
+nanoha_child: "…You came back." || -
+> It was a bottle cap. Gold, bent at the rim, with the low sun sitting on it. That was all it was.
+> She didn't turn around. She knew, this month, what a laugh sounded like when it was starting.
+> Kōhei stopped beside her. He looked at the cap. He didn't laugh.
+kohei_child: "It's a bottle cap." || -
+nanoha_child: "It shone, Kō-chan. I thought—" || -
+kohei_child: "We'll leave the cookies anyway, Nanoha." || -
+> He put the cap in his pocket, so the stone was only stone, and set the cookies where the glint had been. Broken edges in.
+> She sat in the dirt and watched him. He didn't call her silly. He didn't tell her it was all right.
+> They stayed until the hill was dark.
+> Grandpa came for them and walked them down the stone steps. He didn't ask what they had found up there so late.
+> At the bottom he turned them around to face the path behind them. Nothing on it moved.
+genji: "Thank you for seeing us home." || -
+> He was not speaking to them. He waited.
+nanoha_child: "Thank you for seeing us home." || -
+kohei_child: "Thank you for seeing us home." || -
+> She shivered once. The evening wasn't cold. No one offered an apple or a chore to make it ordinary. He had meant the words.
+genji: "No rain tonight. Watch your step." || -
+> Nobody explained why. Halfway down these steps, years later, his foot would catch and he would say he was just stopping for a rest, and she would answer with the same words, and neither of them would explain.
+@bg bg_houses_night_lit fade
+@bgm nanoha
+> She opened her eyes. She had gone in after the light. What she had now was Kōhei at seven, a bottle cap in his pocket, his hands making broken cookies look whole.
+> The kitchen was still there, worse for being ordinary.
+> Natsuki's first visit, the study group at the Fujisawas' table. She had noticed Nanoha knew where the cups went, and which window stuck. She had noticed his mother's closed door and hadn't asked.
+> When Kōhei got up to start dinner, Natsuki said, "You worked a shift. Sit."
+> He sat.
+> Nanoha would never have said it. She would have just helped: the pan, the rice, her hip on the drawer that stuck, dinner started before he could argue.
+> She had known that drawer since she was six. It had never once occurred to her to tell him he could stop. She let that be as bad as it was.
+> Across the gap, his light was on.
+> Thursday night she had opened this window, hair in this same bun, and held Usagi-san up for him. He had reached across and turned the rabbit around.
+> If she opened it now, he would open his. She would blame a petal, or the rabbit, and he would let it stand.
+> She didn't open the window.
+@mode normal

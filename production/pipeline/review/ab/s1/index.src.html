@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ōzakura A/B, session 1</title>
+<title>Ōzakura A/B</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
 <style>
@@ -20,6 +20,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Goth
 .kicker{font:600 15px/1.2 "Shippori Mincho",serif;color:var(--accent);margin:0 0 10px}
 h1{font:800 clamp(30px,5vw,44px)/1.08 "Shippori Mincho",serif;margin:0 0 14px;text-wrap:balance}
 .lede{color:var(--dim);margin:0;max-width:62ch}
+.group{font:700 clamp(20px,2.6vw,24px)/1.2 "Shippori Mincho",serif;margin:34px 0 4px}
+.group+.gnote{color:var(--dim);margin:0 0 18px;font-size:15px;max-width:62ch}
 .round{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px);margin:0 0 22px}
 .round h2{font:700 clamp(22px,3vw,28px)/1.15 "Shippori Mincho",serif;margin:0 0 4px}
 .round .where{color:var(--dim);margin:0 0 18px;font-size:15px}
@@ -53,11 +55,11 @@ textarea{width:100%;min-height:48px;resize:vertical;border:1px solid var(--line)
 <main class="band">
   <p class="kicker">Ōzakura · Planning</p>
   <h1>Which version would you rather read?</h1>
-  <p class="lede">Two scenes from Chapter 2, each written more than one way. Play every version of a scene (tap to advance, as in the game; no voices or music), then pick the one you enjoyed more. Pick on how it reads, not on how close it is to the chapter you've played. You'll hear who or what wrote which only after you've picked. About ten minutes.</p>
+  <p class="lede">Scenes written more than one way. Play every version of a scene (tap to advance, as in the game; no voices or music), then pick the one you enjoyed more. You'll hear who or what wrote which only after you've picked. The two Chapter 4 scenes come first, since you haven't read them; the Chapter 2 rounds are below, optional.</p>
 </main>
 <section class="band" style="padding-top:0" id="rounds"></section>
 <section class="band" style="padding-top:0">
-  <p class="done" id="allDone">That's all of them. Tell the Planning thread you're done, and I'll show you what each version was and how your picks compare with what the judge and the readers predicted.</p>
+  <p class="done" id="allDone">That's both Chapter 4 rounds. Tell the Planning thread you're done (with or without the Chapter 2 rounds), and I'll show you what each version was and how your picks compare with what the judge and the readers predicted.</p>
   <div class="foot"><button type="button" id="copy">Copy my picks</button><span id="copied" aria-live="polite"></span></div>
 </section>
 <div id="player" role="dialog" aria-label="Version player"><button type="button" id="closeP">✕ Back to the picks</button><p id="pmsg" aria-live="polite" hidden></p><iframe id="frame" title="The scene" allow="autoplay"></iframe></div>
@@ -94,8 +96,10 @@ function labelOf(id, vid){ const r = ROUNDS.find(x => x.id === id); const v = r 
 
 function render(){
   const box = $('#rounds'); box.textContent = '';
+  let lastGroup = '';
   ROUNDS.forEach((r, n) => {
     const v = entry(r.id);
+    if(r.group && r.group !== lastGroup){ lastGroup = r.group; if(r.groupTitle){ box.append(el('h2', 'group', r.groupTitle)); if(r.groupNote) box.append(el('p', 'gnote', r.groupNote)); } }
     const card = el('article', 'round'); card.id = 'round-' + r.id;
     card.append(el('h2', '', (n + 1) + '. ' + r.title), el('p', 'where', r.where));
     const tiles = el('div', 'tiles');
@@ -118,7 +122,7 @@ function render(){
     const st = el('p', 'status'); st.setAttribute('aria-live', 'polite'); statusEls[r.id] = st;
     card.append(picks, note, st); box.append(card);
   });
-  $('#allDone').classList.toggle('on', ROUNDS.every(r => entry(r.id).pick));
+  $('#allDone').classList.toggle('on', ROUNDS.filter(r => !r.optional).every(r => entry(r.id).pick));
 }
 
 let playing = null, watch = 0;
@@ -149,7 +153,7 @@ document.addEventListener('keydown', e => { if(e.key === 'Escape' && playing) cl
 
 $('#copy').onclick = () => {
   const lines = ROUNDS.map((r, n) => { const v = entry(r.id); return (n + 1) + '. ' + r.title + ': ' + (labelOf(r.id, v.pick) || 'no pick') + (v.note ? ' (' + v.note + ')' : '') + ' [' + r.id + ':' + (v.pick || '-') + ']'; });
-  const txt = 'Ōzakura A/B, session 1\n' + lines.join('\n');
+  const txt = 'Ōzakura A/B\n' + lines.join('\n');
   navigator.clipboard.writeText(txt).then(() => { $('#copied').textContent = 'Copied. Paste it into the Planning thread.'; },
     () => { $('#copied').textContent = txt; });
 };

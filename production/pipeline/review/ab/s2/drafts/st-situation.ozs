@@ -1,0 +1,88 @@
+== c4_study | Group study at the Fujisawas'
+@chapter 4 | The Light at the Shrine
+@card Sunday, April 13
+@bg bg_fujisawa_kitchen
+@wear kohei school
+@bgm daily
+> Sunday's lunch shift ends at two. By three, there are five people around our kitchen table, and it seats four.
+> The study group is at my house because I have to make dinner, and Akane's home. She's a first-year now, and she's sitting in with her own homework.
+> Mom's in her room with the {fusuma|sliding door} closed.
+@show akane home_happy c
+> Akane did the seating before Mizuno even had her shoes off.
+akane: "Natsuki-san gets the good chair! It's the only one that doesn't wobble." || -
+@show natsuki track_smile r
+> Mizuno sits down in it like she's been handed a medal.
+akane<tease>: "And Nanoha-chan sits next to Onii-chan." || -
+@show nanoha home_blush l
+nanoha: "Akane-chan, there's a chair on the other side—" || -
+akane<happy>: "Next to Onii-chan!" || -
+@show natsuki track_grin
+> Nanoha sits next to me. Mizuno watches the whole thing with her chin on her hand, grinning.
+@show nanoha home_smile
+> Takatsuki gets the step stool. He doesn't seem to notice. He's setting a kitchen timer in the middle of the table: red plastic, shaped like a tomato.
+takatsuki: "Twenty-five minutes of study, then five minutes of rest. I will call the time." || -
+natsuki<curious>: "Takatsuki-kun. Why is it a tomato?" || -
+takatsuki: "That is the shape they come in." || -
+> Mizuno lifts her camera and takes a picture of it. Takatsuki holds perfectly still until she's done, in case he's in it.
+> When the kettle clicks off, she's on her feet before I am.
+natsuki<smile>: "I've got it. Cups?" || -
+> She opens the cupboard over the stove. Rice bowls. The one beside it. Glasses.
+> Nanoha reaches past her into the cupboard left of the sink and takes down five mugs without looking.
+> The steam has fogged the window over the sink. Mizuno tries to slide it open. It doesn't move. She sets her feet and puts her shoulder into it.
+> Nanoha lifts the latch a little and to the left, and the window slides open under one finger.
+kohei(deadpan): "It sticks." || -
+> Mizuno looks at me. Then at Nanoha.
+natsuki<surprised>: "Have you been coming here forever?" || -
+nanoha<smile>: "Since before it stuck." || -
+@show natsuki track_laugh
+> Mizuno laughs.
+@show natsuki track_wistful
+> Then, for a second, she just looks at the open window.
+@show natsuki track_smile
+> We sit. Takatsuki turns the tomato to twenty-five, and for a while there's nothing but pencils and ticking.
+> When it rings, he goes around the table the way Kirishima-senpai goes down the line after practice: one sentence each.
+takatsuki: "Tachibana-san. Three colors of pen, one for each kind of mistake. No faults." || -
+takatsuki: "Akane-san. Twelve problems, all correct. The cat in the margin is not part of the method." || -
+akane<tease>: "He's a study cat! Natsuki-san's getting one next!" || -
+@show natsuki track_laugh
+takatsuki: "Mizuno. The entire page is highlighted." || -
+> Mizuno holds it up. It's yellow from top to bottom, margins included.
+natsuki<grin>: "It was all important!" || -
+takatsuki: "Then the highlighter has told Mizuno nothing." || -
+@show akane home_happy
+> Akane laughs out loud, the real kind, and then claps both hands over her mouth.
+> Her eyes go to the {fusuma|sliding door}. So do Nanoha's. So do mine. Nothing moves on the other side of the paper.
+> When Takatsuki goes on, it's at half the volume. Nobody has to tell him.
+@show natsuki track_curious
+> Mizuno looks at the {fusuma|sliding door}, and then at the four of us.
+> She doesn't ask. The next time she says anything, she says it at our volume.
+> She didn't ask about my three shifts a week, either, the night she came into Kitchen Komugi. People usually do.
+takatsuki: "Fujisawa. Page forty-one." || -
+kohei(deadpan): "I'm being thorough." || -
+takatsuki: "It was page forty-one when the timer started." || -
+@show natsuki track_laugh
+> Mizuno laughs into her sleeve without making a sound, shoulders shaking. Akane has to put her forehead down on her workbook.
+@show natsuki track_smile
+@show akane home_smile
+> At five, the tomato rings for a break, and I get up to start the rice.
+> I make it as far as the sink before Mizuno has me by both shoulders.
+natsuki<smile>: "You worked a shift. Sit." || -
+> She steers me back to my chair and pushes down.
+> I sit.
+> I'm in the chair before I've thought about it. It takes me a second longer to notice that nobody has told me to sit down in a year.
+> Next to me, Nanoha's pen has stopped.
+> Mizuno lets go of my shoulders, and I notice that too. She drops back into the good chair and uncaps her highlighter.
+natsuki<smile>: "So, Fujisawa. How long have you and Nanoha been going out?" || -
+kohei(grin): "We're not." || -
+> It comes out too fast, with a laugh stuck to the end of it that I didn't put there.
+takatsuki: "They are not." || -
+> He doesn't look up from his problem set.
+> Akane looks at Nanoha.
+nanoha<smile>: "He'd have to have time." || -
+@show natsuki track_laugh
+> Mizuno laughs, quietly. After a second, so do I.
+> Nanoha gets up, gets the rice out without having to look for it, and starts measuring.
+@show natsuki track_smile
+> I start to get up. Mizuno looks at me over her highlighter.
+> I sit back down.
+@hideall

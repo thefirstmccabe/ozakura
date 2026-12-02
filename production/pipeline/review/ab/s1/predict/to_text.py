@@ -2,7 +2,9 @@
 import json, re, sys
 
 BG = {"bg_bridge_dusk": "bridge, dusk", "bg_houses_night_lit": "the two houses at night; an upstairs window across the gap lights up",
-      "bg_restaurant_night": "family restaurant, night", "bg_houses_night": "houses at night"}
+      "bg_restaurant_night": "family restaurant, night", "bg_houses_night": "houses at night",
+      "bg_fujisawa_kitchen": "the Fujisawa kitchen, daytime",
+      "bg_shrine_tree_day": "the great cherry tree on the hill, with a big flat boulder below it"}
 
 
 def text(j):
@@ -17,6 +19,8 @@ def text(j):
             out.append("[Illustration ends]" if c.get("name") in (None, "-") else f"[Full-screen illustration: {c['name']}]")
         elif t == "show" and c.get("pos"):
             out.append(f"[{c['who'].capitalize()} appears on screen]")
+        elif t == "mode" and c.get("mode") == "interlude":
+            out.append(f"[{c.get('label') or 'Interlude'}]")
         elif t == "nar":
             out.append(strip(c["text"]))
         elif t == "say":

@@ -39,6 +39,45 @@
     "v": "d67b31",
     "label": "D"
    }
+  ],
+  "r3": [
+   {
+    "draft": "st-oneliners",
+    "v": "22981a",
+    "label": "A"
+   },
+   {
+    "draft": "st-extended",
+    "v": "2ee96a",
+    "label": "B"
+   },
+   {
+    "draft": "st-situation",
+    "v": "a8f271",
+    "label": "C"
+   }
+  ],
+  "r4": [
+   {
+    "draft": "nf-fable",
+    "v": "7c05b6",
+    "label": "A"
+   },
+   {
+    "draft": "nf-gemini",
+    "v": "527095",
+    "label": "B"
+   },
+   {
+    "draft": "nf-opus",
+    "v": "e2e306",
+    "label": "C"
+   },
+   {
+    "draft": "nf-grok",
+    "v": "feb56b",
+    "label": "D"
+   }
   ]
  },
  "_retired": {

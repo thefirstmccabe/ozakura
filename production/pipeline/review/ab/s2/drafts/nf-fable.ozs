@@ -1,0 +1,70 @@
+== c4_nanoha | Interlude: Nanoha
+@mode interlude Interlude: Nanoha
+@bg bg_houses_night_lit
+@bgm nanoha
+> Nanoha put her hair up for bed: twice around, then the big soft scrunchie. It was an eleven-second job. Tonight it took her three tries.
+> {Usagi-san|Mr. Rabbit} was still on the corner of her windowsill, sitting sideways, where she'd left him on Thursday with his sentence reduced.
+> She picked him up, carried him across the room, and sat him on the bookshelf with his nose to the wall.
+nanoha(deadpan): "He knows what he did." || -
+> The rabbit had been a present from Kōhei. In six years of time-outs he had never once been told the charge.
+> This afternoon, at the Fujisawas' kitchen table, Natsuki had asked how long the two of them had been going out. "We're not," Kōhei had said. Quickly. With a laugh.
+> And Nanoha had smiled and said, "He'd have to have time," and people had laughed at that too. She'd given herself the point. Nobody else at that table was keeping score.
+> That left the other thing. She had kept herself busy enough since Saturday not to look at it.
+> Saturday, up at the shrine, with Grandpa's thermos in her arms. Under the low branch of the Ōzakura there had been a point of light, smaller than a firefly and steadier than one. It was there for a breath. Then it wasn't.
+> She had told Kōhei it was a petal.
+nanoha(surprised): "…You came back." || -
+> It had gotten out of her on Saturday before she could stop it. She said it again now, on purpose, to hear how it sounded at sixteen.
+> It sounded the same as it had at seven.
+@bg bg_shrine_tree_day fade
+@bgm childhood
+> When Nanoha was seven, her best friend was a light.
+> It lived under the big cherry at Grandpa's shrine, and it had been there for as long as she'd been able to climb the steps. Then one day it was gone. It hadn't said goodbye.
+> The grown-ups were nice about it. Her mother set out an extra cup at snack time. Her father asked what color it was and nodded at the answer.
+> The kids at school had a game. Somebody would flick the classroom lights, and everyone would say, "Nanoha-chan, it's for you."
+> Kō-chan didn't play. Kō-chan had never seen the light, not once, and he climbed the shrine steps with her every day after school and looked for it anyway.
+> He had a system. The stone lanterns first, one at a time. Then under the office porch. Then all the way around the trunk.
+> Before they went home, they left two cookies on the big flat boulder under the tree, because her friend liked cookies. By the next afternoon the cookies were always gone.
+> Kō-chan said that was a good sign. Nanoha had seen the crows, and she let him think so.
+> That evening was the twenty-third day. The sun was almost down behind the mountains.
+kohei_child: "Lanterns are done. I'm doing the porch." || -
+nanoha_child: "You did the porch yesterday." || -
+kohei_child: "It could've moved since yesterday." || -
+> He was halfway under the porch when something on the boulder caught the last of the sun. One small bright point, low on the stone, exactly the right size.
+> She ran. She lost a sandal on the path and didn't go back for it.
+nanoha_child: "…You came back." || -
+> It was a bottle cap. Somebody had left it on the rock, and the sun had found it.
+> She stood there holding it. Behind her she heard Kō-chan crawl out from under the porch, and she waited for him to laugh. Everybody did in the end. She had decided weeks ago that when he did, she wouldn't mind.
+> He didn't. He took the bottle cap out of her hand, looked at both sides of it, and put it in his pocket.
+kohei_child: "That's not it." || -
+kohei_child: "We haven't done the trunk yet. Come on, Nanoha." || -
+> He went back up the path and got her sandal first. He held it by the strap until she'd put it on.
+> There was nothing behind the trunk. She found she minded less than she had that morning, and she looked at the back of his head for a while, trying to work out why.
+> It was full dark when Grandpa came out of the office with the flashlight and said the tree could manage without them until tomorrow.
+> He went down the steps in front, one hand on the rope rail. At the bottom, where the stone met the lane, he stopped and turned around to face the stairway they had just come down.
+genji: "Well, then. Thank you for seeing us home." || -
+> He bowed to the steps. There was nobody on them.
+genji: "You two as well. Go on." || -
+kohei_child: "Who are we thanking, Grandpa?" || -
+genji: "No moon at all tonight. Would you look at that." || -
+> So they thanked the steps. Kō-chan bowed like he was starting a kendo lesson. Nanoha bowed next to him.
+nanoha_child: "Thank you for seeing us home." || -
+> Grandpa waited until both of them had started up the lane. Only then did he turn his own back on the cedars.
+> Nobody looked behind them the rest of the way. Nobody had told her not to.
+@bg bg_houses_night_lit fade
+@bgm nanoha
+> She still said it, every time she came down those steps after dark. She had never asked Grandpa who was listening.
+> And she had never thanked Kōhei for the twenty-three days. Thanking him would have meant telling him what they'd been worth.
+> This afternoon he had gotten up from the table to start dinner. Natsuki, on her first visit to that kitchen, had looked at him and said, "You worked a shift. Sit."
+> And he sat.
+> Nanoha knew which cupboard had the mugs, which drawer stuck, and the angle the window latch needed. She had known all of it for ten years. She had never told him to sit down.
+> She would have gotten up and washed the rice herself. She had done it more evenings than she could count, quietly, so that he never had to admit there was anything to carry.
+> She had thought that was kindness. All it had done was make it easier for him to stay on his feet.
+nanoha(sad): "…Sit." || -
+> She tried it on her empty room. It came out sounding like a question.
+> Natsuki had known him for six days.
+> Across the gap, Kōhei's light was on.
+> If she opened her window, he would open his. He always did. She could tell him what she'd seen under the branch, and he would believe her, the same as he had at seven, with nothing to go on.
+> He'd be up the shrine steps before school, checking the lanterns one at a time. One more job on a list that was already all in his handwriting.
+> She left the window shut.
+> On the shelf, {Usagi-san|Mr. Rabbit} went on facing the wall.
+@mode normal

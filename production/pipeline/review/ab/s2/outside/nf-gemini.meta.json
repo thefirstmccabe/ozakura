@@ -1,0 +1,22 @@
+{
+ "request_id": "01a2348b-c0e5-74f0-ac00-427c8b3850a7",
+ "endpoint": "openrouter/router/openai/v1/chat/completions",
+ "model_requested": "google/gemini-4-carbon",
+ "model_served": "google/gemini-4-carbon",
+ "reasoning": {
+  "effort": "high"
+ },
+ "transport": "brief and context in one PDF fetched by URL (s2/context-4.4.pdf), with a one-line text message",
+ "submission_key": "nf-gemini-s2-interlude-pdf-001",
+ "usage": {
+  "prompt_tokens": 42677,
+  "completion_tokens": 46749,
+  "total_tokens": 89426,
+  "cost": 1.105688,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0
+  }
+ },
+ "annotations": "none"
+}
