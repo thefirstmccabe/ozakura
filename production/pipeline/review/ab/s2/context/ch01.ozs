@@ -1,0 +1,388 @@
+# Ōzakura pilot v2 — Prologue + Chapter 1 (source script)
+# Compiled by production/pipeline/vn/compile_script.py into v2/script.json and the voice job list.
+#
+# Syntax
+#   == scene_id | Dev-chart title
+#   > narration
+#   who: "English" || -
+#   who<expr>: ...                      change that character's sprite expression first (outfit kept)
+#   kohei(face): ...                    Kōhei's face-window expression
+#   who(expr): ...                      any speaker shown only in a face window (e.g. an interlude's POV character)
+#   @show who outfit_expr pos  @hide who  @hideall  @move who pos
+#   @bg name [cut|fade|slow]  @cg name [cut|fade|slow]  @cg -
+#   @bgm name  @bgm -   @sfx name   @wait seconds   @flash white
+#   @card text   @chapter n | title   @mode interlude Label   @mode normal   @endchapter n
+#   @hold on / @hold off   taps don't skip the waits and crossfades in between (the wordless cold open)
+#   {term|gloss}  Japanese term shown with a small English gloss (style guide §5); if notes.txt has the term,
+#                 it's also underlined and opens a translator's note when tapped
+#
+# Names in the Japanese lines are in kana until their kanji are chosen (pilot-notes fix 14).
+
+== cold_open | Cold open
+# P.0 (outline, Oct 18): a flash-forward to the misty walk into the distortion. No voices, no narration.
+@hold on
+@bg black cut
+@bgm -
+@wait 1.2
+@cg cg_cold_mirror slow
+@wait 2.6
+@cg cg_cold_hand
+@wait 2.6
+@cg cg_cold_mist
+@wait 3.4
+@cg cg_cold_mirror
+@wait 2.6
+@cg - cut
+@bg black cut
+@wait 1.4
+@hold off
+@chapter 1 | The House Next Door
+
+== c1_morning | Mornings at the Fujisawas
+@card Monday, April 7
+@bg bg_kohei_room_day
+@bgm daily
+> My alarm goes off at 5:40.
+> I'm usually awake before it. I lie there for the full ten seconds anyway, as a matter of principle, listening to the house.
+> The water heater ticking. A crow on the power line. Nothing from downstairs.
+> Second year of high school starts today. It doesn't feel like anything starts. It feels like Monday.
+> I get up.
+@bg bg_fujisawa_kitchen
+> The rice was on the timer last night, so the kitchen already smells like steam. Eggs, the leftover spinach, the last of the frozen {karaage|fried chicken}. Two lunch boxes, side by side on the counter.
+> I've gotten fast at this. Fast enough to do it while reading the whiteboard on the fridge.
+> Kendo: Monday, Wednesday, Friday and Saturday morning. Kitchen Komugi: Tuesday, Thursday and Sunday. A red circle around the 18, Akane's clinic day. All of it in my handwriting.
+> All of it except the bottom line, which still says "Garbage: burnables, Mon/Thu" in Dad's. He wrote it last spring. I've never written over it.
+> The {fusuma|sliding door} to Mom's room is closed. It usually is.
+@wait 0.6
+@show akane school_sleepy c
+akane: "Morning, Onii-chan…" || -
+> My sister shuffles in already dressed for school, eyes still at half-mast.
+kohei(smile): "Morning. How'd you sleep?" || -
+akane<pout>: "Geez, Onii-chan! Every single morning!" || -
+kohei(deadpan): "And?" || -
+akane<happy>: "And I slept! Super well! I didn't wake up once!" || -
+> I look at her anyway. Color's fine. She isn't leaning on the doorframe. She isn't holding her head the way she does when the room starts tilting on her.
+akane<pout>: "Onii-chan, you're hovering again." || -
+kohei(deadpan): "I'm standing in my own kitchen." || -
+akane<tease>: "Then go hover over the eggs!" || -
+kohei(smile): "There's an egg with your name on it." || -
+akane<smile>: "Yaaay. …I could make my own lunch, you know." || -
+kohei(smile): "I'm already making two." || -
+akane<pout>: "…You always are." || -
+> She says it to the rice cooker, not to me. I pretend I didn't hear that.
+@sfx door_slide
+> The back door slides open. No knock. There's never a knock.
+@move akane l
+@show nanoha school_smile r
+nanoha: "Good morning. I'm coming in." || -
+kohei(deadpan): "You're already in." || -
+nanoha<happy>: "Then I've arrived. Good morning, Akane-chan." || -
+akane<happy>: "Morning, Nanoha-chan!" || -
+> She sets a plastic container on the table.
+nanoha<smile>: "{Kinpira|braised burdock}. Mom made too much again." || -
+kohei(neutral): "Again." || -
+nanoha<dry>: "Again. She can't measure burdock. It's a sickness." || -
+> She's been bringing food over for about a year now. I used to argue. Somewhere around last summer, I gave up.
+kohei(smile): "Tell her thanks." || -
+> She goes to the cupboard left of the sink, the one with the mugs and not the one with the glasses, and takes down two without looking. She bumps the drawer under the counter with her hip so it won't stick. She reaches over the sink and jiggles the window latch at the exact angle it needs, so the steam can get out.
+> She's been doing all of that since she was tall enough to reach.
+> Which, considering it's Nanoha, wasn't that long ago.
+nanoha<deadpan>: "I heard that." || -
+kohei(surprised): "I didn't say anything." || -
+nanoha<dry>: "You thought it in a short-person direction." || -
+akane<tease>: "He totally did." || -
+kohei(annoyed): "Traitor." || -
+akane<happy>: "Nanoha-chan brought {kinpira|braised burdock}!" || -
+@hideall
+> I wrap the lunches. I knock twice on the {fusuma|sliding door}.
+kohei(neutral): "Mom, we're heading out. There's rice in the cooker and miso soup on the stove. Just heat it up." || -
+> Nothing.
+> Then a small shift of weight on the other side of the paper. A creak of floorboard.
+> That's an answer. Sort of.
+
+== c1_river | The river walk
+@bg bg_river_morning
+@bgm nanoha
+> The path to school follows the river for a while before it turns toward town.
+> This week it's the best walk in Shirasawa. The cherry trees along the embankment are in full bloom, so heavy with flowers the branches sag over the path, and every time the wind comes down off the mountains the whole tunnel lets go at once.
+> Up on the hill above it all, where the shrine is, the Ōzakura is blooming too: one cherry tree older than anyone's records, so big that from the bridge it looks like a pink cloud caught on the hillside.
+@show nanoha school_smile c
+> Nanoha walks on the river side.
+nanoha: "Now then. Class assignments." || -
+kohei(neutral): "They'll be posted at the entrance." || -
+nanoha<deadpan>: "That's the boring answer. I've prepared a theory." || -
+kohei(smile): "Of course you have." || -
+nanoha<smile>: "There are six second-year classes. On paper, our odds of being in the same one are one in six." || -
+nanoha<tease>: "But we've been in the same class four years running. At this point it's not luck. It's paperwork." || -
+kohei(neutral): "Paperwork." || -
+nanoha<deadpan>: "A folder in the staff room. Both our names on the front. 'Do not separate,' underlined twice." || -
+kohei(smile): "Why would the staff room care?" || -
+nanoha<smile>: "Safety. If they split us up, I'd have to make new friends. Nobody wants that." || -
+nanoha<deadpan>: "Least of all the new friends." || -
+kohei(grin): "You have friends." || -
+nanoha<smile>: "I have Rika-chan. Rika-chan counts as several." || -
+> I laugh.
+nanoha<happy>: "You laughed. That's two points for me this morning." || -
+kohei(grin): "We're keeping score now?" || -
+nanoha<smile>: "We've always been keeping score. You're losing." || -
+> A gust shakes the trees. Petals come down all at once, thick enough to lose the path in. One lands on her braid.
+> I don't mention it. It suits her.
+nanoha<smile>: "Kō-chan. Your collar." || -
+@cg cg_collar
+> Before I can do anything about it, she's in front of me, folding my shirt collar back down over my tie.
+> Her hands stay a second longer than they strictly need to.
+nanoha<smile>: "There. Now you look like someone who has his life together." || -
+@cg -
+kohei(neutral): "…Thanks." || -
+> We walk on.
+nanoha<smile>: "Practice today?" || -
+kohei(neutral): "Club doesn't start until Wednesday. First week." || -
+nanoha<smile>: "And after that?" || -
+kohei(neutral): "Monday, Wednesday, Friday, Saturday morning. Shifts Tuesday, Thursday, Sunday." || -
+nanoha<sad>: "I know." || -
+kohei(surprised): "Then why'd you ask?" || -
+nanoha<sad>: "So you'd hear yourself say it." || -
+kohei(smile): "It's fine. Saturday afternoons are free." || -
+nanoha<smile>: "Mm." || -
+> A few steps of nothing. The river is loud this time of year, fat with spring rain off the Tanzawa Mountains.
+nanoha<happy>: "Oh. Grandpa says the shrine's cherries are the best they've been in years. I'm helping him sweep up there Saturday." || -
+kohei(neutral): "His back again?" || -
+nanoha<deadpan>: "His back is a very convenient back. It only hurts on days with a lot of petals." || -
+kohei(smile): "I'll come after practice. Somebody has to carry the trash bags while you supervise." || -
+nanoha<happy>: "I do supervise beautifully." || -
+> She walks a little faster after that, and for a while I actually have to work to keep up.
+@hide nanoha
+
+== c1_entrance | The class lists
+@bg bg_school_entrance
+@bgm daily
+> The entrance hall is chaos. Two hundred students trying to read six sheets of paper at once.
+@show rika school_grin r
+rika: "Nano-chaaaan!" || -
+> A blur with pigtails and a cluster of novelty hair clips hits Nanoha from the side.
+@show nanoha school_surprised l
+rika: "Two-B! You're in Two-B! I'm in Two-B! It's destiny! It's in the stars! I'm making us matching keychains!" || -
+nanoha<happy>: "Good morning, Rika-chan." || -
+> Today's clips are a strawberry, a star and a small frog wearing a crown. The frog is new.
+rika<scheme>: "And you walked in with Fujisawa-kun. Hm. Hmmm." || -
+kohei(deadpan): "What's 'hmmm'?" || -
+rika<grin>: "Nothing! Nothing! I'm just humming! Hmm-hmm-hmmm!" || -
+@show ryosuke school_smug c
+ryosuke: "—which is why the correct way to eat a {taiyaki|fish-shaped cake} is head first." || -
+> Ishida has arrived the way he usually does, in the middle of an argument nobody else knew had started.
+kohei(deadpan): "Good morning, Ishida." || -
+ryosuke<neutral>: "The head has the most bean paste. You eat the best part while it's still hot, and the tail cleans your palate. That isn't an opinion. It's thermodynamics." || -
+kohei(deadpan): "It's seven-fifty in the morning." || -
+rika<surprised>: "Tail first! You save the best part for last! Everybody knows that!" || -
+ryosuke<smug>: "Then by the time you get there, it's cold." || -
+rika<surprised>: "…Oh no." || -
+ryosuke<sigh>: "We'll resume this at lunch. I'll need a diagram." || -
+kohei(smile): "Please don't." || -
+rika<scheme>: "Oh! Oh oh oh, but have you heard? Two-B is getting a transfer student!" || -
+nanoha<surprised>: "A transfer student?" || -
+rika<grin>: "A girl! From somewhere! Far!" || -
+ryosuke<sigh>: "'Somewhere far' covers most of the planet." || -
+rika<scheme>: "Then we've already narrowed it down!" || -
+> While they argue, I squeeze toward the board. I don't make it. Nanoha has already slipped through to the front and is pointing up at a line I can't see yet.
+@hide ryosuke
+@hide rika
+@move nanoha c
+@show nanoha school_smile c
+nanoha: "Fujisawa Kōhei. Two-B. About halfway down." || -
+kohei(surprised): "You found mine before yours?" || -
+nanoha<smile>: "Yours was easier. It's always right under Fukuda-kun's. Fukuda-kun is easy to find." || -
+> When I finally get to the board, Fukuda's not in Two-B this year. He's in Two-E. She went looking for mine before her own.
+> I don't know why that's the thing that sticks with me all through the opening ceremony.
+@hide nanoha
+
+== c1_intro | The transfer student
+@bg bg_classroom_day
+@bgm -
+> I end up in the second-to-last row by the window. Nanoha's two rows over, which apparently satisfies the folder. Ishida's near the front, already drawing his diagram.
+> Ōno-sensei, our homeroom teacher, shuffles in with the attendance sheet and the expression of a man who was born in a cardigan.
+@show teacher school_neutral c
+teacher: "All right. Settle down. Before we start—as some of you have apparently already heard, through channels I'd like to know more about—we have a new student joining us this year." || -
+teacher: "Come on in." || -
+@sfx door_slide
+> The door opens.
+@hide teacher
+@bgm natsuki
+@cg cg_natsuki_intro
+> She walks to the front of a room full of strangers like she's stepping onto a floor she's already won on.
+> Her hair falls long, in soft waves, brushed until it shines. She smiles at the whole room at once, which shouldn't be possible.
+> Whispering starts up around the room before she's said a word. "Whoa." "She's so pretty." "Is she an idol or something?" Somebody two rows up leans out into the aisle for a better look.
+natsuki: "I'm Mizuno Natsuki. It's nice to meet you all." || -
+natsuki: "My dad's job moves us around a lot, so I've been the new girl…" || -
+natsuki: "…six times now? So please don't go easy on me." || -
+> A ripple of laughter. Someone in the front row actually claps.
+natsuki: "I do kendo, and I'm looking for a dojo that'll put up with me. I also love horror movies, the cheesier the better, so if anyone wants to watch a bad one with me, come find me." || -
+> Her eyes go along the rows while she says it. Then they get to me.
+@bgm -
+@wait 0.8
+@cg cg_natsuki_intro_falter
+> Her grin stutters. Just for a second. Just long enough that I'm sure I'm the only one who sees it.
+@cg cg_natsuki_intro
+natsuki: "Looking forward to this year." || -
+> She bows, and the class gives her the friendly kind of applause.
+> I realize I've been holding my pen hard enough to hurt.
+@bgm natsuki
+teacher: "Thank you, Mizuno. Let's see… the empty seat behind Fujisawa, by the window. Fujisawa, raise your hand so she doesn't have to wander." || -
+> I raise my left hand. She walks down the aisle.
+@cg -
+@show natsuki school_smile c
+> When she passes my desk, she slows down just enough to lean in.
+natsuki<smirk>: "Hey. Kendo, right?" || -
+kohei(surprised): "…How did you—" || -
+natsuki<smile>: "Left palm. You've got the callus right where the {tsuka|hilt} sits. It takes years to get it that thick." || -
+> I look down at my hand like it's betrayed me.
+natsuki<smirk>: "Takes one to know one." || -
+> And then she's past me, settling into the seat at my back, and I can feel the whole classroom's attention swing toward the window like a weathervane.
+@hide natsuki
+> I keep my eyes on the board for the entire first period.
+
+== c1_lunch | Lunch with Mizuno
+@bg bg_classroom_day
+@bgm daily
+> By lunch, Mizuno Natsuki has learned the names of half the class, answered "Sendai, most recently" about twenty times, been invited to two clubs, and agreed to go to karaoke with a group of girls whose names I don't think I've ever said out loud.
+> I've barely gotten the lid off my lunch when a chair scrapes behind me.
+@show natsuki school_smile c
+natsuki: "So. You're Fujisawa." || -
+kohei(deadpan): "That's what the attendance sheet says." || -
+natsuki<curious>: "How long have you been doing kendo?" || -
+kohei(neutral): "Since I was little." || -
+natsuki<smile>: "And you stuck with it. What's the best part?" || -
+> Nobody's asked me that before. I answer before I've decided to.
+kohei(neutral): "Having a sword in my hand." || -
+natsuki<curious>: "Just that?" || -
+kohei(neutral): "I've always been comfortable holding one. Since the first time I picked one up." || -
+> I don't say the rest: that with one in my hands, everything else goes quiet for a while.
+natsuki<smile>: "Mine's the bow at the start." || -
+kohei(surprised): "The bow?" || -
+natsuki<wistful>: "Six new schools. Every dojo bows the same way." || -
+natsuki<laugh>: "Also, you get to yell in a room full of people and nobody calls your parents." || -
+@show natsuki school_curious
+> She props her chin on her hand and looks me over. Shoulders. Hands. Like she's working out my reach.
+natsuki<curious>: "Do you always sit this straight?" || -
+kohei(flustered): "I—" || -
+natsuki<smirk>: "What are you, {shodan|first dan}?" || -
+kohei(smile): "We'll find out on the floor." || -
+natsuki<laugh>: "Big talk for someone who sits like he's being graded." || -
+kohei(neutral): "Club starts Wednesday." || -
+natsuki<smile>: "Wednesday." || -
+> She takes a ballpoint out of her blazer pocket, turns her left hand over and writes {水|Wednesday} on the inside of her wrist, small, just under her cuff.
+@move natsuki r
+@show nanoha school_smile l
+nanoha: "Excuse me. Mizuno-san?" || -
+> Nanoha's standing by my desk with her lunch held in front of her in both hands, the way she holds things when she's about to do something brave.
+natsuki<surprised>: "Oh—hi. You're…" || -
+nanoha<smile>: "Tachibana Nanoha. Um— I sit two rows over." || -
+nanoha<smile>: "If you'd like… I could show you around after school? The library, the music rooms. Which shoe lockers stick. Which vending machine eats coins. That kind of thing." || -
+> For a second Mizuno doesn't say anything.
+natsuki<blush>: "…Really?" || -
+nanoha<smile>: "It's not a big tour. The vending machine part is the most important." || -
+natsuki<smile>: "I'd love that. Which one eats coins?" || -
+natsuki<smile>: "Oh, and call me Natsuki." || -
+nanoha<blush>: "…Natsuki-san." || -
+natsuki<surprised>: "Eh, 'san'? We're the same age!" || -
+nanoha<smile>: "I'm working up to it." || -
+natsuki<grin>: "Okay, okay. Then I'll call you Nanoha. All right? I'm doing it anyway." || -
+nanoha<blush>: "That's—yes. That's fine." || -
+> Mizuno laughs, and after a second Nanoha does too, ducking her head over her lunch. The two of them in the window light, over the top of my head. I feel like furniture.
+> I eat my rice. It's good rice. I made it myself.
+@hideall
+
+== c1_interlude | Nanoha: the tour
+@mode interlude Interlude: Nanoha
+@bg bg_classroom_evening
+@bgm nanoha
+> Natsuki noticed everything.
+> That was the first thing Nanoha learned on the tour. Natsuki noticed that the stairs by the art room squeaked on the fourth step and the eleventh. She noticed that the third-floor girls' bathroom had a window that looked straight at the mountains, and she said "Oh," softly, like she'd been handed something.
+> They ended the tour in their own empty classroom, the evening sun coming in sideways and turning every desk gold. Natsuki leaned back against the desk in front of her own.
+@show natsuki school_smile c
+natsuki: "Serious question. Is this building haunted? Something in the music room was knocking." || -
+nanoha(smile): "It's old. The pipes sound like a ghost." || -
+natsuki<laugh>: "Perfect." || -
+natsuki<curious>: "So. What about you and Fujisawa?" || -
+nanoha(surprised): "Me and Kōhei?" || -
+natsuki<smile>: "You live next door, right? Somebody said." || -
+nanoha(smile): "Since we were born." || -
+natsuki<surprised>: "No way. Real childhood friends? Baby pictures and everything?" || -
+nanoha(smile): "Real childhood friends." || -
+> Nanoha said it as lightly as she knew how. She'd had practice.
+natsuki<wistful>: "I've never stayed anywhere long enough to have one of those. You know? Someone who knows which drawer sticks in your kitchen." || -
+> Nanoha didn't say that Kōhei's kitchen drawer stuck. She didn't say she'd known it since she was six.
+natsuki<smile>: "Hey. Does Fujisawa ever compete up north? Around Sendai?" || -
+nanoha(surprised): "Not that I know of. Why?" || -
+natsuki<wistful>: "I feel like I've met him somewhere before. I just can't place it." || -
+nanoha(surprised): "…" || -
+nanoha(tease): "I have met him before. Every day. For sixteen years." || -
+natsuki<laugh>: "Ha— okay. Then it's his face. He's got kind of a normal one, right? Don't tell him I said that." || -
+natsuki<smile>: "Thanks for today, Nanoha. Seriously. First days are usually…" || -
+> She didn't finish. She just smiled, and it was a different smile from the one she'd used in front of the class. Smaller. It looked like it cost her something.
+natsuki<wistful>: "Anyway. Thanks." || -
+@hide natsuki
+> Somewhere between the library and the gym, Nanoha had decided that she liked Mizuno Natsuki.
+> She'd decided it firmly, the way you shut a window against the wind.
+> She did not let herself think about why it had needed deciding at all.
+@mode normal
+
+== c1_night | Wrong day for the trash
+@bg bg_houses_night
+@bgm night
+> I'm taking the burnables out to the corner. Pickup moved to Tuesdays and Fridays last fall. Dad's handwriting on the whiteboard still says Monday, and tonight I went with the handwriting.
+> That's when Nanoha comes up the street with her school bag over her shoulder, back from walking Mizuno home to her place by the station.
+@show nanoha school_smile c
+nanoha: "You're taking out the trash on the wrong day." || -
+kohei(smile): "I'm moving it closer to the right day. How was the tour?" || -
+nanoha<happy>: "Good. She noticed the squeaky stairs. Both of them." || -
+kohei(surprised): "Nobody notices the eleventh step." || -
+nanoha<smile>: "She did." || -
+nanoha<smile>: "She's nice, Kōhei. I like her." || -
+nanoha<smile>: "What did you think of her?" || -
+kohei(neutral): "She seems fine." || -
+nanoha<tease>: "You smiled." || -
+kohei(surprised): "When?" || -
+nanoha<tease>: "When she said she was looking for a dojo that would put up with her. You did your—" || -
+@show nanoha school_deadpan
+> She drops her chin and narrows her eyes. I think it's supposed to be me.
+kohei(annoyed): "I don't have a face." || -
+nanoha<deadpan>: "You have several. I've catalogued them. That one's number four. 'Somebody wants to fight me.'" || -
+kohei(smile): "What's number one?" || -
+nanoha<smile>: "Secret." || -
+> She walks the ten feet to her own front door. Pauses with her hand on the latch.
+nanoha<smile>: "Good night, Kō-chan." || -
+kohei(smile): "Night, {Chibi|shorty}." || -
+@hide nanoha
+> The door closes.
+@bg bg_houses_night_lit slow
+> A moment later her upstairs light comes on, in the window that faces mine across a gap so narrow you could pass a book through it if you leaned.
+> I stand there for a while longer than the garbage requires.
+@bgm -
+@bg black slow
+> In bed I run my thumb over the callus on my left palm.
+
+== c1_dream | The dream
+@bg black slow
+@bgm memory
+@wait 0.7
+> There's a dream I've had since I was small.
+> I never remember it properly when I wake. Only pieces.
+> Tonight, it comes back.
+@cg cg_dream slow
+> The sound of a river, close by.
+> My wrist stings. There's a cut on the inside of it, where a blade got past me in training, and I've held it closed the whole way home.
+> Somewhere above us, a branch moving in the wind.
+> Petals.
+past_natsuki: "You're late." || -
+> She says it like a scolding. She says it like she's laughing.
+> She says it like she's been waiting a very long time.
+past_natsuki: "Hurt again. Give me your hand… Hold still." || -
+> Hands that aren't mine wind a strip of cloth around a wrist that is. Slow and careful, like the knot matters more than anything else in the world.
+@flash white
+> And then I wake up, and the only thing left is a feeling I can't put a name to.
+> That someone was waiting for me.
+> That I kept them waiting far too long.
+@bgm -
+@bg black slow
+@wait 1.0
+@endchapter 1
