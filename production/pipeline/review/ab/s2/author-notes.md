@@ -1,0 +1,8 @@
+# The author's notes on session 2, in his words
+
+Recorded as he gave them in the Planning thread, before the key was revealed. By blind label only.
+
+## r3, group study (4.1–4.2)
+
+**Dec 3, 6:58 am (after A and B; C not read yet):**
+"I've read 4.1a. The writing is not good. The joke about the timer is funny. I'm on B now. B was a bit better than A. I think it's still a little too on the nose and too much on the, this is the childhood friend who knows where everything is, screaming in caps. And about the moms shut door and natsuki not asking. Not done well maybe better than a. The stuff about writing the study methods was entertaining here as well. That joke works. Let's see. The joke about where they say it works. The rest isn't that great. Too much about the closed door. Too much about knowing where everything is. If I had to pick one, it would be b and the final version should have all these jokes. I guess also if there are other places you were trying to be funny, I may have missed them. Will go to the others next."
