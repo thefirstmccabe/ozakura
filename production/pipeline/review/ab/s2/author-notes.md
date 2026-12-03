@@ -8,3 +8,9 @@ Recorded as he gave them in the Planning thread, before the key was revealed. By
 "I've read 4.1a. The writing is not good. The joke about the timer is funny. I'm on B now. B was a bit better than A. I think it's still a little too on the nose and too much on the, this is the childhood friend who knows where everything is, screaming in caps. And about the moms shut door and natsuki not asking. Not done well maybe better than a. The stuff about writing the study methods was entertaining here as well. That joke works. Let's see. The joke about where they say it works. The rest isn't that great. Too much about the closed door. Too much about knowing where everything is. If I had to pick one, it would be b and the final version should have all these jokes. I guess also if there are other places you were trying to be funny, I may have missed them. Will go to the others next."
 
 **Dec 3, 6:59 am (his correction):** "Oh after let's see was about c". So the note covers all three: A up to "I'm on B now", B up to "Let's see", C after it. **Pick: B.** His direction for the real scene: "the final version should have all these jokes" (the timer in A, the study methods in B, "where they say it" in C).
+
+## r4, Nanoha's interlude (4.4)
+
+**Dec 3, 7:05 am (while reading):** "I think it was probably your prompt. But these are all written. With kind of an insane amount of exposition for something the reader just read like 10 minutes ago. Anyway, I'm still working my way through these."
+
+Planning's note: he's likely right about the cause. The brief told all four writers in detail what happened at the study table (the scene wasn't written yet, so they needed it), and the speech sheets they got carry "every callback carries its own context," which is about callbacks across chapters; nothing told them the reader had just read it. So the re-telling is shared by all four versions and counts against the brief, not a writer.
