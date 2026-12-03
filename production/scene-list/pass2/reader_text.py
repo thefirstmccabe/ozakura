@@ -25,7 +25,7 @@ HEADS = {"Na": "told from Nanoha's side", "Nt": "told from Natsuki's side", "T":
          "A": "told from Akane's side", "Kz": "told from Kazuo's side", "none": "seen from outside"}
 
 # a new sitting starts after each of these chapters
-STOPS = {"part1.md": ["Ch 4"]}
+STOPS = {"part1.md": ["Ch 4"], "part2.md": ["Ch 11"]}
 
 READER_EDITS = {
     "part1.md": [
@@ -34,6 +34,12 @@ READER_EDITS = {
         ("P.1", "line", ", and holds there with one button to begin", ""),
         ("P.1", "where", " A first visit runs a bare start screen, Chapter 0, the credits, the title; later visits open on the title, with Continue and a way to replay the opening.", ""),
         ("6.5", "line", " We don't show whose they were.", ""),
+        ("7.5", "line", " A small status bar for the rabbit's sentence, with a damage meter, gets its first try here.",
+         " On screen a small status bar counts down the rabbit's sentence, with a damage meter."),
+    ],
+    "part2.md": [
+        ("8.6", "line", "It doesn't answer; it never will.", "It doesn't answer."),
+        ("16.7", "line", " He will keep doing this, most nights, all autumn.", ""),
     ],
 }
 

@@ -52,8 +52,34 @@ def key(p):
     return json.load(open(os.path.join(stage(p), "key.json")))
 
 
+def sheet(p, n, total, where=""):
+    """The question sheet for a stop. Part 1 has its own two sheets; from Part 2 on every stop uses the short one."""
+    sec = sections()
+    if p == 1:
+        return sec[f"Part {p}, stop {n}"]
+    s = sec["Sheet from Part 2 on"]
+    s = s[s.index("===== STOP {N}"):].replace("{N}", str(n)).replace("{WHERE}", where)
+    last = "(At the last stop only) "
+    return s.replace(last, "") if n == total else "\n".join(l for l in s.split("\n") if not l.startswith(last))
+
+
+def sittings_for(p):
+    """Reading text per sitting, and where each one ends. From Part 2 on the first sitting is all the earlier Parts."""
+    out = []
+    if p > 1:
+        earlier = [l for q in range(1, p) for part in reader_text.parts(os.path.join(HERE, f"part{q}.md")) for l in part]
+        out.append(earlier)
+    out += reader_text.parts(os.path.join(HERE, f"part{p}.md"))
+    ends = []
+    for lines in out:
+        chs = re.findall(r"^(Ch \d+):", "\n".join(lines), re.M)
+        ends.append("the end of Chapter " + chs[-1].split()[1])
+    return out, ends
+
+
 def labels(p, n):
-    return re.findall(r"^(Q\d+):", sections()[f"Part {p}, stop {n}"], re.M)
+    k = key(p)
+    return re.findall(r"^(Q\d+):", sheet(p, n, k["total"], k.get("ends", [""] * k["total"])[n - 1]), re.M)
 
 
 def setup(p):
@@ -61,14 +87,14 @@ def setup(p):
     if os.path.exists(os.path.join(st, "key.json")):
         sys.exit("already set up; remove RT_STAGE and RT_ROOT to start over")
     sec = sections()
-    sittings = reader_text.parts(os.path.join(HERE, f"part{p}.md"))
+    sittings, ends = sittings_for(p)
     total = len(sittings)
     os.makedirs(st, exist_ok=True)
     os.makedirs(ROOT, exist_ok=True)
     for n, lines in enumerate(sittings, 1):
         with open(os.path.join(st, f"part{n}.txt"), "w", encoding="utf-8") as f:
-            f.write(f"SITTING {n} OF {total}\n\n" + "\n".join(lines).strip() + "\n\n\n" + sec[f"Part {p}, stop {n}"] + "\n")
-    k = {"total": total, "readers": {}}
+            f.write(f"SITTING {n} OF {total}\n\n" + "\n".join(lines).strip() + "\n\n\n" + sheet(p, n, total, ends[n - 1]) + "\n")
+    k = {"total": total, "ends": ends, "readers": {}}
     for r in READERS:
         d = os.path.join(ROOT, secrets.token_hex(4))
         os.makedirs(d)
