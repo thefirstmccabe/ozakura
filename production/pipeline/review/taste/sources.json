@@ -1,58 +1,350 @@
 {
-  "_about": "The author's taste, as the taste judge and triage read it (Planning, Nov 29). Every entry names where it comes from. 'chapter' is the chapter whose punch list or praise it was learned from (null for what he said about the writing in general); make_profile.py --hold-out N leaves those out, and the examples taken from chapter N, so a judge scored on chapter N hasn't been shown that chapter's answers. 'his' is his words or the punch list's record of them; 'gloss' is Planning's reading of why [P]. Add new punch lists and A/B picks here.",
-  "principles": [
-    {"id": "P1", "chapter": null, "source": "log 11-22; handoff-planning-nov22 §1.3",
-     "text": "Ch1–3 are mostly there, with small misses that reach him. The writing sometimes explains too much or tries too hard: on the nose, edgy, clue-heavy."},
-    {"id": "P2", "chapter": null, "source": "log 11-25 (author, Nov 25)",
-     "text": "A line has to do a job. A hint is only for a real mystery or major foreshadowing; an ordinary fact is said plainly or left out. It isn't a rule about being concise (no need to be hyper concise), but a line that isn't doing anything doesn't need to be there. He doesn't read observant little details as good writing: lines that are fine and coherent but whose point he can't see get \"What's the point of that?\" He has been letting such lines pass to get to good enough, so his punch lists understate this.",
-     "examples": [{"chapter": 3, "lines": "c3_0310 \"There's the edge of somebody's sleeve in the corner of the second one.\" (the version after Nov 21)", "his": "What's the point?"}]},
-    {"id": "P3", "chapter": null, "source": "handoff-planning-nov22 §4.7 (author, Nov 24)",
-     "text": "The story needs humor: \"If the characters don't talk to each other in humorous ways at times all the dialogue will be unnatural.\" What fails is the execution: attempts that are flat, or so dry he can't tell a joke was meant, or that spend too many lines for the size of the joke.",
-     "examples": [{"chapter": 1, "lines": "c1_0060–c1_0066, Nanoha's theory that the school keeps them in the same class (meetings, a file, the pool turning green, the minutes)", "his": "didn't work at all. It was just flat"},
-                  {"chapter": 1, "lines": "c1_0266 Nanoha: \"I have Rika-chan. Rika-chan counts as several.\"", "his": "more natural (liked)"}]},
-    {"id": "P4", "chapter": null, "source": "handoff-planning-nov22 §4.7 (Planning's proposal, approved with the plan)",
-     "text": "A joke gets one line and at most one reply; anything longer has to escalate or reveal character. Humor comes mainly from situation and reaction: teasing, a quick comeback, someone flustered, the reader knowing more than a character. Someone on screen reacts (a laugh, a groan, a retort), so a reader can tell it was a joke. The text is English and the voices are Japanese, so a deadpan line has no delivery to carry it. A bit that only works big belongs in a visual gag (a comic insert in a different art style), not in more lines. A joke that misses is cut, not polished."},
-    {"id": "P5", "chapter": 3, "source": "handoff-story-nov21-ch3 §2; punch-nov21 items 5–7",
-     "text": "Readers won't come to a chapter with perfect memory of the last one. A callback to an earlier chapter has to land cold: restate what it calls back to in the line itself.",
-     "examples": [{"chapter": 3, "lines": "c3_0336 Kōhei: \"Trash bags.\" (answering whether he's going to the shrine; it leans on c1_0096 and c2_0237)", "his": "leans on a running bit he didn't remember; became \"Yeah. Trash-bag duty.\""},
-                  {"chapter": 3, "lines": "c3_0343–c3_0345 Natsuki: \"On the bridge, you asked me something.\" / \"Did I?\" / \"'What is?' And I didn't answer.\"", "his": "needs Ch2 fresh in mind"}]},
-    {"id": "P6a", "chapter": 1, "source": "punch-oct19 (A10)",
-     "text": "He doesn't know what many Japanese words mean, food especially (karaage, fusuma, kinpira, taiyaki, shodan, miso), and wants a little more information wherever one is used."},
-    {"id": "P6b", "chapter": 2, "source": "punch-oct25, oct25b, oct28 (A25, A28, A45)",
-     "text": "Untranslated terms: a term needs a gloss or plain English on every use, not just the first; too many untranslated words in one scene (the kendo scenes) is a problem in itself. Example: Kirishima's \"Warm-ups and suburi. Bogu after the break.\" with no gloss."},
-    {"id": "P7", "chapter": null, "source": "log 11-22",
-     "text": "His favorites, which the readers stand in for: Blue Box, Muv-Luv, The Fragrant Flower Blooms with Dignity, Steins;Gate. The story should stay accessible to a wider manga and visual-novel audience."},
-    {"id": "P8", "chapter": null, "source": "pilot-notes §7 (author, Oct 8, on the shipped pilot)",
-     "text": "Scenes he liked in the first pilot: the prologue, Nanoha's morning arrival with food and familiarity, the river walk, the class lists, Natsuki's texts with Chie and her interlude, Yuzu, the home-from-work scene, the fairy bit, Natsuki with Sōta, tea at the shrine, lunch at the Tachibanas'."}
-  ],
-  "liked": [
-    {"id": "K1", "chapter": 3, "source": "punch-nov21", "lines": "scene 3.4, the steps", "his": "really nicely done"},
-    {"id": "K2", "chapter": 3, "source": "punch-nov21", "lines": "c3_0380 Genji: \"And you're the young lady with the camera. Take as many as you like. The tree doesn't mind.\"", "his": "likes it, though Production had wondered if it hinted too hard that the tree is alive"},
-    {"id": "K3", "chapter": 2, "source": "punch-oct28b", "lines": "the Wednesday-morning Nanoha scene (c2_morning)", "his": "good"},
-    {"id": "K4", "chapter": 2, "source": "punch-oct28b", "lines": "Natsuki's texts with Chie once they carried emoji, each girl in her own style (c2_0262–c2_0287)", "his": "great"}
-  ],
-  "rejected": [
-    {"id": "A07", "chapter": 1, "kind": "tone", "lines": "c1_morning: \"I decide not to hear that, which I'm also fast at.\"", "his": "Rephrase 'Which I'm also fast at'", "gloss": "quippy narration, the narrator winking at the reader"},
-    {"id": "A11", "chapter": 1, "kind": "explains", "lines": "c1_0227 \"Natsuki laughed first. The moment closed up, and it was fine.\" / c1_0228 \"It was fine.\"", "his": "Cut 'The moment closed up, and it was fine.' and 'It was fine.'", "gloss": "narration naming the feeling the scene already showed"},
-    {"id": "A12", "chapter": 1, "kind": "overplayed", "lines": "c1_0074–c1_0075 (on her toes fixing his collar; \"She's needed the extra inches since middle school.\"), c1_0127 (she slips through at elbow height)", "his": "Too much is made of the height difference; change some lines", "gloss": "one trait leaned on line after line"},
-    {"id": "A19", "chapter": 1, "kind": "flat", "lines": "c1_0139 \"Her uniform looks like it was ironed by someone who meant it.\"", "his": "doesn't really land", "gloss": "a clever observed detail that does no job"},
-    {"id": "A21", "chapter": 1, "kind": "flat", "lines": "c1_0060–c1_0066, Nanoha's extended theory that the school conspires to keep them in the same class", "his": "The class-assignment banter doesn't really land", "gloss": "an extended deadpan bit; too many lines for the joke, and dry enough to miss"},
-    {"id": "A24", "chapter": 2, "kind": "unclear", "lines": "c2_0299 \"There's a plastic container on the kitchen table when I get in, with a sticky note on the lid in Nanoha's handwriting. It says 'Again.'\"", "his": "The container line at the end of the restaurant part is confusing", "gloss": "the point rests on something the reader can't place"},
-    {"id": "A26", "chapter": 2, "kind": "unclear", "lines": "c2_0090 \"Two minutes later she's wiped the practice schedule off the whiteboard…\"", "his": "'she' read as Rika", "gloss": "a pronoun with two candidates"},
-    {"id": "A30", "chapter": 2, "kind": "unclear", "lines": "c2_0174 \"Until the first-years join, the floor belongs to whoever stays after practice. It's usually me.\"", "his": "confusing", "gloss": "a figurative line whose literal sense isn't clear"},
-    {"id": "A34", "chapter": 2, "kind": "flat", "lines": "c2_0218 Natsuki: \"It's mostly vending machines.\"", "his": "doesn't work", "gloss": "a joke the reader can't tell is one, or can't get"},
-    {"id": "A37", "chapter": 2, "kind": "unclear", "lines": "c2_0282–c2_0283 \"Natsuki liked her. / That was its own small problem. She put it away to look at later, with everything else that wouldn't fit in a box.\"", "his": "Cryptic", "gloss": "coy where it should be plain"},
-    {"id": "A40", "chapter": 2, "kind": "voice", "lines": "c2_0262–c2_0287, Natsuki's texts with Chie in plain lowercase", "his": "the girls use more emoji and stickers, each in her own style", "gloss": "texts should look like real texts from these two girls"},
-    {"id": "A48", "chapter": 2, "kind": "explains", "lines": "c2_0278 \"The match was harder to explain. She'd fought people for nine years…\" / c2_0279 \"It didn't feel like it covered it, and she didn't like that.\"", "his": "too on the nose? (c2_0279 cut)", "gloss": "spells out the mystery the scene had already planted"},
-    {"id": "A49", "chapter": 2, "kind": "explains", "lines": "c2_0277 \"She didn't know why she'd cried. The fall, probably. First-week nerves.\" and the nine-years paragraph", "his": "The interlude re-explains what the chat just showed", "gloss": "narration repeating what the texts just showed"},
-    {"id": "A50", "chapter": 2, "kind": "explains", "lines": "c2_0283 (a later version): \"…and didn't quite believe herself\"", "his": "'and didn't quite believe herself' names the subtext", "gloss": "narration naming the subtext"},
-    {"id": "A51", "chapter": 2, "kind": "overplayed", "lines": "c2_0257 \"Six schools. You learned names fast…\"", "his": "'Six schools' is the third use of the number", "gloss": "a fact repeated until it's a refrain"},
-    {"id": "A52", "chapter": 2, "kind": "explains", "lines": "c2_0280–c2_0281, Chie's backstory between Chie's question and Natsuki's answer", "his": "Chie's backstory parked inside the held beat, so the dodge reads as considered", "gloss": "exposition dropped into a pause, which changes what the pause means"},
-    {"id": "A54", "chapter": 3, "kind": "unclear", "lines": "c2_0009 / c3_0310, Akane's photos of the empty container", "his": "reads as Kōhei controlling her", "gloss": "a detail whose implication the writer didn't intend"},
-    {"id": "A55", "chapter": 3, "kind": "explains", "lines": "c3_0388 \"Mizuno's a few steps off with the camera up… She doesn't take the shot.\" and c3_0392–c3_0394 over tea", "his": "cut Natsuki's camera beat (too much)", "gloss": "a clue beat stacked on another in the same scene"},
-    {"id": "A56", "chapter": 3, "kind": "explains", "lines": "c3_0080 \"It lands somewhere I wasn't guarding.\"", "his": "too on the nose; became \"I sit back on my heels.\"", "gloss": "narration explaining the emotional hit instead of giving the pause"},
-    {"id": "A61", "chapter": 3, "kind": "tone", "lines": "c3_0351 \"I laugh before I can decide not to.\"", "his": "too edgy: it plays him as a brooder who rations laughs; became \"I laugh.\"", "gloss": "attitude in narration"},
-    {"id": "A62", "chapter": 3, "kind": "unclear", "lines": "c3_0359 \"She turns on the landing and lifts the camera before I can get a hand up.\"", "his": "asked what it meant", "gloss": "an action the reader can't picture"},
-    {"id": "A64", "chapter": 3, "kind": "unclear", "lines": "c3_0399–c3_0404, Natsuki asks if it's a ghost thing; Genji: \"Looks like rain tomorrow.\"", "his": "What's with them saying it would rain tomorrow and ignoring the ghost question?", "gloss": "a deliberate dodge that reads as a non sequitur"}
-  ]
+ "_about": "The author's taste, as the taste judge and triage read it (Planning, Nov 29). Every entry names where it comes from. 'chapter' is the chapter whose punch list or praise it was learned from (null for what he said about the writing in general); make_profile.py --hold-out N leaves those out, and the examples taken from chapter N, so a judge scored on chapter N hasn't been shown that chapter's answers. 'his' is his words or the punch list's record of them; 'gloss' is Planning's reading of why [P]. Add new punch lists and A/B picks here.",
+ "principles": [
+  {
+   "id": "P1",
+   "chapter": null,
+   "source": "log 11-22; handoff-planning-nov22 §1.3",
+   "text": "Ch1–3 are mostly there, with small misses that reach him. The writing sometimes explains too much or tries too hard: on the nose, edgy, clue-heavy."
+  },
+  {
+   "id": "P2",
+   "chapter": null,
+   "source": "log 11-25 (author, Nov 25)",
+   "text": "A line has to do a job. A hint is only for a real mystery or major foreshadowing; an ordinary fact is said plainly or left out. It isn't a rule about being concise (no need to be hyper concise), but a line that isn't doing anything doesn't need to be there. He doesn't read observant little details as good writing: lines that are fine and coherent but whose point he can't see get \"What's the point of that?\" He has been letting such lines pass to get to good enough, so his punch lists understate this.",
+   "examples": [
+    {
+     "chapter": 3,
+     "lines": "c3_0310 \"There's the edge of somebody's sleeve in the corner of the second one.\" (the version after Nov 21)",
+     "his": "What's the point?"
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "chapter": null,
+   "source": "handoff-planning-nov22 §4.7 (author, Nov 24)",
+   "text": "The story needs humor: \"If the characters don't talk to each other in humorous ways at times all the dialogue will be unnatural.\" What fails is the execution: attempts that are flat, or so dry he can't tell a joke was meant, or that spend too many lines for the size of the joke.",
+   "examples": [
+    {
+     "chapter": 1,
+     "lines": "c1_0060–c1_0066, Nanoha's theory that the school keeps them in the same class (meetings, a file, the pool turning green, the minutes)",
+     "his": "didn't work at all. It was just flat"
+    },
+    {
+     "chapter": 1,
+     "lines": "c1_0266 Nanoha: \"I have Rika-chan. Rika-chan counts as several.\"",
+     "his": "more natural (liked)"
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "chapter": null,
+   "source": "handoff-planning-nov22 §4.7 (Planning's proposal, approved with the plan)",
+   "text": "A joke gets one line and at most one reply; anything longer has to escalate or reveal character. Humor comes mainly from situation and reaction: teasing, a quick comeback, someone flustered, the reader knowing more than a character. Someone on screen reacts (a laugh, a groan, a retort), so a reader can tell it was a joke. The text is English and the voices are Japanese, so a deadpan line has no delivery to carry it. A bit that only works big belongs in a visual gag (a comic insert in a different art style), not in more lines. A joke that misses is cut, not polished."
+  },
+  {
+   "id": "P5",
+   "chapter": 3,
+   "source": "handoff-story-nov21-ch3 §2; punch-nov21 items 5–7",
+   "text": "Readers won't come to a chapter with perfect memory of the last one. A callback to an earlier chapter has to land cold: restate what it calls back to in the line itself.",
+   "examples": [
+    {
+     "chapter": 3,
+     "lines": "c3_0336 Kōhei: \"Trash bags.\" (answering whether he's going to the shrine; it leans on c1_0096 and c2_0237)",
+     "his": "leans on a running bit he didn't remember; became \"Yeah. Trash-bag duty.\""
+    },
+    {
+     "chapter": 3,
+     "lines": "c3_0343–c3_0345 Natsuki: \"On the bridge, you asked me something.\" / \"Did I?\" / \"'What is?' And I didn't answer.\"",
+     "his": "needs Ch2 fresh in mind"
+    }
+   ]
+  },
+  {
+   "id": "P6a",
+   "chapter": 1,
+   "source": "punch-oct19 (A10)",
+   "text": "He doesn't know what many Japanese words mean, food especially (karaage, fusuma, kinpira, taiyaki, shodan, miso), and wants a little more information wherever one is used."
+  },
+  {
+   "id": "P6b",
+   "chapter": 2,
+   "source": "punch-oct25, oct25b, oct28 (A25, A28, A45)",
+   "text": "Untranslated terms: a term needs a gloss or plain English on every use, not just the first; too many untranslated words in one scene (the kendo scenes) is a problem in itself. Example: Kirishima's \"Warm-ups and suburi. Bogu after the break.\" with no gloss."
+  },
+  {
+   "id": "P7",
+   "chapter": null,
+   "source": "log 11-22",
+   "text": "His favorites, which the readers stand in for: Blue Box, Muv-Luv, The Fragrant Flower Blooms with Dignity, Steins;Gate. The story should stay accessible to a wider manga and visual-novel audience."
+  },
+  {
+   "id": "P8",
+   "chapter": null,
+   "source": "pilot-notes §7 (author, Oct 8, on the shipped pilot)",
+   "text": "Scenes he liked in the first pilot: the prologue, Nanoha's morning arrival with food and familiarity, the river walk, the class lists, Natsuki's texts with Chie and her interlude, Yuzu, the home-from-work scene, the fairy bit, Natsuki with Sōta, tea at the shrine, lunch at the Tachibanas'."
+  }
+ ],
+ "liked": [
+  {
+   "id": "K1",
+   "chapter": 3,
+   "source": "punch-nov21",
+   "lines": "scene 3.4, the steps",
+   "his": "really nicely done"
+  },
+  {
+   "id": "K2",
+   "chapter": 3,
+   "source": "punch-nov21",
+   "lines": "c3_0380 Genji: \"And you're the young lady with the camera. Take as many as you like. The tree doesn't mind.\"",
+   "his": "likes it, though Production had wondered if it hinted too hard that the tree is alive"
+  },
+  {
+   "id": "K3",
+   "chapter": 2,
+   "source": "punch-oct28b",
+   "lines": "the Wednesday-morning Nanoha scene (c2_morning)",
+   "his": "good"
+  },
+  {
+   "id": "K4",
+   "chapter": 2,
+   "source": "punch-oct28b",
+   "lines": "Natsuki's texts with Chie once they carried emoji, each girl in her own style (c2_0262–c2_0287)",
+   "his": "great"
+  },
+  {
+   "id": "K5",
+   "chapter": 4,
+   "source": "ab-s2 (A/B session 2, Dec 3; production/pipeline/review/ab/s2/author-notes.md)",
+   "lines": "r3 A (draft of 4.1): Takatsuki: \"Twenty-five minutes of study, then five of rest. I have brought my own timer. The one in this kitchen is shaped like a tomato.\" / Kōhei: \"That tomato has never let me down.\"",
+   "his": "The joke about the timer is funny."
+  },
+  {
+   "id": "K6",
+   "chapter": 4,
+   "source": "ab-s2 (A/B session 2, Dec 3; production/pipeline/review/ab/s2/author-notes.md)",
+   "lines": "r3 B (draft of 4.1, his pick): Takatsuki grading everyone's study method aloud at each rest, with a chart (\"And you, Takatsuki-kun?\" / \"Excellent.\"; \"Tea is not a method.\")",
+   "his": "The stuff about writing the study methods was entertaining here as well. That joke works. … If I had to pick one, it would be b and the final version should have all these jokes."
+  },
+  {
+   "id": "K7",
+   "chapter": 4,
+   "source": "ab-s2 (A/B session 2, Dec 3; production/pipeline/review/ab/s2/author-notes.md)",
+   "lines": "r3 C (draft of 4.1): the seating, Akane: \"And Nanoha-chan sits next to Onii-chan.\" / Nanoha: \"Akane-chan, there's a chair on the other side—\" / Akane: \"Next to Onii-chan!\" (Planning's reading of his \"where they say it\"; unconfirmed)",
+   "his": "The joke about where they say it works."
+  },
+  {
+   "id": "K8",
+   "chapter": 4,
+   "source": "ab-s2 (A/B session 2, Dec 3; production/pipeline/review/ab/s2/author-notes.md)",
+   "lines": "r4 C and D (drafts of 4.4): Nanoha would never have said \"Sit\"; she'd have just helped, and it never occurred to her to tell him to put it down",
+   "his": "I also like the idea that she's been enabling him. (Ranking C, D, B, A: \"C is significantly better big step up\"; \"C and D are both more concise.\")"
+  }
+ ],
+ "rejected": [
+  {
+   "id": "A07",
+   "chapter": 1,
+   "kind": "tone",
+   "lines": "c1_morning: \"I decide not to hear that, which I'm also fast at.\"",
+   "his": "Rephrase 'Which I'm also fast at'",
+   "gloss": "quippy narration, the narrator winking at the reader"
+  },
+  {
+   "id": "A11",
+   "chapter": 1,
+   "kind": "explains",
+   "lines": "c1_0227 \"Natsuki laughed first. The moment closed up, and it was fine.\" / c1_0228 \"It was fine.\"",
+   "his": "Cut 'The moment closed up, and it was fine.' and 'It was fine.'",
+   "gloss": "narration naming the feeling the scene already showed"
+  },
+  {
+   "id": "A12",
+   "chapter": 1,
+   "kind": "overplayed",
+   "lines": "c1_0074–c1_0075 (on her toes fixing his collar; \"She's needed the extra inches since middle school.\"), c1_0127 (she slips through at elbow height)",
+   "his": "Too much is made of the height difference; change some lines",
+   "gloss": "one trait leaned on line after line"
+  },
+  {
+   "id": "A19",
+   "chapter": 1,
+   "kind": "flat",
+   "lines": "c1_0139 \"Her uniform looks like it was ironed by someone who meant it.\"",
+   "his": "doesn't really land",
+   "gloss": "a clever observed detail that does no job"
+  },
+  {
+   "id": "A21",
+   "chapter": 1,
+   "kind": "flat",
+   "lines": "c1_0060–c1_0066, Nanoha's extended theory that the school conspires to keep them in the same class",
+   "his": "The class-assignment banter doesn't really land",
+   "gloss": "an extended deadpan bit; too many lines for the joke, and dry enough to miss"
+  },
+  {
+   "id": "A24",
+   "chapter": 2,
+   "kind": "unclear",
+   "lines": "c2_0299 \"There's a plastic container on the kitchen table when I get in, with a sticky note on the lid in Nanoha's handwriting. It says 'Again.'\"",
+   "his": "The container line at the end of the restaurant part is confusing",
+   "gloss": "the point rests on something the reader can't place"
+  },
+  {
+   "id": "A26",
+   "chapter": 2,
+   "kind": "unclear",
+   "lines": "c2_0090 \"Two minutes later she's wiped the practice schedule off the whiteboard…\"",
+   "his": "'she' read as Rika",
+   "gloss": "a pronoun with two candidates"
+  },
+  {
+   "id": "A30",
+   "chapter": 2,
+   "kind": "unclear",
+   "lines": "c2_0174 \"Until the first-years join, the floor belongs to whoever stays after practice. It's usually me.\"",
+   "his": "confusing",
+   "gloss": "a figurative line whose literal sense isn't clear"
+  },
+  {
+   "id": "A34",
+   "chapter": 2,
+   "kind": "flat",
+   "lines": "c2_0218 Natsuki: \"It's mostly vending machines.\"",
+   "his": "doesn't work",
+   "gloss": "a joke the reader can't tell is one, or can't get"
+  },
+  {
+   "id": "A37",
+   "chapter": 2,
+   "kind": "unclear",
+   "lines": "c2_0282–c2_0283 \"Natsuki liked her. / That was its own small problem. She put it away to look at later, with everything else that wouldn't fit in a box.\"",
+   "his": "Cryptic",
+   "gloss": "coy where it should be plain"
+  },
+  {
+   "id": "A40",
+   "chapter": 2,
+   "kind": "voice",
+   "lines": "c2_0262–c2_0287, Natsuki's texts with Chie in plain lowercase",
+   "his": "the girls use more emoji and stickers, each in her own style",
+   "gloss": "texts should look like real texts from these two girls"
+  },
+  {
+   "id": "A48",
+   "chapter": 2,
+   "kind": "explains",
+   "lines": "c2_0278 \"The match was harder to explain. She'd fought people for nine years…\" / c2_0279 \"It didn't feel like it covered it, and she didn't like that.\"",
+   "his": "too on the nose? (c2_0279 cut)",
+   "gloss": "spells out the mystery the scene had already planted"
+  },
+  {
+   "id": "A49",
+   "chapter": 2,
+   "kind": "explains",
+   "lines": "c2_0277 \"She didn't know why she'd cried. The fall, probably. First-week nerves.\" and the nine-years paragraph",
+   "his": "The interlude re-explains what the chat just showed",
+   "gloss": "narration repeating what the texts just showed"
+  },
+  {
+   "id": "A50",
+   "chapter": 2,
+   "kind": "explains",
+   "lines": "c2_0283 (a later version): \"…and didn't quite believe herself\"",
+   "his": "'and didn't quite believe herself' names the subtext",
+   "gloss": "narration naming the subtext"
+  },
+  {
+   "id": "A51",
+   "chapter": 2,
+   "kind": "overplayed",
+   "lines": "c2_0257 \"Six schools. You learned names fast…\"",
+   "his": "'Six schools' is the third use of the number",
+   "gloss": "a fact repeated until it's a refrain"
+  },
+  {
+   "id": "A52",
+   "chapter": 2,
+   "kind": "explains",
+   "lines": "c2_0280–c2_0281, Chie's backstory between Chie's question and Natsuki's answer",
+   "his": "Chie's backstory parked inside the held beat, so the dodge reads as considered",
+   "gloss": "exposition dropped into a pause, which changes what the pause means"
+  },
+  {
+   "id": "A54",
+   "chapter": 3,
+   "kind": "unclear",
+   "lines": "c2_0009 / c3_0310, Akane's photos of the empty container",
+   "his": "reads as Kōhei controlling her",
+   "gloss": "a detail whose implication the writer didn't intend"
+  },
+  {
+   "id": "A55",
+   "chapter": 3,
+   "kind": "explains",
+   "lines": "c3_0388 \"Mizuno's a few steps off with the camera up… She doesn't take the shot.\" and c3_0392–c3_0394 over tea",
+   "his": "cut Natsuki's camera beat (too much)",
+   "gloss": "a clue beat stacked on another in the same scene"
+  },
+  {
+   "id": "A56",
+   "chapter": 3,
+   "kind": "explains",
+   "lines": "c3_0080 \"It lands somewhere I wasn't guarding.\"",
+   "his": "too on the nose; became \"I sit back on my heels.\"",
+   "gloss": "narration explaining the emotional hit instead of giving the pause"
+  },
+  {
+   "id": "A61",
+   "chapter": 3,
+   "kind": "tone",
+   "lines": "c3_0351 \"I laugh before I can decide not to.\"",
+   "his": "too edgy: it plays him as a brooder who rations laughs; became \"I laugh.\"",
+   "gloss": "attitude in narration"
+  },
+  {
+   "id": "A62",
+   "chapter": 3,
+   "kind": "unclear",
+   "lines": "c3_0359 \"She turns on the landing and lifts the camera before I can get a hand up.\"",
+   "his": "asked what it meant",
+   "gloss": "an action the reader can't picture"
+  },
+  {
+   "id": "A64",
+   "chapter": 3,
+   "kind": "unclear",
+   "lines": "c3_0399–c3_0404, Natsuki asks if it's a ghost thing; Genji: \"Looks like rain tomorrow.\"",
+   "his": "What's with them saying it would rain tomorrow and ignoring the ghost question?",
+   "gloss": "a deliberate dodge that reads as a non sequitur"
+  },
+  {
+   "id": "A65",
+   "chapter": 4,
+   "kind": "explains",
+   "lines": "r3 A and B (drafts of 4.1): Nanoha knowing where everything is in his kitchen; his mother's shut door and Natsuki not asking",
+   "his": "too on the nose and too much on the, this is the childhood friend who knows where everything is, screaming in caps. And about the moms shut door and natsuki not asking. … Too much about the closed door. Too much about knowing where everything is.",
+   "gloss": "an outline beat played several times over, loud"
+  },
+  {
+   "id": "A66",
+   "chapter": 4,
+   "kind": "explains",
+   "lines": "r4, all four drafts of 4.4: Nanoha's interlude retelling the study scene the reader has just read (the brief summarized it for the writers)",
+   "his": "kind of an insane amount of exposition for something the reader just read like 10 minutes ago.",
+   "gloss": "recap of the previous scene"
+  },
+  {
+   "id": "A67",
+   "chapter": 4,
+   "kind": "tone",
+   "lines": "r4 B (draft of 4.4): \"Now the house downstairs was quiet, and there was nothing left between her and the other thing, the one she hadn't let herself think about since Saturday afternoon.\"",
+   "his": "I basically never like lines like this. Never read any good visual novel that does this, or manga. (Later the same morning: \"it can kind of sort of work in this situation. It's like about the only place in the story it could work.\")",
+   "gloss": "a coy line that names a thought without saying it"
+  }
+ ]
 }

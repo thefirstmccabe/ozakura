@@ -22,3 +22,14 @@ Planning's note: the wording comes almost straight from the outline beat as the 
 **Dec 3, 7:08 am:** "4.4 is a little hard to judge because we're going to be showing large amounts of this visually. Still do my best. This maybe wasn't the best pick for this test. I will look at the scene 2 ones as well."
 
 Planning's note: agreed; a scene that will be carried mostly by pictures is a poor writer test, and Planning picked it. For the next writer round, a scene that plays mostly in dialogue.
+
+**Dec 3, 7:19 am (after all four):** "B better than A. More showing, less telling, especially in her own head, the little kid. going on to c. C is significantly better big step up. Going to d. D was better than A and B. C is the best. A and B are behind. full ranking would be C, D, B, then A. C and D are both more concise. I also like the idea that she's been enabling him. I think the picture I showed you of something to never do, it can kind of sort of work in this situation. It's like about the only place in the story it could work.
+
+If the scene 2 ones were made using a different Google model, then you should redo just that one before I look at them."
+
+**Pick: C; ranking C, D, B, A.** "She's been enabling him" is in both C and D (C: "She'd spent a year helping him carry everything. It had never once occurred to her to tell him to put any of it down."; D: "It had never once occurred to her to tell him he could stop.").
+
+## The key, revealed Dec 3 after his picks
+- **r3:** A = one-liners, **B = the extended bit (his pick)**, C = situation and reaction (all three Opus 5.5). All four predictors picked C; the Opus judge gave B 37%.
+- **r4:** A = Fable 5.2 (his last), B = Gemini 4 Carbon (third), **C = Opus 5.5 (his first)**, D = Grok 4.7 (second). Both judges predicted C (right); both readers picked A, and every predictor had A first or second. His order follows length: D 952 words, C 1,031, A 1,184, B 1,206 (he: "C and D are both more concise").
+- "The joke about where they say it" in C is read as **where they sit** (Akane's "Next to Onii-chan!"); asked him to confirm.
