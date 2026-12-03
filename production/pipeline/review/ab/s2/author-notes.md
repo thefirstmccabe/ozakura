@@ -14,3 +14,7 @@ Recorded as he gave them in the Planning thread, before the key was revealed. By
 **Dec 3, 7:05 am (while reading):** "I think it was probably your prompt. But these are all written. With kind of an insane amount of exposition for something the reader just read like 10 minutes ago. Anyway, I'm still working my way through these."
 
 Planning's note: he's likely right about the cause. The brief told all four writers in detail what happened at the study table (the scene wasn't written yet, so they needed it), and the speech sheets they got carry "every callback carries its own context," which is about callbacks across chapters; nothing told them the reader had just read it. So the re-telling is shared by all four versions and counts against the brief, not a writer.
+
+**Dec 3, 7:06 am (screenshot of r4 B):** on the line "Now the house downstairs was quiet, and there was nothing left between her and the other thing, the one she hadn't let herself think about since Saturday afternoon.": "I basically never like lines like this. Never read any good visual novel that does this, or manga."
+
+Planning's note: the wording comes almost straight from the outline beat as the brief passed it on ("the thing she hasn't let herself think about since Saturday", scene outline 4.4), so the brief invited it.
