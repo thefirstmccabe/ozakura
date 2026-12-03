@@ -18,3 +18,7 @@ Planning's note: he's likely right about the cause. The brief told all four writ
 **Dec 3, 7:06 am (screenshot of r4 B):** on the line "Now the house downstairs was quiet, and there was nothing left between her and the other thing, the one she hadn't let herself think about since Saturday afternoon.": "I basically never like lines like this. Never read any good visual novel that does this, or manga."
 
 Planning's note: the wording comes almost straight from the outline beat as the brief passed it on ("the thing she hasn't let herself think about since Saturday", scene outline 4.4), so the brief invited it.
+
+**Dec 3, 7:08 am:** "4.4 is a little hard to judge because we're going to be showing large amounts of this visually. Still do my best. This maybe wasn't the best pick for this test. I will look at the scene 2 ones as well."
+
+Planning's note: agreed; a scene that will be carried mostly by pictures is a poor writer test, and Planning picked it. For the next writer round, a scene that plays mostly in dialogue.
