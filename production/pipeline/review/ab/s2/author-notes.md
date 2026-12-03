@@ -35,3 +35,8 @@ If the scene 2 ones were made using a different Google model, then you should re
 - "The joke about where they say it" in C is read as **where they sit** (Akane's "Next to Onii-chan!"); asked him to confirm.
 
 **Dec 3, 7:21–7:22 am:** "So Focus [Opus] was the best here. Why was it so bad at 4.1?" Planning offered three causes (the joke-style constraint; the brief stating what each beat meant; group comedy versus an interlude). He: "I think the humor part was actually mostly okay. It was everything around it that was a problem." So the likelier cause is the brief: its beats and its "What the scene does" paragraph told the writers what the moments meant, and the drafts spelled it out around the jokes.
+
+## Beyond the test (Dec 3, 7:42 am)
+"Another thing I think we may want to consider apart from the test is interludes told in first person and a greater sense of interior [his correction of "inferiority"] across the board. Works I like tend to give us a greater sense of what the characters are thinking especially the MC. We're not really doing that with Kohei or with anybody else. You know, I keep saying to show and not tell, but I'm starting to think maybe that's a mistake AS A RULE, that there are situations where we should be telling once instead of trying to show over and over again. Like we just say, she's my childhood friend, been coming over forever. It's hard for me to explain when I want to see it shown and when I want to see it told. I think with a visual medium, the biggest rule is probably if we've already shown it visually, we don't need to say it too."
+
+Recorded as what he said; not a rule anywhere until he says so (CLAUDE.md, Nov 30).
