@@ -21,23 +21,28 @@
   "r2": [
    {
     "draft": "br-opus",
-    "v": "2387c2",
+    "v": "cef95d",
     "label": "A"
    },
    {
-    "draft": "br-gemini",
-    "v": "b374c1",
+    "draft": "br-grok",
+    "v": "a020ee",
     "label": "B"
    },
    {
-    "draft": "br-fable",
-    "v": "215dbf",
+    "draft": "br-sonnet",
+    "v": "6af479",
     "label": "C"
    },
    {
-    "draft": "br-grok",
-    "v": "d67b31",
+    "draft": "br-fable",
+    "v": "f8d3a7",
     "label": "D"
+   },
+   {
+    "draft": "br-gemini-carbon",
+    "v": "92434c",
+    "label": "E"
    }
   ],
   "r3": [
@@ -78,19 +83,85 @@
     "v": "feb56b",
     "label": "D"
    }
+  ],
+  "r5": [
+   {
+    "draft": "fp-now-ch1",
+    "v": "7fa297",
+    "label": "Now (third person)"
+   },
+   {
+    "draft": "fp-ch1",
+    "v": "8c2ff1",
+    "label": "First person"
+   }
+  ],
+  "r6": [
+   {
+    "draft": "fp-now-ch2",
+    "v": "b6b6ad",
+    "label": "Now (third person)"
+   },
+   {
+    "draft": "fp-ch2",
+    "v": "44411c",
+    "label": "First person"
+   }
+  ],
+  "r7": [
+   {
+    "draft": "nf-opus",
+    "v": "854ced",
+    "label": "Now (third person)"
+   },
+   {
+    "draft": "fp-4.4",
+    "v": "552af4",
+    "label": "First person"
+   }
   ]
  },
  "_retired": {
   "r2": [
    {
-    "draft": "br-fable",
-    "v": "e5e4c2",
-    "label": "A"
+    "retired": "Nov 30 evening (two writers became four)",
+    "labels": [
+     {
+      "draft": "br-fable",
+      "v": "e5e4c2",
+      "label": "A"
+     },
+     {
+      "draft": "br-opus",
+      "v": "f7fd8a",
+      "label": "B"
+     }
+    ]
    },
    {
-    "draft": "br-opus",
-    "v": "f7fd8a",
-    "label": "B"
+    "retired": "Dec 3 (Gemini 4 Argon replaced by Carbon; Sonnet added)",
+    "labels": [
+     {
+      "draft": "br-opus",
+      "v": "2387c2",
+      "label": "A"
+     },
+     {
+      "draft": "br-gemini",
+      "v": "b374c1",
+      "label": "B"
+     },
+     {
+      "draft": "br-fable",
+      "v": "215dbf",
+      "label": "C"
+     },
+     {
+      "draft": "br-grok",
+      "v": "d67b31",
+      "label": "D"
+     }
+    ]
    }
   ]
  }

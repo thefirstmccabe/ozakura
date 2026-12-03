@@ -15,7 +15,18 @@ G4 = {"group": "ch4", "groupTitle": "Chapter 4 (new to you)",
       "groupNote": "Pictures are stand-ins where Chapter 4's art doesn't exist yet. Judge the writing."}
 G2 = {"group": "ch2", "groupTitle": "Earlier rounds: Chapter 2 (optional)", "optional": True,
       "groupNote": "Scenes you've already read in the built chapter, kept as you asked. Pick on how each reads, not how close it is to the chapter."}
+G1 = {"group": "fp", "groupTitle": "First person (a trial)", "optional": True, "named": True,
+      "groupNote": "Each interlude as it is now, and in the girl's own first person (present tense, like Kōhei's chapters). Not blind: read both and tell the Planning thread what you think."}
+FP = "Now (third person)", "First person"
 ROUNDS = [
+    # Dec 3 (author, 8:20 am): "I do want to see some interlude scenes written in first person to see what I think"
+    {"id": "r5", "title": "Nanoha's interlude, Chapter 1", **G1, "where": "As built, and rewritten in her first person.",
+     "ask": "Which reads better to you?", "drafts": ["fp-now-ch1", "fp-ch1"], "names": dict(zip(["fp-now-ch1", "fp-ch1"], FP))},
+    {"id": "r6", "title": "Natsuki's interlude, Chapter 2", **G1, "where": "As built, and rewritten in her first person.",
+     "ask": "Which reads better to you?", "drafts": ["fp-now-ch2", "fp-ch2"], "names": dict(zip(["fp-now-ch2", "fp-ch2"], FP))},
+    {"id": "r7", "title": "Nanoha's interlude, Chapter 4 (4.4)", **G1,
+     "where": "Your pick from the A/B, and the same draft in her first person with the retelling of the study scene cut.",
+     "ask": "Which reads better to you?", "drafts": ["nf-opus", "fp-4.4"], "names": dict(zip(["nf-opus", "fp-4.4"], FP))},
     # Session 2 (Dec 1): Ch4 scenes he hasn't read (author: test on unread scenes; keep the old rounds)
     {"id": "r3", "title": "Group study at the Fujisawas'", **G4, "brief": "s2/brief-study.md",
      "where": "Chapter 4, scenes 4.1–4.2: Natsuki's first visit to Kōhei's house. Stand-ins: the kitchen for the living room, Natsuki in her track jacket; Takatsuki has no picture yet.",
@@ -29,7 +40,7 @@ ROUNDS = [
      "ask": "Which version did you enjoy more?", "drafts": ["rs-oneliners", "rs-situation", "rs-extended"]},
     {"id": "r2", "title": "The bridge at dusk",
      "where": "Chapter 2, scene 2.7: their first walk alone, right after the catch.",
-     "ask": "Which version did you enjoy more?", "drafts": ["br-fable", "br-opus", "br-gemini", "br-grok"], **G2},
+     "ask": "Which version did you enjoy more?", "drafts": ["br-fable", "br-opus", "br-sonnet", "br-gemini-carbon", "br-grok"], **G2},   # Dec 3: Gemini 4 Carbon replaces Argon; Sonnet added (author)
 ]
 # Session 2's flashback has child speakers the game's compiler doesn't know yet; the A/B compiles with a copy that adds them
 # (Production's compiler is not changed). They show no picture and no face window.
@@ -48,12 +59,15 @@ def key():
         if cur and sorted(x["draft"] for x in cur) == sorted(r["drafts"]):
             continue
         if cur:
-            k.setdefault("_retired", {})[r["id"]] = cur
+            ret = k.setdefault("_retired", {}).get(r["id"])
+            ret = ret if isinstance(ret, list) else ([{"labels": ret}] if ret else [])
+            k["_retired"][r["id"]] = ret + [{"retired": "when its drafts changed", "labels": cur}]   # Dec 3: keep every earlier key
         ds = list(r["drafts"])
         order = []
         while ds:
-            order.append(ds.pop(secrets.randbelow(len(ds))))
-        k["rounds"][r["id"]] = [{"draft": d, "v": secrets.token_hex(3), "label": "ABCDEF"[i]} for i, d in enumerate(order)]
+            order.append(ds.pop(0 if r.get("names") else secrets.randbelow(len(ds))))   # named rounds aren't blind: fixed order
+        k["rounds"][r["id"]] = [{"draft": d, "v": secrets.token_hex(3), "label": r["names"][d] if r.get("names") else "ABCDEF"[i]}
+                                for i, d in enumerate(order)]
         changed = True
     if changed:
         json.dump(k, open(p, "w"), indent=1)
@@ -120,7 +134,7 @@ def main():
         vs = []
         for x in k["rounds"][r["id"]]:
             j, log = compile_draft(os.path.join(HERE, "drafts", x["draft"] + ".ozs"))
-            if r["id"] == "r4":   # Nanoha is never on stage in 4.4, so her face windows default to the school set; she's home
+            if r["id"] in ("r4", "r7"):   # Nanoha is never on stage in 4.4, so her face windows default to the school set; she's home
                 for c in j["script"]:
                     if c.get("who") == "nanoha" and str(c.get("face", "")).startswith("school_"):
                         c["face"] = "home_" + c["face"][len("school_"):]
@@ -130,7 +144,7 @@ def main():
             n = sum(1 for c in j["script"] if c.get("t") in ("say", "narr", "line", "text") or c.get("text"))
             print(f"{r['id']} {x['label']} {x['draft']:14s} -> v/{x['v']}.json  ({n} text lines) {log[:200]}")
             vs.append({"v": x["v"], "label": x["label"]})
-        rounds.append({k: r[k] for k in ("id", "title", "where", "ask", "group", "groupTitle", "groupNote", "optional") if k in r} | {"versions": vs})
+        rounds.append({k: r[k] for k in ("id", "title", "where", "ask", "group", "groupTitle", "groupNote", "optional", "named") if k in r} | {"versions": vs})
     missing = []
     for a in sorted(art):
         s = os.path.join(REPO, "v2", a)

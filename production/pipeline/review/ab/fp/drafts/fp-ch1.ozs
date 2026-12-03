@@ -1,0 +1,35 @@
+== c1_interlude | Nanoha: the tour
+@mode interlude Interlude: Nanoha
+@bg bg_classroom_evening
+@bgm nanoha
+> Natsuki-san notices everything.
+> It's the first thing I learn on the tour. She hears the stairs by the art room squeak on the fourth step and the eleventh. On the third floor she finds the girls' bathroom window that looks straight at the mountains, and says "Oh," softly, like someone has handed her something. Noticing things is usually my department.
+> We end the tour in our own classroom. Natsuki-san leans back against the desk in front of hers. Kōhei's.
+@show natsuki school_smile c
+natsuki: "Serious question. Is this building haunted? Something in the music room was knocking." || -
+nanoha(smile): "It's old. The pipes sound like a ghost." || -
+natsuki<laugh>: "Perfect." || -
+natsuki<curious>: "So. What about you and Fujisawa?" || -
+nanoha(surprised): "Me and Kōhei?" || -
+natsuki<smile>: "You live next door, right? Somebody said." || -
+nanoha(smile): "Since we were born." || -
+natsuki<surprised>: "No way. Real childhood friends? Baby pictures and everything?" || -
+nanoha(smile): "Real childhood friends." || -
+> I say it lightly. I've had practice. It's true. It just isn't all of it.
+natsuki<wistful>: "I've never stayed anywhere long enough to have one of those. You know? Someone who knows which drawer sticks in your kitchen." || -
+> I don't tell her that Kōhei's kitchen drawer sticks, or that I've known since I was six. I'm not sure if that's for her sake or mine.
+natsuki<smile>: "Hey. Does Fujisawa ever compete up north? Around Sendai?" || -
+nanoha(surprised): "Not that I know of. Why?" || -
+natsuki<wistful>: "I feel like I've met him somewhere before. I just can't place it." || -
+nanoha(surprised): "…" || -
+> I know that line. It's never really about the past.
+nanoha(tease): "I have met him before. Every day. For sixteen years." || -
+natsuki<laugh>: "Ha— okay. Then it's his face. He's got kind of a normal one, right? Don't tell him I said that." || -
+natsuki<smile>: "Thanks for today, Nanoha. Seriously. First days are usually…" || -
+> She doesn't finish. She smiles instead, and it isn't the one she used on the class this morning. It's smaller, and it looks like it costs her something.
+natsuki<wistful>: "Anyway. Thanks." || -
+@hide natsuki
+> Somewhere between the library and the gym, I decided that I like Mizuno Natsuki.
+> I decided it firmly, like shutting a window against the wind.
+> Liking someone doesn't usually take a decision. I'm not going to think about why this one did.
+@mode normal

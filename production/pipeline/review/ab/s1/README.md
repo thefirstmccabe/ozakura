@@ -60,3 +60,13 @@ or four in all, about ten minutes each.
 Work in `/home/claude/ab1` (the scripts use that path): copy this folder there, put the context files back
 (`context/`: `production/pilot-v2/script/ch01.ozs`; `ch02.ozs` up to `== c2_bridge`; its first 13 lines; style guide
 §3b–§3c) and `index.src.html` into `site/`, then `python3 make_player.py site/player.html`, `python3 build.py`, `python3 test_play.py`.
+
+## Dec 3: the bridge round redone with five writers
+At the author's word ("If the scene 2 ones were made using a different Google model, then you should redo just that one before I look at them"), Gemini 4 Argon's draft is replaced by **Gemini 4 Carbon** (`drafts/br-gemini-carbon.ozs`, unedited; it got the same brief and files as a PDF fetched by URL, `outside/carbon/context-2.7.pdf`, since the prompt can't be passed inline; about $0.95), and at his suggestion ("I'm kind of wondering if we should test Sonnet") **Sonnet 5.5** is added from the same brief as Fable and Opus (`prompt-br-sonnet.md`, `drafts/br-sonnet.ozs`). Five versions under fresh blind labels (`key.json`; every earlier key is kept under `_retired`). He hasn't read this round yet. Predictions before he picks (`predict/out/*-r2c.json`, texts in `predict/r2c/`):
+
+| Who | Prediction (A / B / C / D / E) |
+|---|---|
+| judge-sonnet | **A** (31 / 14 / 28 / 10 / 17); its own best: A |
+| judge-opus | **E** (23 / 7 / 19 / 21 / 30); its own best: D |
+| reader-fan | **D** (clear; rank D, A, C, E, B) |
+| reader-wide | **D** (clear; rank D, C, A, E, B) |

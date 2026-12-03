@@ -55,7 +55,7 @@ textarea{width:100%;min-height:48px;resize:vertical;border:1px solid var(--line)
 <main class="band">
   <p class="kicker">Ōzakura · Planning</p>
   <h1>Which version would you rather read?</h1>
-  <p class="lede">Scenes written more than one way. Play every version of a scene (tap to advance, as in the game; no voices or music), then pick the one you enjoyed more. You'll hear who or what wrote which only after you've picked. The two Chapter 4 scenes come first, since you haven't read them; the Chapter 2 rounds are below, optional.</p>
+  <p class="lede">Scenes written more than one way. Play every version of a scene (tap to advance, as in the game; no voices or music), then pick the one you enjoyed more. You'll hear who or what wrote which only after you've picked. New on top (Dec 3): three interludes as they are and in first person, not blind. Below them, the Chapter 4 rounds you've done, and the Chapter 2 rounds, where the bridge now has five writers.</p>
 </main>
 <section class="band" style="padding-top:0" id="rounds"></section>
 <section class="band" style="padding-top:0">
@@ -105,7 +105,7 @@ function render(){
     const tiles = el('div', 'tiles');
     r.versions.forEach(x => {
       const t = el('button', 'tile' + ((v.played || []).includes(x.v) ? ' played' : '')); t.type = 'button';
-      t.append(el('b', '', 'Version ' + x.label), el('span', '', (v.played || []).includes(x.v) ? 'Played · play again' : 'Tap to play'));
+      t.append(el('b', '', (r.named ? '' : 'Version ') + x.label), el('span', '', (v.played || []).includes(x.v) ? 'Played · play again' : 'Tap to play'));
       t.onclick = () => openPlayer(r.id, x.v); tiles.append(t);
     });
     card.append(tiles, el('p', 'ask', r.ask));

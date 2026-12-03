@@ -1,0 +1,62 @@
+== c4_nanoha | Interlude: Nanoha
+@mode interlude Interlude: Nanoha
+@bg bg_houses_night_lit
+@bgm nanoha
+> I put my hair up for bed, all of it piled on top of my head under the enormous soft scrunchie I've had since middle school. It's a bun on a technicality.
+> Then I pick up {Usagi-san|Mr. Rabbit}.
+> He's been in and out of time-out ever since Kōhei bought him for me, years ago. On Thursday night, at the window, I let him off with a quarter turn, for good behavior.
+> Tonight I turn him all the way around and set him on the bookshelf with his nose to the wall.
+nanoha(deadpan): "He knows what he did." || -
+> In fairness to {Usagi-san|Mr. Rabbit}, he isn't the one who said "We're not." He is, however, within reach.
+> It's true. We're not. I just didn't have to say it that fast, or laugh, as if I'd had it ready. I had.
+> After that there's nothing left in my room to straighten, and I run out of reasons not to think about yesterday.
+> Yesterday at the shrine, on my way back from the office with Grandpa's thermos, I looked over at the Ōzakura's low branch. There was a light under it. Small and bright, with nothing holding it up.
+> Kōhei walked right past it with the trash bags. I said something out loud, and then I told him it was a petal.
+> It wasn't a petal.
+nanoha(smile): "…You came back." || -
+> Yesterday wasn't the first time I said it.
+@bg bg_shrine_tree_day fade
+@bgm childhood
+> When I was seven, I had a friend at the Ōzakura.
+> It was a light, no bigger than my fingertip. It came to me in the evenings, under the low branch, and it was mine, and at seven that seemed like all there was to know about it.
+> Then one evening it wasn't there. Or the next evening, or the one after that. It didn't say goodbye.
+> The grown-ups were kind about it, which is how I knew they didn't believe me. Mom put a saucer of {kinpira|braised burdock} out on the porch in case it got hungry, and told me so in her tea-party voice. Dad asked what color it was, and never asked again.
+> The other kids weren't kind. Somebody drew me on the blackboard holding hands with a lightbulb, and it stayed up until lunch.
+> Kōhei believed me.
+> He never said so. He just kept turning up at the bottom of the shrine steps after school.
+> The cookies were my idea. The map was his: the shrine grounds in crayon, the lanterns and the office and the big flat boulder below the tree, with every place we'd looked crossed off in blue.
+> Every afternoon we left a cookie on the boulder. Every afternoon the one from the day before was still there, a little soft, and Kōhei ate it so it wouldn't go to waste.
+> By the third week, the map was mostly blue.
+> One evening we stayed too long. The sun was going down behind the mountains, and Kōhei was crossing off the stone lanterns one by one, when something on the boulder caught the last of it.
+> A small bright point, right next to the cookie.
+> I ran.
+nanoha_child: "…You came back." || -
+> It was a bottle cap.
+> Off somebody's soda, bent at one edge. It had probably been there all day. It had only needed the sun to get low enough to make a fool of me.
+> Kōhei came up behind me, out of breath. He had run too.
+> I waited for him to laugh. Anybody else would have.
+> He didn't. He looked at the bottle cap for a long, serious moment. Then he picked it up and put it in his pocket, so it couldn't do that to me again.
+kohei_child: "Nanoha. Tomorrow we'll do the cedars." || -
+nanoha_child: "…Kō-chan, you have crayon on your face." || -
+> I couldn't tell you now what color the bottle cap was. I could tell you which cheek.
+> It was dark by the time Grandpa came up the steps with a flashlight to fetch us, complaining cheerfully about his back.
+> We went down through the cedars single file, Grandpa first, the two of us behind him with our hands on the rope rail.
+> At the bottom, Grandpa stopped. He switched off the flashlight, turned around, and bowed to the steps we'd just come down.
+genji: "Thank you for seeing us home." || -
+> Then he stood there in the dark and waited until we turned around and bowed too.
+nanoha_child: "Thank you for seeing us home." || -
+kohei_child: "…Thank you for seeing us home." || -
+> Up the steps, under the cedars, it was completely dark, and nothing answered. Nobody asked who we'd been thanking. I didn't want to hear that it was no one.
+> Then Grandpa switched the flashlight back on and talked about the weather the rest of the way home.
+@bg bg_houses_night_lit fade
+@bgm nanoha
+> Grandpa still says it, coming down those steps after dark. So do I. I've never asked him why. Same reason.
+> This afternoon Kōhei, who never sits down, sat down because Natsuki-san told him to.
+> I'd never have told him to. I'd have gotten up with him. I'd have had the rice washed and the mugs down before he got the cutting board out, and we'd have made dinner side by side like always, and he'd have worked a shift and then made dinner.
+> I've spent a year helping him carry everything. It never once occurred to me to tell him to put any of it down.
+> Natsuki-san has known him since Monday. She was right. I wish it had been me.
+> I get up and turn {Usagi-san|Mr. Rabbit} back around. It isn't his fault. All anybody did today was tell the truth.
+> Across the gap, Kōhei's light is on.
+> I could open the window. He'd hear it; he always does. He'd open his, and we'd talk about nothing for ten minutes, and I'd make sure it was fine. I always do.
+> I don't open the window.
+@mode normal

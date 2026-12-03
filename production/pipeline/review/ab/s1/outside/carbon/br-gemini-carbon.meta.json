@@ -1,0 +1,21 @@
+{
+ "request_id": "01a23bda-aa4f-7290-b339-3bc724bff59b",
+ "endpoint": "openrouter/router/openai/v1/chat/completions",
+ "model_requested": "google/gemini-4-carbon",
+ "model_served": "google/gemini-4-carbon",
+ "reasoning": {
+  "effort": "high"
+ },
+ "transport": "the bridge brief and files as one PDF fetched by URL (s1/outside/carbon/context-2.7.pdf), plus a one-line text message",
+ "submission_key": "br-gemini-carbon-pdf-001",
+ "usage": {
+  "prompt_tokens": 29827,
+  "completion_tokens": 41399,
+  "total_tokens": 71226,
+  "cost": 0.947288,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0
+  }
+ }
+}

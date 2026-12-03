@@ -1,0 +1,77 @@
+{"rounds": [{"round": "r2", "predict": "E", "probs": {"A": 23, "B": 7, "C": 19, "D": 21, "E": 30},
+"reasons": [
+"E has almost none of what he has cut before. No narration names the feeling (A11, A56), no callback leans on a detail from an earlier chapter (P5), and no line is an observed detail with no visible point (P2). Its ending shows the change through dinner running late and him not checking the time, and does not explain it.",
+"In E every joke has someone on screen reacting, so a reader can tell it was a joke: 'I open my mouth' / 'Not kendo.' / 'I close it again.', and 'She stares at me for a second, and then she laughs' before 'You thought that hard and gave me trash bags?' (P3, P4). B is the opposite: 'Trash bags.' / 'The hill's steep.' with no reaction, plus the kids'-plate-flag callback (P4, P5, A24). That puts B last.",
+"C and D have the banter he says the story needs (P3), but each carries the narration he cuts. C ends on 'how light my pack is, as if I put something down' and has 'None of it is fun. It's just the list.' (A56, A11). D has the kendo-distance line, the dojo-laugh comparison and the stare 'right before she took my wrist' (A61, A19, A55). A's 'That's your shoulder.' is confusing (A30), and its hands-in-pockets bookend is a device with no clear point (P2). If he weights humor over cleanness, D or C wins instead."
+],
+"your_best": "D",
+"versions": {
+"A": {"cuts": [
+{"quote": "Fujisawa Kōhei: \"That's your shoulder.\"", "why": "The reader can't tell what it means as a reply to her condition (A30, 'confusing')."},
+{"quote": "She stops laughing and waits again. It turns out there's more.", "why": "No laugh was ever shown, so 'stops laughing' reads as an error. 'It turns out there's more' is the narrator winking at the reader (A07)."},
+{"quote": "I've got my hands in my pockets. I don't remember putting them there.", "why": "This and its closing twin ('I notice my hands are out of my pockets') are a literary bookend that tells the reader he relaxed. That's an observed detail doing a job the scene already did (P2, A11)."},
+{"quote": "I'm home before I realize Mizuno never said what the project was.", "why": "It re-explains a beat the reader just watched (A49)."},
+{"quote": "Mizuno Natsuki: \"Gloves.\"", "why": "An echo that does nothing and reads as a missed joke (P2)."}
+], "jokes": [
+{"quote": "Mizuno Natsuki: \"Only if you tell me one thing you do for fun.\" / Fujisawa Kōhei: \"That's your shoulder.\"", "verdict": "flat", "why": "The comeback is unclear, so the trade of conditions never pays off."},
+{"quote": "Mizuno Natsuki: \"Trash bags? That's your one thing?\"", "verdict": "lands", "why": "Clear incredulity at the right moment, though the laugh that should follow it is only implied afterward."},
+{"quote": "She stops laughing and waits again. It turns out there's more.", "verdict": "too dry", "why": "A wry aside in the narration with nothing to carry it."},
+{"quote": "Mizuno Natsuki: \"You took so long, I lost the light.\" (after the gray-smudge photo)", "verdict": "lands", "why": "It comes out of the situation and pays off the streetlights coming on. It's the best single beat in the round."},
+{"quote": "Fujisawa Kōhei: \"…Bring gloves.\" / Mizuno Natsuki: \"Gloves.\"", "verdict": "too dry", "why": "A deadpan echo, and English text with Japanese voices gives it no delivery to carry it (P4)."},
+{"quote": "Mizuno Natsuki: \"I'll work on my shoulder. You work on thinking faster.\"", "verdict": "lands", "why": "A clean parting tease that calls back to something earlier in the same scene."}
+]},
+"B": {"cuts": [
+{"quote": "Uniforms again.", "why": "What's the point? (P2)"},
+{"quote": "Mizuno's been on the match since the shoe lockers: her point on my wrist, the half-second Kirishima-senpai told me I'd stopped for.", "why": "Clunky, and it leans on match details the reader may not hold (P5)."},
+{"quote": "A petal sticks to her sleeve. I almost brush it off. I don't.", "why": "A precious observed detail that signals romance. It tries too hard (P1, A19)."},
+{"quote": "Mizuno Natsuki: \"Three photos of the kids' plate flag last night. I'm ready for a tree.\"", "why": "A callback he won't remember, so the point rests on something the reader can't place (P5, A24)."},
+{"quote": "I leave it blank.", "why": "A cryptic ending where a plain one was needed (A37)."}
+], "jokes": [
+{"quote": "Mizuno Natsuki: \"I asked about one morning. You handed me the week.\"", "verdict": "too dry", "why": "A mild tease with no reaction, so it's hard to tell it was a joke (P4)."},
+{"quote": "Mizuno Natsuki: \"Tell you what. I'll let the week go.\"", "verdict": "flat", "why": "It's unclear what she's conceding."},
+{"quote": "Mizuno Natsuki: \"Trash bags.\" / Fujisawa Kōhei: \"The hill's steep.\"", "verdict": "too dry", "why": "Deadpan with no laugh and no retort (P4)."},
+{"quote": "Mizuno Natsuki: \"Three photos of the kids' plate flag last night. I'm ready for a tree.\"", "verdict": "flat", "why": "It depends on a Ch2 detail the reader won't remember (P5)."}
+]},
+"C": {"cuts": [
+{"quote": "None of it is fun. It's just the list.", "why": "Narration names what the list already showed (A11, A56)."},
+{"quote": "Then I go home up the hill, and the whole way up I notice how light my pack is, as if I put something down back on the bridge.", "why": "It explains the emotional effect, the same kind of line as 'It lands somewhere I wasn't guarding' (A56), and it's the last line of the scene."},
+{"quote": "Mizuno Natsuki: \"I did the squeaky stairs twice yesterday. I can do stairs.\"", "why": "A callback that doesn't land cold (P5)."},
+{"quote": "She talked about the vending machine that ate her coin on the tour. I said it does that.", "why": "It leans on the tour and echoes the vending-machine joke he already cut (A34, P5)."},
+{"quote": "Mizuno Natsuki: \"You told me the wind comes down off the mountains and shakes the petals loose.\"", "why": "It calls back to a conversation the reader likely doesn't remember (P5)."}
+], "jokes": [
+{"quote": "Fujisawa Kōhei: \"It's a club. You don't need a condition.\" / Mizuno Natsuki: \"I do, though.\"", "verdict": "lands", "why": "A quick, natural comeback."},
+{"quote": "She talked about the vending machine that ate her coin on the tour. I said it does that.", "verdict": "too dry", "why": "A deadpan aside in narration."},
+{"quote": "Mizuno Natsuki: \"Take your time. I'm very patient.\" / Fujisawa Kōhei: \"You are not.\" / Mizuno Natsuki: \"Not even a little.\"", "verdict": "lands", "why": "Teasing with a retort and a cheerful concession, in the same register as 'Rika-chan counts as several' (P3). The third line adds to her character, so it earns its length."},
+{"quote": "Mizuno Natsuki: \"That's not a thing you do. That's a gap in your schedule.\"", "verdict": "lands", "why": "A sharp tease that's also true."},
+{"quote": "Fujisawa Kōhei: \"Big ones. This time of year it's mostly petals.\"", "verdict": "too dry", "why": "Deadpan, and on purpose it gets no laugh."},
+{"quote": "Mizuno Natsuki: \"I did the squeaky stairs twice yesterday. I can do stairs.\"", "verdict": "flat", "why": "It rests on a callback the reader won't have."},
+{"quote": "Fujisawa Kōhei: \"Bring a bag. There's plenty.\" / Mizuno Natsuki: \"Ha! Deal.\"", "verdict": "lands", "why": "His one joke of the scene, with an on-screen laugh."}
+]},
+"D": {"cuts": [
+{"quote": "Kendo teaches you to know the distance to another person without looking. Tonight I'd like to be able to turn that off.", "why": "Narration trying too hard. It's edgy and quippy (A07, A61, P1)."},
+{"quote": "In the dojo her laugh went up to the ceiling and came back thin. This one just goes.", "why": "A clever observed detail and a callback that won't land cold (A19, P2, P5)."},
+{"quote": "Then she studies me for a second, like she did across the line this afternoon, right before she took my wrist.", "why": "It stacks a clue (her reading him) on top of a warm beat (A55, P1 'clue-heavy')."},
+{"quote": "She doesn't tell me it's all right not to have an answer, either.", "why": "It explains the quality of her silence after 'She doesn't help' already showed it (A11)."},
+{"quote": "I said the same thing to Nanoha on Monday. She said \"Mm\" and let it go.", "why": "It spells out the contrast between the two girls, which reads on the nose. He might keep it as a reader-knows-more setup."}
+], "jokes": [
+{"quote": "Whether Kirishima-senpai has ever blinked.", "verdict": "lands", "why": "A quick, clear exaggeration inside her chatter."},
+{"quote": "The vending machine that eats coins, which she fed anyway.", "verdict": "lands", "why": "Small and self-contained. It doesn't lean on the tour."},
+{"quote": "Fujisawa Kōhei: \"…Those two things aren't related.\" / Mizuno Natsuki: \"They are now. Kendo doesn't count. Neither does anything you do in an apron.\"", "verdict": "lands", "why": "A comeback followed by a tease that tightens the condition."},
+{"quote": "Mizuno Natsuki: \"You stopped walking. Do you have to stand still to think?\" / Fujisawa Kōhei: \"For this one.\"", "verdict": "lands", "why": "A tease and a short, honest retort."},
+{"quote": "Mizuno Natsuki: \"I ask for fun, and I get trash bags.\" / Fujisawa Kōhei: \"They're not heavy. It's mostly petals.\"", "verdict": "lands", "why": "Followed by a big visible laugh that a bystander reacts to, which is exactly the P4 signal."},
+{"quote": "Mizuno Natsuki: \"Is that a no?\" / Fujisawa Kōhei: \"…Wear shoes you can climb in.\"", "verdict": "lands", "why": "A quiet yes, played as a dodge."},
+{"quote": "on Saturday she'll be up at the shrine too, with a broom, supervising. On the bridge, I never thought to say so.", "verdict": "lands", "why": "The reader knows more than Natsuki does, and the scene ends on a hook."},
+{"quote": "Tonight I'd like to be able to turn that off.", "verdict": "too dry", "why": "A wry aside in narration that comes off as trying too hard."}
+]},
+"E": {"cuts": [
+{"quote": "Mizuno Natsuki: \"Which means nobody won.\"", "why": "The synopsis says she beat him, and he catches errors. A one-all draw called on time contradicts what he knows of Ch2."},
+{"quote": "On practice days I usually do this walk alone. Today we take it at an easy pace under the cherry trees, as far as the bridge where her road turns toward the station and mine crosses toward the hill.", "why": "Wordy setup. Only the geography does a job (P2)."},
+{"quote": "Down below us, the river is loud over the stones.", "why": "Filler. It only marks time (P2)."},
+{"quote": "Since we walked out of the dojo, I haven't checked the time once.", "why": "It edges toward naming the change. The late-dinner line may be enough on its own (A11)."}
+], "jokes": [
+{"quote": "Mizuno Natsuki: \"We ended one-all today, by the way.\" / Fujisawa Kōhei: \"Kirishima-senpai called time.\" / Mizuno Natsuki: \"Which means nobody won.\"", "verdict": "flat", "why": "Competitive needling with no real comeback, and three lines for a small bit (P4)."},
+{"quote": "I open my mouth. / Mizuno Natsuki: \"Not kendo.\" / I close it again.", "verdict": "lands", "why": "A situation-and-reaction gag the reader can see happen."},
+{"quote": "She stares at me for a second, and then she laughs. / Mizuno Natsuki: \"Fujisawa. You thought that hard and gave me trash bags?\"", "verdict": "lands", "why": "The laugh is shown on screen, then a tease (P4)."},
+{"quote": "Mizuno Natsuki: \"Are you trying to talk me out of it?\" / Fujisawa Kōhei: \"Wear shoes you can climb in.\"", "verdict": "lands", "why": "A soft tease and a sideways yes."}
+]}
+}}]}

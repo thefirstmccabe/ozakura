@@ -1,0 +1,34 @@
+{
+ "id": "gen-1796300516-Jg31UhhuI9tPcCs3xCNy",
+ "object": "chat.completion",
+ "created": 1796300516,
+ "model": "google/gemini-4-carbon",
+ "provider": "Google",
+ "system_fingerprint": null,
+ "service_tier": "default",
+ "choices": [
+  {
+   "index": 0,
+   "logprobs": null,
+   "finish_reason": "stop",
+   "native_finish_reason": "STOP",
+   "message": {
+    "role": "assistant",
+    "content": "== c2_bridge | The bridge at dusk\n@wear kohei school\n@bg bg_bridge_dusk\n@bgm natsuki\n> Neither of us brings up what happened on the dojo floor. At the shoe lockers Mizuno falls into step beside me without asking, and by the time we reach the river path the sun has dropped behind the mountains.\n> On practice days I usually do this walk alone. Today we take it at an easy pace under the cherry trees, as far as the bridge where her road turns toward the station and mine crosses toward the hill.\n> She doesn't turn off at the corner. She walks halfway out onto the bridge and leans her forearms on the railing, looking down at the petals drifting past on the dark water.\n> I stop beside her at the rail.\n@show natsuki school_smile c\nnatsuki: \"We ended one-all today, by the way.\" || -\nkohei(neutral): \"Kirishima-senpai called time.\" || -\nnatsuki<smirk>: \"Which means nobody won. Hey—are you at club practice Saturday mornings too, or do you work?\" || -\nkohei(smile): \"Practice, every week. Want the third point?\" || -\nnatsuki<surprised>: \"Wait. Four days of club and three nights at the restaurant?\" || -\nkohei(neutral): \"It works out. You coming Saturday?\" || -\nnatsuki<smirk>: \"Only if you tell me one thing you do for fun.\" || -\n> I open my mouth.\nnatsuki<smile>: \"Not kendo.\" || -\n> I close it again.\n> Down below us, the river is loud over the stones. It takes me longer than it should to come up with anything.\nkohei(neutral): \"…Saturday afternoons are free.\" || -\nnatsuki<curious>: \"Yeah? And what do you do?\" || -\nkohei(neutral): \"I go up to the shrine on the hill. The priest's getting old, so I carry the trash bags for him.\" || -\n> She stares at me for a second, and then she laughs.\nnatsuki<laugh>: \"Fujisawa. You thought that hard and gave me trash bags?\" || -\nkohei(deadpan): \"They're mostly cherry petals this week. And it's quiet up there.\" || -\nnatsuki<grin>: \"All right. That's my project, then.\" || -\nkohei(surprised): \"What is?\" || -\n> She doesn't answer. She looks past my shoulder toward the hillside above town, where the big cherry tree at the shrine still holds the last pale light against the dark slope.\nnatsuki<wistful>: \"You can see that tree all the way from the station, you know.\" || -\nnatsuki<smile>: \"I've been wanting to get a picture of it up close anyway. So I'll come Saturday.\" || -\nkohei(neutral): \"…It's a lot of stairs.\" || -\nnatsuki<curious>: \"Are you trying to talk me out of it?\" || -\nkohei(neutral): \"Wear shoes you can climb in.\" || -\nnatsuki<smile>: \"Okay. Saturday, then.\" || -\n> The streetlights along the embankment click on, one after another. Neither of us moves right away, and then she pushes off from the railing and hitches her bag higher on her shoulder.\nnatsuki<grin>: \"Night, Fujisawa.\" || -\nkohei(smile): \"Night, Mizuno.\" || -\n@hide natsuki\n@bgm -\n> She heads off toward the station road, raising one hand without looking back. I watch until she turns the corner, then cross the rest of the bridge and start up the hill.\n@bg bg_houses_night_lit\n> By the time I reach our street, it's full dark and the lights are already on in both houses.\n> Dinner's going to be twenty minutes late tonight. Since we walked out of the dojo, I haven't checked the time once.",
+    "refusal": null,
+    "reasoning": "[omitted: 155111 chars]",
+    "reasoning_details": "[omitted: 377007 chars]"
+   }
+  }
+ ],
+ "usage": {
+  "prompt_tokens": 29827,
+  "completion_tokens": 41399,
+  "total_tokens": 71226,
+  "cost": 0.947288,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0
+  }
+ }
+}

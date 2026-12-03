@@ -1,0 +1,48 @@
+== c2_bridge | The bridge at dusk
+@wear kohei school
+@bg bg_bridge_dusk
+@bgm natsuki
+> The sun's gone behind the mountains by the time we reach the bridge. The river runs the color of weak tea, and the cherry trees along the embankment have turned grey-pink in the dusk.
+> Neither of us has said anything about the dojo floor. We changed, we locked up, we walked out the gate. She talked about the vending machine that ate her coin on the tour. I said it does that.
+@show natsuki school_smile c
+> Halfway across, she stops at the railing and leans her elbows on it.
+natsuki: "You're at practice Saturday mornings, right?" || -
+kohei(neutral): "Every Saturday." || -
+natsuki<curious>: "Then I'll come. On one condition." || -
+kohei(deadpan): "It's a club. You don't need a condition." || -
+natsuki<smirk>: "I do, though. Tell me one thing you do for fun." || -
+kohei(neutral): "Kendo." || -
+natsuki<smirk>: "Besides kendo. And besides the restaurant." || -
+> I open my mouth and nothing comes out.
+> There's the restaurant. There's the kitchen, and the whiteboard, and the laundry. There's Akane's clinic day. None of it is fun. It's just the list.
+natsuki<curious>: "Take your time. I'm very patient." || -
+kohei(deadpan): "You are not." || -
+natsuki<laugh>: "Not even a little. Come on, Fujisawa. Anything." || -
+> A scatter of petals drifts under the bridge. I watch it go all the way to the bend.
+kohei(neutral): "Saturday afternoons are free." || -
+natsuki<curious>: "That's not a thing you do. That's a gap in your schedule." || -
+kohei(neutral): "I go up to the shrine. The old priest has a bad back, so I carry the trash bags." || -
+natsuki: "Trash bags." || -
+kohei(deadpan): "Big ones. This time of year it's mostly petals." || -
+> She looks at me for a long moment. I wait for the laugh.
+natsuki<smile>: "Okay." || -
+kohei(neutral): "Okay?" || -
+natsuki<smile>: "Okay. Then that's my project." || -
+kohei(surprised): "What is?" || -
+@show natsuki school_grin
+> She pushes off the railing and walks on without answering. I have to take two quick steps to catch up.
+natsuki<grin>: "Hey. The big cherry tree up on that hill. That's the shrine's, right?" || -
+kohei(neutral): "The Ōzakura. Yeah." || -
+natsuki<smile>: "You told me the wind comes down off the mountains and shakes the petals loose. I've been wanting to photograph that tree anyway." || -
+kohei(neutral): "It's a lot of stairs." || -
+natsuki<smirk>: "I did the squeaky stairs twice yesterday. I can do stairs." || -
+natsuki<smile>: "So, Saturday. I'll come up after practice." || -
+kohei(flustered): "Bring a bag. There's plenty." || -
+natsuki<laugh>: "Ha! Deal." || -
+> The road splits at the far end of the bridge: hers goes down toward the station, mine goes up. She stops at the fork and walks backward two steps, hands in her pockets.
+natsuki<smile>: "Night, Fujisawa." || -
+kohei(smile): "Night." || -
+@hide natsuki
+> I stay until she is gone behind the station road.
+@bg bg_houses_night_lit slow
+> Then I go home up the hill, and the whole way up I notice how light my pack is, as if I put something down back on the bridge.
