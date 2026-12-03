@@ -145,6 +145,11 @@ def main():
     page = page.replace("__PLAYER__", esc(open(os.path.join(SITE, "player.html"), encoding="utf-8").read()))
     page = page.replace("__SCRIPTS__", esc(scripts))
     open(os.path.join(SITE, "index.html"), "w", encoding="utf-8").write(page)
+    # Dec 2 (author: "just build it however the chapters are normally built"): the same page on the game's own site, at
+    # /ozakura/ab/ beside /v2/, taking its pictures from v2's folder; picks stay on his device and he copies them to the thread
+    pages = page.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="ab-img-base" content="../v2/">', 1)
+    os.makedirs(os.path.join(REPO, "ab"), exist_ok=True)
+    open(os.path.join(REPO, "ab", "index.html"), "w", encoding="utf-8").write(pages)
     print(f"art: {len(art) - len(missing)} files" + (f"; MISSING {missing}" if missing else ""))
 
 

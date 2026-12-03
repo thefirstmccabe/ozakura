@@ -59,7 +59,7 @@ textarea{width:100%;min-height:48px;resize:vertical;border:1px solid var(--line)
 </main>
 <section class="band" style="padding-top:0" id="rounds"></section>
 <section class="band" style="padding-top:0">
-  <p class="done" id="allDone">That's both Chapter 4 rounds. Tell the Planning thread you're done (with or without the Chapter 2 rounds), and I'll show you what each version was and how your picks compare with what the judge and the readers predicted.</p>
+  <p class="done" id="allDone">That's both Chapter 4 rounds. Tap Copy my picks and paste them to the Planning thread (with or without the Chapter 2 rounds), and I'll show you what each version was and how your picks compare with what the judge and the readers predicted.</p>
   <div class="foot"><button type="button" id="copy">Copy my picks</button><span id="copied" aria-live="polite"></span></div>
 </section>
 <div id="player" role="dialog" aria-label="Version player"><button type="button" id="closeP">✕ Back to the picks</button><p id="pmsg" aria-live="polite" hidden></p><iframe id="frame" title="The scene" allow="autoplay"></iframe></div>
@@ -128,6 +128,8 @@ function render(){
 let playing = null, watch = 0;
 const PLAYER = JSON.parse(document.getElementById('player-src').textContent);
 const SCRIPTS = JSON.parse(document.getElementById('scripts-data').textContent);
+// Dec 2: the page also runs on the game's own site (GitHub Pages, /ab/ beside /v2/), where the pictures come from the game's folder
+const IMG_BASE = (document.querySelector('meta[name="ab-img-base"]') || {}).content || '';
 function say(t){ const m = $('#pmsg'); m.textContent = t; m.hidden = false; }
 function openPlayer(rid, vid){
   playing = {rid, vid};
@@ -135,7 +137,9 @@ function openPlayer(rid, vid){
   // but the pictures has to load separately (a separately loaded player showed only black in the author's browser).
   const f = $('#frame'), m = $('#pmsg'); m.hidden = true; m.textContent = '';
   const inj = 'window.AB_V=' + JSON.stringify(vid) + ';window.AB_SCRIPT=' + JSON.stringify(SCRIPTS[vid]).replace(/</g, '\\u003c') + ';';
-  f.removeAttribute('src'); f.srcdoc = PLAYER.replace('/*AB_INJECT*/', () => inj);
+  let html = PLAYER.replace('/*AB_INJECT*/', () => inj);
+  if(IMG_BASE) html = html.replace('<head>', () => '<head><base href="' + new URL(IMG_BASE, document.baseURI).href + '">');
+  f.removeAttribute('src'); f.srcdoc = html;
   $('#player').classList.add('on'); $('#closeP').focus();
   clearTimeout(watch); watch = setTimeout(() => { if(playing && !playing.ready) say('The scene hasn’t started.' + (playing.err ? ' The player said: ' + playing.err : ' No error came back.') + ' Tell the Planning thread what this says.'); }, 8000);
 }
