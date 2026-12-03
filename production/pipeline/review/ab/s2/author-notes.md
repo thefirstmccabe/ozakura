@@ -40,3 +40,5 @@ If the scene 2 ones were made using a different Google model, then you should re
 "Another thing I think we may want to consider apart from the test is interludes told in first person and a greater sense of interior [his correction of "inferiority"] across the board. Works I like tend to give us a greater sense of what the characters are thinking especially the MC. We're not really doing that with Kohei or with anybody else. You know, I keep saying to show and not tell, but I'm starting to think maybe that's a mistake AS A RULE, that there are situations where we should be telling once instead of trying to show over and over again. Like we just say, she's my childhood friend, been coming over forever. It's hard for me to explain when I want to see it shown and when I want to see it told. I think with a visual medium, the biggest rule is probably if we've already shown it visually, we don't need to say it too."
 
 Recorded as what he said; not a rule anywhere until he says so (CLAUDE.md, Nov 30).
+
+**Dec 3, 7:44 am:** "It's a hard choice for the interludes as I think most like fate stay night stay in 3rd person for interludes and it may be confusing"
