@@ -42,3 +42,5 @@ If the scene 2 ones were made using a different Google model, then you should re
 Recorded as what he said; not a rule anywhere until he says so (CLAUDE.md, Nov 30).
 
 **Dec 3, 7:44 am:** "It's a hard choice for the interludes as I think most like fate stay night stay in 3rd person for interludes and it may be confusing"
+
+**Dec 4, 7:58 am:** "Yes, I agree with putting that into the brief." (His "if we've already shown it visually, we don't need to say it too" and telling a fact once go into the next 4.1 brief, in his words.) He asked for the joke list again, numbered, to mark which landed.
