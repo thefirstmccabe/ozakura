@@ -72,3 +72,7 @@ Recorded as what he said; not a rule anywhere until he says so (CLAUDE.md, Nov 3
 | C7 "the highlighter has told Mizuno nothing" | fine |
 | C8 "page forty-one" | works; "not that funny, but… it's good" |
 | C9 he starts to get up; she looks; he sits | fine |
+
+**Dec 4, 8:11 am:** "I don't think we need that distinction in the 4.1 brief. I asked last year, like, it's not unfunny, but it's cruel in that context. It's like piling on, not the rule you need to create. We're completely changing the scene so that [Mio] is the one who asks when they're getting married. Natsuki already knows they're not dating because she's not socially inept. All this maybe hasn't been committed or predated this thread. Something I decided on a while ago with the [scene-list] thread. But if you're going off the story thread, it may not be up to date."
+
+**Planning's error, found from this:** both Chapter 4 briefs were written from the Oct 24 scene outline (with the Nov 25 cast proposal), not from the current scene list (`production/scene-list/pass2/part1.md`, Pass 2 Part 1, which carries his Nov 25–26 decisions: 4.1 adds Akane arguing her grade and the Classics bit; **4.2 is "Mio asks"** ("Kō-nii, when are you marrying Onee-chan?"), played straight, with Natsuki already knowing they aren't dating; **4.4 has the light at Nanoha's window**, the memory as a manga insert, ending on her hugging him). The drafts' prose comparisons stand; their beats are out of date. The next 4.1 brief is written from the current list.
