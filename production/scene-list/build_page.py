@@ -353,6 +353,19 @@ def main(argv):
     data["need_heads"] = any(s["head"] for c in chapters(data) for s in c["scenes"])
     data["full"] = "--full" in argv
     problems += check(data)
+    if "--readers" in argv:  # reader notes kept in their own file, one line per scene ID or chapter label
+        notes = dict(re.findall(r"^- \*\*([^:*]+):\*\* (.+)$", Path(argv[argv.index("--readers") + 1]).read_text(encoding="utf-8"), re.M))
+        used = set()
+        for c in chapters(data):
+            if c["label"] in notes:
+                c["readers"] = notes[c["label"]]
+                used.add(c["label"])
+            for s in c["scenes"]:
+                if s["id"] in notes:
+                    s["readers"] = notes[s["id"]]
+                    used.add(s["id"])
+        problems += [f"reader note for {k!r} matches no scene or chapter" for k in notes if k not in used]
+        data["readers"] = len(used)
     if "--tables" in argv:
         if T_START not in text or T_END not in text:
             problems.append("no table markers in the scene list")

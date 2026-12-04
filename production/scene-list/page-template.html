@@ -82,6 +82,9 @@ summary .tally{margin-left:auto;color:var(--soft);font-size:14px;font-variant-nu
 .chg{grid-column:2;margin:0;padding:2px 10px;border-left:3px solid var(--accent);font-size:16px;color:var(--soft)}
 .chg b{color:var(--accent)}
 .fld{grid-column:2;margin:0;font-size:16px;color:var(--soft)}
+.rdr{grid-column:2;margin:0;padding:6px 10px;border-left:3px solid var(--soft);font-size:16px}
+.rdr b{font-weight:700}
+.chbody > .rdr{margin:10px 0}
 .fld b{font-weight:700;color:var(--ink,inherit)}
 .whatchanged{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
 .whatchanged summary{font-weight:700;cursor:pointer;min-height:32px}
@@ -124,7 +127,7 @@ h3{font-size:17px;margin:8px 0 0}
 @media (max-width:480px){
   body{font-size:16px}
   .scene{grid-template-columns:1fr}
-  .chips,.call,.chg,.fld,.flagnote,.react{grid-column:1}
+  .chips,.call,.chg,.fld,.rdr,.flagnote,.react{grid-column:1}
 }
 @media (prefers-reduced-motion: no-preference){ html{scroll-behavior:smooth} }
 </style>
@@ -296,6 +299,7 @@ function sceneRow(s){
   if((s.tags && s.tags.length) || s.head) row.appendChild(chipsFor(s));
   if(s.flag){ var f = el('p', 'flagnote'); f.appendChild(el('b', null, 'Nothing shows it yet: ')); f.appendChild(document.createTextNode(s.flag)); row.appendChild(f); }
   if(s.call){ var c = el('p', 'call'); c.appendChild(el('b', null, 'Your call: ')); c.appendChild(document.createTextNode(s.call)); row.appendChild(c); }
+  if(s.readers){ row.className += ' hasrdr'; var rd = el('p', 'rdr'); rd.appendChild(el('b', null, 'Readers: ')); rd.appendChild(document.createTextNode(s.readers)); row.appendChild(rd); }
   var r = el('div', 'react'); r.appendChild(markButtons(s.id)); r.appendChild(noteBox(s.id, s.call ? 'Your answer or a note' : s.flag ? 'Keep = take my suggestion; or say what you want' : 'Note'));
   row.appendChild(r);
   return row;
@@ -327,6 +331,7 @@ function chapterBlock(ch){
     if(hb.length) body.appendChild(el('p', 'meta', 'Whose head: ' + hb.join(' · ') + (out ? ' (' + out + ' of ' + ch.scenes.length + ' outside Kōhei’s)' : '')));
   }
   ch.scenes.forEach(function(s){ body.appendChild(sceneRow(s)); });
+  if(ch.readers){ var cr = el('p', 'rdr'); cr.appendChild(el('b', null, 'Readers, on ' + ch.label + ' as a whole: ')); cr.appendChild(document.createTextNode(ch.readers)); body.appendChild(cr); }
   var w = el('div', 'wide'); var lab = el('label', null, 'About ' + ch.label + ' as a whole'); lab.htmlFor = 'note-' + ch.id;
   w.appendChild(lab); w.appendChild(noteBox(ch.id, 'Note on the whole chapter')); body.appendChild(w);
   d.appendChild(body);
@@ -489,7 +494,7 @@ document.getElementById('copy').addEventListener('click', function(){
 });
 document.getElementById('sheetselect').addEventListener('click', function(){ var t = document.getElementById('sheettext'); t.focus(); t.select(); try{ t.setSelectionRange(0, t.value.length); }catch(e){} });
 document.getElementById('sheetclose').addEventListener('click', function(){ document.getElementById('sheet').classList.remove('open'); });
-var FILTERS = [['Show: everything', null], ['Show: needs you', 'needsyou'], ['Show: changed', 'changed'], ['Show: not Kōhei’s head', 'nonk'], ['Show: flagged', 'flagged']];
+var FILTERS = [['Show: everything', null], ['Show: needs you', 'needsyou'], ['Show: changed', 'changed'], ['Show: not Kōhei’s head', 'nonk'], ['Show: flagged', 'flagged'], ['Show: with reader notes', 'hasrdr']];
 var filterAt = 0, filterBtn = document.getElementById('filter');
 function available(i){ return !FILTERS[i][1] || !!document.querySelector('.scene.' + FILTERS[i][1]); }
 function setFilter(i){
