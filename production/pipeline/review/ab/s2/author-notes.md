@@ -44,3 +44,5 @@ Recorded as what he said; not a rule anywhere until he says so (CLAUDE.md, Nov 3
 **Dec 3, 7:44 am:** "It's a hard choice for the interludes as I think most like fate stay night stay in 3rd person for interludes and it may be confusing"
 
 **Dec 4, 7:58 am:** "Yes, I agree with putting that into the brief." (His "if we've already shown it visually, we don't need to say it too" and telling a fact once go into the next 4.1 brief, in his words.) He asked for the joke list again, numbered, to mark which landed.
+
+**Dec 4, 8:01 am (on the numbered joke list):** "Okay, I misunderstood the tomato joke. I thought the Takatsuki brought his own boring timer because he didn't like the tomato one that they had in the house. I don't know how I thought that. It was not unclear. A1 is fine. A3 isn't funny. I don't remember the setup for a bunch of these. You need to give me more context." So far: A1 fine; A2 (liked before) misread by him, not unclear; A3 not funny. List resent with setups at 8:05.
