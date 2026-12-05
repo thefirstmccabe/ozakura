@@ -27,6 +27,7 @@ Threads can't message each other, so this list is how work moves between them. *
 | Audio, then Production | Voice language: one scene voiced in English and in Japanese, his pick by ear. Decide before Ch4, since it settles whether the Japanese column, the Japanese pass and the §3c pronoun sheet are needed | `production/pilot-v2/handoff-story-nov25.md` Part C | Nov 24 | Yes |
 | Planning or the front desk | After the scene pass: make the repo private (check that the playable site still serves), and start a licence record for each generating tool | Author, Nov 25 (log) | Nov 25 | Yes |
 | Planning or the front desk | Test whether an unattended scheduled run can get push access to this repo. If it can, let the daily digest start work instead of only reporting | Review thread, Nov 29 (no file) | Nov 29 | Yes: his go |
+| Planning | **The author on the A/B briefs (Dec 5, said in the Story thread):** the framing the writers get "is mentioning the mom's bedroom closed door often and treating it as this big mystery where they have to keep the house quiet. We should drop all that." Her door is not a mystery and nobody keeps the house quiet for her; small acts stay (food left at her door). The "lowered voices" line came from Story's Part 1, 4.1, and is being removed there | `production/scene-list/README.md`, end of Status (Dec 5) | Dec 5 | No |
 
 ## Done
 (Move finished rows here: date, commit, one line.)
