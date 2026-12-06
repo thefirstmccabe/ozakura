@@ -65,7 +65,7 @@ def main():
     out = [HEAD, "\n".join(body)]
     if questions:
         out.append("## Whole-story questions\n" + "\n".join(questions) + "\n")
-    out.append("## What changed in this revision\n- **This page.** Parts 1 and 2 together, after the Dec 6 revision: 107 scenes, of which 41 carry a change mark (the two new ones among them). Your earlier marks are cleared here and kept in the notes.\n" + "\n".join(changes) + "\n")
+    out.append("## What changed in this revision\n- **This page.** Parts 1 and 2 together, after the Dec 6 revision: 107 scenes, of which 42 carry a change mark (the two new ones among them). Your earlier marks are cleared here and kept in the notes.\n" + "\n".join(changes) + "\n")
     sys.stdout.write("\n".join(out))
 
 

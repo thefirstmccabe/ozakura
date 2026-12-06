@@ -120,11 +120,12 @@ It opens in the winter to come (Chapter 0), then the opening credits, then April
   - *What changes:* He is visibly drawn to her, and on the way up he forgets to be tired. The project has its first entry, and it is a picture of him laughing.
   - *Shown:* CG: Natsuki taking the point.
   - *Changed:* Dec 6. The project's first Saturday, under the rules from the bridge [P]: he has nothing, she picks the walk, and the photograph the scene already had becomes week one.
-- **3.4 The Great Cherry.** At the top Nanoha is sweeping, with a second broom ready, and hands it to Natsuki without a word. Natsuki photographs the tree as if it might leave. When the bags are full the three of them sit on the boulder everyone sits on. Natsuki puts her hand flat on the trunk; Nanoha, who grew up under it, doesn't touch it. For a split second the tree stands in snow. He definitely sees it. It isn't clear whether the girls do, and nobody says anything. *(head:K · CG×2 · uncanny · Built · D · P)*
+- **3.4 The Great Cherry.** At the top Nanoha is sweeping, with a second broom ready, and hands it to Natsuki without a word. Natsuki photographs the tree as if it might leave. When the bags are full the three of them sit on the boulder everyone sits on. Natsuki puts her hand flat on the trunk. For a split second the tree stands in snow. He definitely sees it. It isn't clear whether the girls do, and nobody says anything. *(head:K · CG×2 · uncanny · Built · D · P · Rev)*
   - *When, where, who:* Saturday around noon, the shrine, under the great cherry in full bloom. Kōhei, Nanoha, Natsuki, Genji.
   - *What changes:* The tree is in the story as more than scenery, and all three of them were under it when it showed.
   - *Shown:* CG: Natsuki and the tree, with her camera (built). CG: the split second of snow, in color [P].
   - *Uncanny or dread:* Kōhei's: the tree in snow.
+  - *Changed:* Dec 6. Yours: Nanoha not touching the tree was too subtle, like her keeping away from the sword, so it is gone. It was my detail from Nov 29.
 - **3.5 Tea and the steps.** Over her grandfather Genji's bitter tea, which she finishes, Natsuki asks about the tree, as she asks in every new town. He tells it plainly, the way he would tell any piece of the town's history: one winter, long ago, people started not coming down off the hill. Then one morning the tree was in bloom in the snow, and it stopped. The town says the tree did it. At the bottom of the steps Nanoha asks Natsuki to lunch. *(head:K · dread · Built · D · P · Rev)*
   - *When, where, who:* Saturday, after the sweeping. The shrine office step, then the stone stairway down. Kōhei, Nanoha, Natsuki, Genji.
   - *What changes:* The tree has a legend, told plainly, and the hill has a history of keeping people. Nanoha is the one who asks her rival home.
@@ -266,5 +267,6 @@ It opens in the winter to come (Chapter 0), then the opening credits, then April
 - **2.1 and 2.1b:** no hoarse voice and no lozenge; the tell is his face.
 - **The rabbit has a health bar and nothing else** (7.5): full facing the room, half facing the wall.
 - **6.5:** "the strap" is named as the pulse monitor's band.
+- **3.4:** Nanoha no longer avoids touching the tree; with the sword in 16.3 and 16.6, that tell is out everywhere.
 - **Left alone at your word:** the catch stays in the first week (2.6).
 - **Not in this list's text, for Production:** enough with the wrist hints (Natsuki writing on her wrist in built Ch1; any line tying her strike to the dream). The scenes with the dream stay.
