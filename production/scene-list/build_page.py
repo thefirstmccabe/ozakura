@@ -352,6 +352,8 @@ def main(argv):
     data, problems = parse(text)
     data["need_heads"] = any(s["head"] for c in chapters(data) for s in c["scenes"])
     data["full"] = "--full" in argv
+    if "--coll" in argv:  # a new collection for the marks, so a revised page starts clean (the old marks stay in the old one)
+        data["coll"] = argv[argv.index("--coll") + 1]
     problems += check(data)
     if "--readers" in argv:  # reader notes kept in their own file, one line per scene ID or chapter label
         notes = dict(re.findall(r"^- \*\*([^:*]+):\*\* (.+)$", Path(argv[argv.index("--readers") + 1]).read_text(encoding="utf-8"), re.M))

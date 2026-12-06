@@ -158,6 +158,7 @@ h3{font-size:17px;margin:8px 0 0}
 "use strict";
 var DATA = JSON.parse(document.getElementById('data').textContent);
 var LSKEY = 'ozakura-scene-notes:' + DATA.key;
+var COLL = DATA.coll || 'notes';   // the store's collection; a revised page names a new one, so its marks start clean
 var state = {};          // id -> {mark, note, at}
 var remoteAt = {};       // id -> at, as last known in the store
 var db = null, dbReady = false, localOK = true, writeFailed = false;
@@ -196,7 +197,7 @@ function flush(id){
   }).then(function(){ saving--; setStatus(); }, function(){ saving--; writeFailed = true; setStatus(); });
 }
 function writeOnce(id, body, retry){
-  return db.doc('notes/' + id).set(body).then(function(){ remoteAt[id] = body.at; writeFailed = false; }, function(err){
+  return db.doc(COLL + '/' + id).set(body).then(function(){ remoteAt[id] = body.at; writeFailed = false; }, function(err){
     if(retry && err && err.code === 'unavailable'){
       return new Promise(function(res){ setTimeout(res, 800 + Math.random()*800); }).then(function(){ return writeOnce(id, body, false); });
     }
@@ -210,7 +211,7 @@ function initStore(){
   window.claude.use('db').then(function(ns){
     if(!ns){ clearTimeout(slow); setStatus(); return; }
     db = ns; setStatus();
-    return db.collection('notes').limit(1000).get().then(function(snap){
+    return db.collection(COLL).limit(1000).get().then(function(snap){
       clearTimeout(slow);
       snap.docs.forEach(function(d){
         var v = d.data(); if(!v) return;
