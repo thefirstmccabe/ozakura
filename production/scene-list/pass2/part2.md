@@ -2,7 +2,7 @@
 
 **Lede:** Part 2 (Ch8 to Ch16, the rain and the summer) written in full, as revised on Dec 6 from your marks and from the two days we talked it through. A "changed" mark now means changed since your marks. Nothing here asks for a call.
 
-**Status (Dec 6):** the Story thread's Pass 2 text of Part 2 after the author's review: his marks of Dec 5 and the walk-through of Dec 6, both recorded in his words in `production/scene-list/README.md`. Four outline readers read the Dec 2 draft, changing nothing, at his ask; their comments are in `part2-readers.md` and `reader-notes.md` beside this file. `story/scene-list.md` stays the list of record until he has reread Chapter 0 to Ch4. Part 1 is `part1.md` beside this file.
+**Status (Dec 6):** the Story thread's Pass 2 text of Part 2 after the author's review: his marks of Dec 5 and the walk-through of Dec 6, both recorded in his words in `production/scene-list/README.md`. Four outline readers read the Dec 2 draft, changing nothing, at his ask; their comments are in `part2-readers.md` and `reader-notes.md` beside this file. He accepted both Parts as they stand on Dec 6 ("I think we're good. I'm going to accept all your provisional additions."), without a reread, and this text has replaced that Part in `story/scene-list.md` since then; edit both together. Part 1 is `part1.md` beside this file.
 
 ## How to read this
 - **IDs, chapter lines and tags** are the scene list's own (`story/scene-list.md`, "How to read this"). No ID moved. Three scenes are cut (10.5, 12.1, 12.2) and one is new (16.1a).

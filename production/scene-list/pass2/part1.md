@@ -2,7 +2,7 @@
 
 **Lede:** Part 1 (Chapter 0 to Ch7) written in full, as revised on Dec 6 from your marks and from the two days we talked it through. Every scene says what happens, when and where it is, who is in it, what it changes and how it is shown. A "changed" mark now means changed since your marks. Nothing here asks for a call.
 
-**Status (Dec 6):** the Story thread's Pass 2 text of Part 1 after the author's review: his marks of Dec 5 and the walk-through of Dec 6, both recorded in his words in `production/scene-list/README.md`. He rereads Chapter 0 to Ch4 as a whole next. `story/scene-list.md` stays the list of record until then. The Nov 30 outline readers' answers are in `part1-readers.md` beside this file.
+**Status (Dec 6):** the Story thread's Pass 2 text of Part 1 after the author's review: his marks of Dec 5 and the walk-through of Dec 6, both recorded in his words in `production/scene-list/README.md`. He accepted both Parts as they stand on Dec 6 ("I think we're good. I'm going to accept all your provisional additions."), without a reread, and this text has replaced that Part in `story/scene-list.md` since then; edit both together. The Nov 30 outline readers' answers are in `part1-readers.md` beside this file.
 
 ## How to read this
 - **IDs, chapter lines and tags** are the scene list's own (`story/scene-list.md`, "How to read this"). No ID moved. One scene is cut (5.2) and one is new (5.5a).
