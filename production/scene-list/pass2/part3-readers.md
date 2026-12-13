@@ -65,7 +65,7 @@ After the kiss, "want" did not move toward Natsuki. R1 and R2 said they were ang
 - **21.4.** R3 and R4 said it tells what 21.3 showed, and R2 would cut it together with 21.3. R4: "The chopsticks in 21.3 already show that he has feelings for both girls, so having him say it in plain words takes the air out of it." R2 found him "a bit wishy-washy" there.
 - **21.5, the coffee.** R2: it "made me want both girls to come out of this okay more than I want either one to win." R4 smiled at "the sweet canned coffee Natsuki pretends not to like."
 - **21.6.** In all four's three scenes. R3: "Mom at the table saying it wants more sugar, Akane's small-child 'I'm home,' and Nanoha using his name again. I teared up."
-- **The supernatural thread.** R2: it "went quiet for this whole sitting." All four are worried for Natsuki at the tree. R4: "I'm afraid the tree, not Nanoha, is what takes her out of the running."
+- **The supernatural thread.** R2: it "went quiet for this whole sitting." All four are worried for Natsuki at the tree. R4 is "afraid the tree, not Nanoha, is what takes her out of the running."
 
 ## Parts 1 and 2 as revised, from the same readers
 These four are the first to read Parts 1 and 2 since your Dec 5 and 6 changes. Different readers from Dec 2, one run each, so set the two side by side loosely.
