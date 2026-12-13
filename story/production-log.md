@@ -6,7 +6,7 @@ The status board, recent decisions (from Oct 15), the open budget, known issues 
 
 ## 0. Status board (updated Dec 13)
 **Chapter numbers changed on Nov 27 (one approved renumber; Ch1–4 unchanged).** Canon, the scene list and style guide §3c use the new numbers. The chapter map's rows, this log's rows before the last 11-27 row, the pilot outline's notes and style guide §3a and §7 still use the old ones. Table: `production/scene-list/id-map-nov27.md`.
-**Project mirror (Nov 29):** canon, canon-revisions, the chapter map, the scene list and this log are uploaded with the clean-up pass (the scene list's fourth revision). **The style guide's Project copy is one small edit behind the repo** (§3c's chapter numbers and a note at its head); the next thread that edits the style guide uploads it.
+**Project mirror (Nov 29):** canon, canon-revisions, the chapter map, the scene list and this log are uploaded with the clean-up pass (the scene list's fourth revision). ~~The style guide's Project copy is one small edit behind the repo.~~ **Dec 13:** the style guide was uploaded with §3c's Dec 13 fix, so its Project copy is current; so are canon, canon-revisions, the chapter map and this log (the scene list's Project copy has Parts 1 and 2 in full and Part 3 at one line a scene, as the repo does).
 
 **Goals reset (author, Nov 30 evening):** who the story is for (readers who already love the genre) and what counts as good (the writing first; both girls real choices; romantic tension; no chapter owes progress; a repeated joke or a familiar setup is not a defect). One page: `production/handoffs/goals-nov30.md`. Inbox rows for Planning and Story; nothing in canon, the style guide, the prompts or the scene list is changed yet. The A/B stays as built.
 
