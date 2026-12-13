@@ -233,4 +233,10 @@ Moved out of `story/canon.md` on Oct 19 so the bible is shorter to read. **When 
   - **The slap (§6, Telling Nanoha):** left unexplained on the roof. His reading, for later: she reached for the warm place inside her without realizing she was going to, and "it's more that she didn't mean to." **Corrected (Story):** it is the first time she lays a hand on Natsuki, not the first time she does anything to her.
   - **Ch21:** Natsuki keeps "You really don't see it?" on the bridge ("That version feels right to me"), with an edge; the confession stays as the first time he has to watch someone else want her ("he already knows he's attracted"); the scene where he names his feelings for both is cut.
   - **Story's details, [P]:** the man's age and that he has done this before; how Takatsuki arrives; "Natsuki-chan" from Kazuo; the adviser making Kōhei say it back; Nanoha not at his gate on the Monday.
-  - **Not yet in the list of record:** `story/scene-list.md` keeps Part 3 at one line a scene until he accepts the text in `production/scene-list/pass2/part3.md`.
+  - **In the list of record from 4:42 pm the same day,** when he accepted the text ("The stuff that you suggested that you added looks good. Otherwise, I feel like I don't need to give this a full additional review."). Story's [P] details in Part 3 are accepted with it.
+- **2026-12-13 (Part 4, before it is written; the Story thread).** At his ask Story checked Part 4 (Ch22 to Ch33) against Parts 1 to 3 (`production/scene-list/pass2/part4-audit.md`) and put four questions to him, one at a time. All four decided between 5:53 and 5:56 pm:
+  - **October's lost man (§6; 24.10):** shown, and the first that goes wrong ("Your suggestion works"). The particulars are Story's [P].
+  - **The small hints between Kyoto and the telling (§6, Memories):** the three waking matches stay; the branch in the photograph (30.4) is cut ("That works").
+  - **Akane's head (§2, POV):** her emoji interiority starts at the charm, 26.5; 25.4 stays plain ("Charm").
+  - **Ch31's title:** "The Hill Road," not "The Loop" ("Sure").
+  - Canon is edited at those four places. Part 4's scenes are not changed yet; they change when the Part is written in full.
