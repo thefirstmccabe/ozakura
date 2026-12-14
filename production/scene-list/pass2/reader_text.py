@@ -25,7 +25,8 @@ HEADS = {"Na": "told from Nanoha's side", "Nt": "told from Natsuki's side", "T":
          "A": "told from Akane's side", "Kz": "told from Kazuo's side", "none": "seen from outside"}
 
 # a new sitting starts after each of these chapters
-STOPS = {"part1.md": ["Ch 4"], "part2.md": ["Ch 11"], "part3.md": ["Ch 18"]}
+STOPS = {"part1.md": ["Ch 4"], "part2.md": ["Ch 11"], "part3.md": ["Ch 18"],
+         "part4.md": ["Ch 24", "Ch 27", "Ch 30"]}
 
 READER_EDITS = {
     "part1.md": [
@@ -44,6 +45,13 @@ READER_EDITS = {
         ("18.6", "line", "The last page of the night, and the first time we are in her head since he rang. ", ""),
         ("20.1a", "line", "Inside, without him: a short manga in nobody's head. ", "Inside, without him. "),
         ("20.4", "line", "One manga sequence through 20.6, in her words. ", ""),
+    ],
+    "part4.md": [
+        ("25.4", "line", "In her head, and told plainly. ", "In her head. "),
+        ("25.6", "line", "Both girls go to sleep, and we don't yet know whose night this is. ", "Both girls go to sleep. "),
+        ("25.6", "line", " From behind her eyes it could be either girl.", ""),
+        ("25.10", "line", " The reader has just seen both.", ""),
+        ("26.5", "line", "In her head, which from here on is mostly emoji. ", "In her head, which is mostly emoji. "),
     ],
 }
 
